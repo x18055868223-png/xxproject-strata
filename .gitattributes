@@ -1,13 +1,2 @@
-# Preserve exact original bytes across Windows/macOS/Linux clones for frozen assets, JSON, patches & binary data
-02_math_and_contract_economics/frozen_mre_v1_0_0/** -text
-02_math_and_contract_economics/frozen_fhs_v1_2_legacy/** -text
-04_cognitive_experiments/cce_cap_v1/candidate_code/** -text
-04_cognitive_experiments/cce_cap_v1/original_reports/** -text
-04_cognitive_experiments/cce_cap_v1/blind_review/** -text
-04_cognitive_experiments/cce_cap_v1/ledger/** -text
-04_cognitive_experiments/cce_cap_v1/offline_replay/** -text
-03_cleaned_data_and_gcs_archive/** -text
-*.parquet binary
-*.json -text
-*.jsonl -text
-*.patch -text
+# Read-only historical archive: disable all EOL transformations so every file checks out bit-for-bit identically to MANIFEST_SHA256.json across Windows, macOS, and Linux.
+* -text
