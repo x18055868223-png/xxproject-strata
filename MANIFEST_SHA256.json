@@ -1,8 +1,8 @@
 {
   "schema": "xxproject_strata_manifest_sha256@1.0",
   "archive_tag": "archive-v1.0",
-  "git_payload_file_count": 189,
-  "git_payload_total_bytes": 11137985,
+  "git_payload_file_count": 190,
+  "git_payload_total_bytes": 11138610,
   "release_asset_count": 32,
   "release_asset_total_bytes": 113845384,
   "gcs_external_catalog_ref": "03_cleaned_data_and_gcs_archive/GCS_FULL_CATALOG.json",
@@ -21,6 +21,11 @@
     }
   },
   "git_files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 625,
+      "sha256": "c7056187fbe5856b9e280fff13bcee5e50407ae94336d1e620352a7f3bcd3f9c"
+    },
     {
       "path": ".gitignore",
       "bytes": 98,
