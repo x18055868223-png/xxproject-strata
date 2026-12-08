@@ -1,8 +1,8 @@
 {
   "schema": "xxproject_strata_manifest_sha256@1.0",
   "archive_tag": "archive-v1.0",
-  "git_payload_file_count": 190,
-  "git_payload_total_bytes": 11138164,
+  "git_payload_file_count": 189,
+  "git_payload_total_bytes": 11113293,
   "release_asset_count": 32,
   "release_asset_total_bytes": 113845384,
   "gcs_external_catalog_ref": "03_cleaned_data_and_gcs_archive/GCS_FULL_CATALOG.json",
@@ -310,11 +310,6 @@
       "path": "02_math_and_contract_economics/frozen_fhs_v1_2_legacy/FHS_SCIENTIFIC_SPEC.md",
       "bytes": 16789,
       "sha256": "ebef762d05a36e619a5964adc5492e4fb976b9bfce088a8d754750ddfe4d9db9"
-    },
-    {
-      "path": "02_math_and_contract_economics/frozen_mre_v1_0_0/__pycache__/mre_har_fhs_core.cpython-312.pyc",
-      "bytes": 24871,
-      "sha256": "8302f91821c17393ebded066edaa2222907fb5e65f46bdb00e895ecfd2974445"
     },
     {
       "path": "02_math_and_contract_economics/frozen_mre_v1_0_0/FROZEN_ASSET_SPEC.md",
