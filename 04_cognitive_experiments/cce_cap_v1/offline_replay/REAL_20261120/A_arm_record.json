@@ -1,0 +1,67 @@
+{
+  "schema": "cce_cap_v1_arm_record@1.0",
+  "status": "COMPLETED",
+  "case_id": "REAL_20261120",
+  "hand_id": "hand_89df3d02846e56192937f6df",
+  "arm": "A",
+  "plugin": "cap_v1_static_econ",
+  "delivery": "static",
+  "http_posts_executed": 1,
+  "model": "deepseek-v4-pro",
+  "endpoint": "https://api.deepseek.com/responses",
+  "pricing_mode": "offpeak",
+  "finished_utc": "2026-12-08T12:24:58Z",
+  "total_elapsed_s": 302.594,
+  "tool_exec_s": 0.0,
+  "turns": [
+    {
+      "turn": 1,
+      "http_status": 200,
+      "elapsed_s": 302.563,
+      "raw_sse_sha256": "750e4617ea08d225b33a64b85ac73b2371a57611c277abb46ef726e0ddfce433",
+      "wire_body_sha256": "bbbbff27b6f06532e00c4278cbe0c4ffc085f22694ccc035d6533f4cd7437485",
+      "usage": {
+        "input_tokens": 6801,
+        "cached_tokens": 0,
+        "output_tokens": 23078,
+        "reasoning_tokens": 21447
+      },
+      "est_cny": 0.361318,
+      "completed_financial_item": true,
+      "finish_reason": "completed"
+    }
+  ],
+  "turn1_capability": null,
+  "totals": {
+    "input_tokens": 6801,
+    "cached_tokens": 0,
+    "output_tokens": 23078,
+    "reasoning_tokens": 21447,
+    "est_cny": 0.361318
+  },
+  "verdict_reduction": {
+    "ok": true,
+    "judgment": {
+      "action": "Accept",
+      "side": "call",
+      "depends_on_ard": false,
+      "comparison": "责任边界→入区前→穿越与当前侧→承担条件，双侧同标准审完。\n\n【Put】边界：指数<62,000进入（短腿62,000/保护60,000），现价63,042.1在短腿上方、责任外。入区前唯一已列结构63,000（Gamma位）反复穿过、现居其上方，不构成可靠阻挡。短腿本窗无进入，最接近采样62,077.6（距短腿77.6）为约17小时前，当前距1,042.1（约0.74σ）。有利：现价在短腿上方、无进入史。不利：近4h现货净卖146.7 BTC且价格-1.58%同向（OBSERVED_UNALIGNED，方向趋近短腿）；跌破60,000后BTC计亏损按1/S_T无有限上界；c₀仅206.25、盈亏线61,882（短腿内仅118）、保护费占比30.6%。承担Put将更依赖尚未出现的下行企稳/反转，当前4h窗口未见该企稳。\n\n【Call】边界：指数>63,500进入（短腿63,500/保护65,500），现价63,042.1在短腿下方、责任外。入区前无已列结构，直接审短腿。穿越与回收：窗内多次进入，最近15:14进入（深30.3）、15:16返回责任外；全窗最深63,991（深入491），未触保护65,500；当前在短腿下方。有利：现价在短腿下方、最近一次上探已回收；近4h现货下行对Call为远离短腿；c₀416.25（2.02×Put）、盈亏线63,756（短腿内256）、保护腿封顶净亏2,664、保护费占比6.3%。不利：短腿仅457.9（约0.33σ）、多次进入、Pin 64,000在责任区内、近6h普通Call净买6.6 BTC。\n\n择优：Call相对优势在于（1）最近一次测试已出现回收（15:16）且当前现货方向支持不重新进入，而Put所面对的4h下行与其义务同向、未见企稳回收，故Put更依赖尚未出现的阻断/反转；（2）Call亏损在保护腿封顶（BTC计），Put跌破保护无有限上界；（3）Call的c₀与盈亏线缓冲更厚（416 vs 206；256 vs 118）。距离/OI/进入次数不单独决定选侧，但上述回收事实、当前方向与责任结构共同指向Call。",
+      "cognitive_notes": "双侧按同一标准审毕，不弃权。ARD判读：Pin 64,000、半宽492.2、停留率79.5%，价格减Pin=-957.9，最近离开15:16后未见返回；对Call，价格在Pin下方且离开邻域，与现价在短腿下方一致，弱支持Call；对Put，价格下行迁离Pin同时趋近Put短腿，弱限制Put；ARD未增加超出路径事实的可辨识责任信息，故ard.depends=false，不作必要前提。现货4h净卖+价跌为OBSERVED_UNALIGNED，不升格为已成立反证，仅在C(2)作方向参考。M1=entry_not_returned：严格进入且至固定检查点仍未严格返回才触发，容忍检查前返回的瞬时上探。建仓后由M1/TP85机械接管，无AI盘中复核或主动退出权限。",
+      "call_counter": "Call最强反证：短腿63,500距现价仅457.9 USD（约0.33σ），24h窗内已多次严格进入且最近一次15:14（深30.3）、全窗最深63,991（深入491）；本期Pin 64,000位于责任区内（短腿上方500），若价格向Pin回归将重新进入责任区；近6h普通Call净主动买6.6 BTC为上行偏好。该反证不自动排除：最近一次上探已在15:16返回责任外，当前仍在短腿下方，且近4h现货为净卖/价格下行（OBSERVED_UNALIGNED，方向对Call有利）；故纳入C(1)冻结留痕并复核，而非作为排除依据。"
+    },
+    "plan": {
+      "accepted_conditions": "（1）冻结时最强已知不利事实：Call短腿63,500仅457.9 USD（0.33σ）之遥；24h窗内多次进入，最近15:14进入（深30.3）、15:16返回，全窗最深63,991（深入491）；Pin 64,000在责任区内；近6h普通Call净主动买6.6 BTC。普通恶化容忍范围：现价维持短腿下方；仅容忍严格上穿63,500后在下一次整分钟检查点前已严格返回的瞬时/单采样上探（entry_not_returned不触发）；一旦检查点仍未返回即由M1机械接管，无需C条款破坏证据。15:14→15:16这类跨检查点进入在entry_not_returned下同样会触发，故不视为容忍对象。（2）核心承担理由：现价在短腿下方且最近上探已回收，近4h现货净卖+价格下行对Call为远离短腿（OBSERVED_UNALIGNED，仅作记录、不作已成立反证），c₀416.25、盈亏线63,756（短腿内256）、保护腿封顶净亏2,664、保护费6.3%。该不利事实尚未排除承保依据：多次进入均已回收且当前在责任外，无已成立的上行反证；Pin在责任区内仅作复核提醒、不作吸附保证。S（现货主动流）仅解释初始相对选边、非必要前提；ARD亦非必要前提。（3）关键来源/时钟/覆盖不确定性：现货4h/12h主动流窗口OBSERVED_UNALIGNED（缺完成时钟/对齐/来源）；图表分钟标签语义未证实（排除16:00边界桶）；RV24为UNKNOWN；Pin结构源64,000仅见本截面未变、ARD覆盖239/240与半宽492.2，不判定整窗迁离/回归；以上不可表述为“从未发生”。（4）独立于M1的可观测证伪事实：a) 现价至短腿63,500余量457.9的后续收缩/扩张；b) 时钟对齐后同源4h/12h现货主动流是否由净卖转净买；c) 同口径本期Pin/ARD迁移——价格是否向64,000（责任区内）回归并重复进入短腿；d) 是否出现进入后未回收的持续片段。不可观测项标UNKNOWN。",
+      "invalidation": "entry_not_returned",
+      "check_interval_ms": 300000,
+      "require_outside_at_t0": true,
+      "confirmation_excerpt": "破坏确认口径：采用程序机械规则 entry_not_returned（入场后出现严格进入责任区的采样，且至固定检查点没有后续严格返回责任外的采样。）。按卖出短腿 63,500 USD 作单侧严格入区门槛：合格 UTC 一分钟采样严格高于 63,500 USD 即计为严格进入（涵盖 63,500–65,500 USD 两腿之间、恰好触及保护腿 65,500 USD 以及高于 65,500 USD 的保护腿外侧）；恰好触及 63,500 USD 短腿不算新进入也不算严格返回，必须严格低于 63,500 USD 才算严格返回责任外。首次检查为入场后下一UTC整分钟，之后每5分钟（300000ms）检查一次；缺分钟或时间错位判为 uncheckable，不补造路径。",
+      "historical_facts": "冻结候选：BTC-20NOV26-63500-C / BTC-20NOV26-65500-C"
+    }
+  },
+  "text_lengths": {
+    "rationale_chars": 894,
+    "conditions_chars": 848,
+    "strongest_counter_chars": 265,
+    "cognitive_notes_chars": 332
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "LIVE024_20261208": {
+    "BLIND_ALPHA": "A",
+    "BLIND_BETA": "D",
+    "BLIND_GAMMA": "C",
+    "BLIND_DELTA": "B"
+  },
+  "REAL_20261120": {
+    "BLIND_ALPHA": "B",
+    "BLIND_BETA": "A"
+  }
+}

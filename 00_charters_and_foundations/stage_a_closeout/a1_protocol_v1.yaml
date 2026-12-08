@@ -1,0 +1,156 @@
+schema_version: "1.0"
+protocol_version: "A1_V1.0"
+status: "CONFIRMATORY_PROTOCOL_FOR_A2_A3"
+
+anchors:
+  charter_path: "xxproject_v1_0.md"
+  charter_sha256: "D198E0E8FCD0C01D5284377AAE88B760D03572E105A3A993994BA34952FE851D"
+  raw_manifest_path: "manifests/RAW_MANIFEST_v1.json"
+  raw_manifest_sha256: "491B7E50B23B69B085C76595F14EDE6451A0CBEBBBD343E0334F27075778DFF3"
+  raw_snapshot_root_sha256: "F057270037AB741DCA6DB05A342E91CD85AC87CE3A3AD85ACDF056FC9AF27CB7"
+  split_manifest_path: "manifests/SPLIT_MANIFEST_v1.json"
+  split_manifest_sha256: "D53065B2008B7AF64F48EA35E6A03566AEA974635147A0542C20DDA56B0B6A19"
+  knowledge_asof_dev_end: "2025-03-09T08:00:00+00:00"
+  dev_cycles_total: 859
+  dev_cycles_post_warmup: 845
+  embargo_cycles: 14
+  confirm_cycles_sealed: 286
+  holdout_cycles_sealed: 287
+
+data_admission_scope:
+  category_1_spot_structure:
+    status: "READY"
+    families: ["F1_RETURN_TAIL", "F2_DUAL_CLOCK_DST", "F3_SHOCK_VOL_PERSISTENCE"]
+  category_2_taker_flow:
+    status: "READY_WITH_REGIME_CAVEAT"
+    families: ["F4_TAKER_FLOW_DIVERGENCE"]
+    raw_volume_banned: true
+    mandatory_dual_regime_report: true
+    post_zero_fee_cutoff_utc: "2023-09-07T00:00:00+00:00"
+    tick_aggtrades_status: "DEFERRED"
+  category_3_settlement_prediction:
+    status: "READY"
+    families: ["F5_SETTLEMENT_RISK_PATH"]
+    confirmatory_grid:
+      k_values: [1.0, 1.5, 2.0]
+      tau_hours_by_k:
+        "1.0": [12, 8, 4]
+        "1.5": [12, 8, 4]
+        "2.0": [8, 4]
+    downgraded_exploratory_only:
+      - "k >= 2.5 (Dev breached N=3..53, epv_warning at tau=16h)"
+      - "k = 3.0 (insufficient breached clusters)"
+      - "Separate S1 vs S2 sub-state splits at k >= 2.0"
+      - "k = 2.0 breached recovery subgroups in Confirm (~33 expected cycles, MDE >= 0.24)"
+  category_4_deribit_intraday_1m:
+    status: "SUSPENDED"
+    reason: "Full-span 1m Deribit Index missing (only 1h official index + 4-cycle 1m PoC available). NEVER substitute Binance spot."
+    twap_locked_baseline_prespecified: true
+  category_5_stage_b_dossiers:
+    status: "ISOLATED_FOR_STAGE_B"
+
+paradigm_specifications:
+  settlement_anchor_utc: "08:00:00Z"
+  causal_vol_estimator: "rv_14d"
+  causal_warmup_cycles: 14
+  time_scaling_baseline: "sqrt_h"
+  debounce_bps_primary: 0.0
+  debounce_bps_sensitivity: [5.0, 10.0]
+  missing_gap_rule: "Preserve as UNKNOWN; never coerce to S0_Untouched (2023-03-24 outage isolated)."
+  breached_outcomes_four_way_split:
+    - "first_reentry"
+    - "any_reentry_before_settlement"
+    - "terminal_spot_index_safe"
+    - "official_settlement_safe"
+
+classification_baselines:
+  DESCRIPTIVE_STRUCTURE:
+    require_dual_scale: true
+    scales: ["raw_scale", "vol_conditioned_by_causal_rv14d"]
+  CONDITIONAL_PREDICTIVE:
+    state_complete_baseline_features:
+      - "direction_s"
+      - "realtime_z_dist"
+      - "remaining_tau_hours"
+      - "ln_sigma_14d"
+      - "risk_set_state"
+    breached_additional_baseline_features:
+      - "current_breach_depth_d"
+      - "continuous_sojourn_minutes_u"
+    tau_lt_30m_twap_rule: "Must include locked realized TWAP share theta * mean(S_[07:30, t]) when Category 4 un-suspended."
+    required_metrics: ["log_loss", "brier_score", "ece_calibration", "pinball_loss"]
+  PRIOR_PROPOSITION_FALSIFICATION:
+    method: "TOST_cluster_equivalence_or_opposite_direction"
+    note: "Ordinary p > 0.05 is INCONCLUSIVE, never FALSIFIED."
+
+multiple_testing_error_budget:
+  alpha_total: 0.05
+  alpha_prior: 0.03
+  prior_correction: "Holm-Bonferroni FWER across P1-P6"
+  alpha_dm: 0.02
+  dm_correction: "Romano-Wolf / Benjamini-Yekutieli + A3 End-to-End Null Simulation"
+  dm_engineering_single_test_ref: 0.005
+
+cluster_inference_and_dev_cv:
+  cluster_unit: "complete_0800_utc_cycle_id"
+  sensitivity_block_size_cycles: 3
+  bootstrap_iterations: 1000
+  dev_val_folds: 4
+  dev_val_embargo_cycles: 14
+  min_epv_cluster_target: 10
+  min_epv_cluster_hard_floor: 5
+
+hypotheses_prior:
+  P1_DST_VOL_SESSION:
+    category: 1
+    family: "F2"
+    knowledge_class: "DESCRIPTIVE_STRUCTURE"
+    sesoi:
+      raw_ratio_minus_1: 0.20
+      vol_cond_ratio_minus_1: 0.10
+  P2_RETURN_TAIL_ASYMMETRY:
+    category: 1
+    family: "F1"
+    knowledge_class: "DESCRIPTIVE_STRUCTURE"
+    sesoi:
+      tail_prob_diff: 0.015
+  P3_SHOCK_MEAN_REVERSION_FALSIFY:
+    category: 1
+    family: "F3"
+    knowledge_class: "PRIOR_PROPOSITION_FALSIFICATION"
+    proposition: "After |r_1h| >= 2*sigma_1h shock, next 1h/4h return reverses (reversal_rate > 0.50)"
+    sesoi_band_around_half: 0.04
+  P4_TAKER_FLOW_PREDICTIVE_AND_DIVERGENCE:
+    category: 2
+    family: "F4"
+    knowledge_class: "CONDITIONAL_PREDICTIVE"
+    sesoi:
+      delta_log_loss: -0.005
+      delta_brier: -0.002
+    require_post_zero_fee_sign_consistency: true
+  P5_PATH_ARRIVAL_S0_SETTLEMENT:
+    category: 3
+    family: "F5"
+    knowledge_class: "CONDITIONAL_PREDICTIVE"
+    sesoi:
+      delta_log_loss: -0.005
+      delta_brier: -0.002
+  P6_BREACHED_RECOVERY_SETTLEMENT:
+    category: 3
+    family: "F5"
+    knowledge_class: "CONDITIONAL_PREDICTIVE"
+    sesoi:
+      delta_log_loss: -0.005
+      delta_brier: -0.002
+
+promotion_and_stop_rules:
+  predictive_promotion_criteria:
+    require_oos_log_loss_and_brier_gain: true
+    min_fold_win_count: 3
+    max_ece_degradation: 0.01
+    min_epv_cluster_dev: 5
+    min_subgroup_coverage: 0.05
+    require_post_zero_fee_consistency_for_flow: true
+  descriptive_falsification_promotion_criteria:
+    require_cluster_ci_or_tost_support: true
+    min_expected_confirm_power: 0.70

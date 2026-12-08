@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "stage": "MRD_V1_D0",
+  "checked_at_utc": "2026-12-01T08:40:00Z",
+  "intended_use": "purely personal, private, non-production independent statistical science research (no commercialization, no redistribution, no live execution)",
+  "user_authorization_ref": "2026-12-01T16:34+08:00",
+  "sources": [
+    {
+      "source_id": "BINANCE_VISION_SPOT_1M",
+      "priority": "P0_PRIMARY_SPOT",
+      "instrument": "BTCUSDT",
+      "market": "binance_spot",
+      "access_url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-{YYYY-MM}.zip",
+      "terms_url": "https://raw.githubusercontent.com/binance/binance-public-data/master/TERMS_AND_CONDITIONS.md",
+      "terms_version": "1.0 (Last Updated 2026-08-26)",
+      "license": "CC BY-NC-SA 4.0 + Binance Vision Dataset Terms",
+      "key_clauses": [
+        "§2.4: Derived data/models governed by Vision Dataset Terms.",
+        "§3.4: Commercial utilization strictly excluded without written enterprise agreement.",
+        "§4.1: Permitted for purely personal non-production research/backtesting.",
+        "§4.2-4.4: Prohibits live execution, commercial orders, signal distribution, commercial products.",
+        "§4.5: Attribution + CC BY-NC-SA 4.0 if redistributed (project policy: no redistribution).",
+        "§7.1: Official archive download protocol."
+      ],
+      "permission_by_use": {
+        "download": "PASS",
+        "private_research": "PASS",
+        "cloud_processing": "PASS",
+        "derived_statistics_model": "CONDITIONAL_NON_PRODUCTION_CC_BY_NC_SA",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "local_existing_coverage": "2022-11..2026-10 (48 monthly ZIP+CHECKSUM+Parquet in data_vault/raw_readonly)",
+      "missing_target_coverage": "2020-11..2022-10 (24 monthly ZIP+CHECKSUM authorized under Scope B)",
+      "decision": "APPROVED_P0_PRIMARY"
+    },
+    {
+      "source_id": "MIRRORMIRAGE_BINANCE_SPOT",
+      "priority": "P0_BACKUP",
+      "access_url": "https://huggingface.co/datasets/MirrorMirage/binance-spot-ohlcv/tree/d4265ab1c75ba0f107ed3b9cff91026c2c9986e4/spot",
+      "permission_by_use": {
+        "download": "CONDITIONAL",
+        "private_research": "CONDITIONAL",
+        "cloud_processing": "CONDITIONAL",
+        "derived_statistics_model": "CONDITIONAL_UPSTREAM_BINANCE",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "NOT_USED_OFFICIAL_VISION_SELECTED"
+    },
+    {
+      "source_id": "DERIBIT_OFFICIAL_DELIVERY_EXISTING",
+      "priority": "P0_DELIVERY_LABELS",
+      "instrument": "BTC-USD",
+      "local_path": "data_vault/raw_readonly/deribit_delivery/btc_usd_delivery_prices.parquet",
+      "local_raw_path": "data_vault/raw_readonly/raw_archives/deribit_delivery_raw.json",
+      "local_sha256": "156311DB8DB9CF66BE50EACDE34B6FC5B49D4F550078B33A549821FD76AC7864",
+      "local_rows_reported": 2681,
+      "terms_url": "https://support.deribit.com/hc/en-us/articles/25944532191645-Deribit-Exchange-Membership-Terms-Deribit-FZE",
+      "key_clauses": [
+        "§2.10: Market data and derived data are for personal use only; processing/reselling/publishing outside personal use prohibited without prior written approval.",
+        "§27.1(i): Prohibits systematic or automated data collection/scraping/harvesting on Deribit systems."
+      ],
+      "permission_by_use": {
+        "download": "SKIPPED_EXISTING_ASSET_REUSE_ONLY",
+        "private_research": "PASS",
+        "cloud_processing": "PASS",
+        "derived_statistics_model": "CONDITIONAL_PERSONAL_NON_PRODUCTION",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "APPROVED_EXISTING_REUSE_ONLY_NO_NEW_API_HARVEST"
+    },
+    {
+      "source_id": "DERIBIT_INDEX_1H_EXISTING",
+      "priority": "P0_REUSE_LOWFREQ",
+      "local_path": "data_vault/raw_readonly/deribit_index_1h/btc_usd_index_1h.parquet",
+      "local_sha256": "EC4BEFB35DFDB1A897858A2259F38E8C36F9147A1AAA5C2CE46ECBAA71D024D9",
+      "local_rows_reported": 35064,
+      "permission_by_use": {
+        "download": "SKIPPED_EXISTING_ASSET_REUSE_ONLY",
+        "private_research": "PASS",
+        "cloud_processing": "PASS",
+        "derived_statistics_model": "CONDITIONAL_PERSONAL_NON_PRODUCTION",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "APPROVED_EXISTING_REUSE_ONLY"
+    },
+    {
+      "source_id": "DERIBIT_INDEX_1M_SAMPLE_EXISTING",
+      "priority": "P0_REUSE_VALIDATION_PROXY",
+      "local_path": "data_vault/raw_readonly/deribit_index_1m_sample/btc_usd_index_1m_sample.parquet",
+      "local_sha256": "DC7A82491FBCA809707B3F74C8C7D832578F387E3E3BE5F500927B1013BC5FA0",
+      "local_rows_reported": 5657,
+      "permission_by_use": {
+        "download": "SKIPPED_EXISTING_ASSET_REUSE_ONLY",
+        "private_research": "PASS",
+        "cloud_processing": "PASS",
+        "derived_statistics_model": "CONDITIONAL_PERSONAL_NON_PRODUCTION",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "APPROVED_EXISTING_REUSE_ONLY"
+    },
+    {
+      "source_id": "DERIBIT_TWAP_SAMPLE_EXISTING",
+      "priority": "P0_REUSE_VALIDATION_PROXY",
+      "local_path": "data_vault/raw_readonly/deribit_index_twap_sample/twap_windows_1m.parquet",
+      "local_sha256": "8A62231C7EA9EA4811AC79E563FAC7B0EFAB6624E2F87F30D40842A819EA7304",
+      "local_rows_reported": 1436,
+      "permission_by_use": {
+        "download": "SKIPPED_EXISTING_ASSET_REUSE_ONLY",
+        "private_research": "PASS",
+        "cloud_processing": "PASS",
+        "derived_statistics_model": "CONDITIONAL_PERSONAL_NON_PRODUCTION",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "APPROVED_EXISTING_REUSE_ONLY"
+    },
+    {
+      "source_id": "DERIBIT_P1_OPTIONAL_API",
+      "priority": "P1_OPTIONAL",
+      "endpoints": ["get_volatility_index_data", "get_tradingview_chart_data", "get_funding_rate_history", "get_delivery_prices"],
+      "permission_by_use": {
+        "download": "DENIED_BY_POLICY_27_1_I_AUTOMATED_HARVEST_RISK",
+        "private_research": "DEFERRED",
+        "cloud_processing": "DEFERRED",
+        "derived_statistics_model": "DEFERRED",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "SKIPPED_NON_BLOCKING_REUSE_EXISTING_ONLY"
+    },
+    {
+      "source_id": "PAID_AND_DEFERRED_SOURCES",
+      "priority": "DEFERRED",
+      "includes": ["Tardis paid/raw", "Bitstamp/Kraken M1/M2", "full options chain/orderbook/ticks"],
+      "permission_by_use": {
+        "download": "DENIED_ZERO_BUDGET",
+        "private_research": "DEFERRED",
+        "cloud_processing": "DEFERRED",
+        "derived_statistics_model": "DEFERRED",
+        "production_trading": "DENIED",
+        "redistribution": "DENIED"
+      },
+      "decision": "DEFERRED_ZERO_BUDGET"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "plugin": "cap_v1_static_mre",
+  "version": "player_initial_system@3.0-cap-static-mre+render-1.3-cap-mre",
+  "include_cognitive_notes": true,
+  "prompt_file": "deploy/cognitive/cap_v1/prompt_cap_v1_static_mre.json",
+  "_comment": "NON-ACTIVATING EXAMPLE ONLY (CCE-CAP-V1 Arm B: static financial-semantic MRE candidate, held behind prospective confirmation gate). Production deploy/cognitive/active.json remains default_v1."
+}

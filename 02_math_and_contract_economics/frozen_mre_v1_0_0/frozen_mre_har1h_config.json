@@ -1,0 +1,110 @@
+{
+  "schema": "mre_fhs_har_1h_dow_config@1.0.0",
+  "asset_id": "MRE_FHS_HAR_1H_DOW_V1",
+  "contract_version": "mre_fhs_har_1h_dow@1.0.0",
+  "distribution_method": "FHS_HAR_RV_DOW_1H_CENTERED_DERIBIT_INDEX_R16",
+  "frozen_at_utc": "2026-12-07T14:16:17.427841+00:00",
+  "verdict": "MATHEMATICAL_ASSET_ACCEPTED_WITH_LIMITS",
+  "co_flag": "DATA_LIMITED",
+  "replaces_frozen_fhs_v12": false,
+  "preserves_frozen_fhs_v12_untouched": true,
+  "data_feed_contract": {
+    "venue": "Deribit",
+    "index_name": "btc_usd",
+    "sampling_frequency": "1h closed UTC bars",
+    "extra_external_exchange_required": false,
+    "lookback_hours_required": 672,
+    "decision_clock_utc": "16:00:00Z (VALID [15.70h, 16.05h], LIMITED [15.00h, 15.70h))",
+    "expiry_clock_utc": "08:00:00Z next day (official 30m TWAP delivery)",
+    "rv_formula": "sqrt((365*24/H) * sum_{k=1}^{H} (ln(I_k / I_{k-1}))^2)"
+  },
+  "estimation_details": {
+    "target": "ln(RV_16h_fwd_1h_ann)",
+    "training_span_utc": [
+      "2022-11-16",
+      "2026-12-02"
+    ],
+    "training_cycles": 1478,
+    "ridge_penalty_non_intercept": 0.0001,
+    "rv_floor_ann": 0.02,
+    "retransformation": "Duan (1983) nonparametric smearing clipped to [-2, +2]",
+    "ar_persistence_sum": 0.870555,
+    "stationary": true
+  },
+  "frozen_params_full1478": {
+    "beta_const": -0.226731,
+    "beta_log_rv1d": 0.376143,
+    "beta_log_rv7d": 0.337543,
+    "beta_log_rv28d": 0.156869,
+    "beta_fri": -0.277249,
+    "beta_sat": -0.517171,
+    "beta_sun": 0.231317,
+    "duan_smear_vol": 1.102557,
+    "duan_smear_var": 1.524699,
+    "rv_floor_ann": 0.02
+  },
+  "purged_fold_1463_comparison": [
+    -0.22034,
+    0.375421,
+    0.342576,
+    0.159059,
+    -0.279312,
+    -0.516069,
+    0.232048
+  ],
+  "residual_pool_contract": {
+    "file": "frozen_mre_har1h_pool_ext1223.json",
+    "n_samples": 1223,
+    "span_utc": [
+      "2023-07-29",
+      "2026-12-02"
+    ],
+    "pool_sha256": "34AF34376A00E9D83EF6D98BF848C1FEE8E1FBA101B02969E087564DD0A0FE7B",
+    "file_sha256": "F637E46652FAF1C8CDDE2E71DBA85B2D08A1EA464A0940AB376172E5F1C6FE6E",
+    "zero_in_sample_backfill": true,
+    "centering_rule": "Zero-mean causal subtraction z_c = z - mean(z)"
+  },
+  "applicability_boundaries": {
+    "horizon_valid_h": [
+      15.7,
+      16.05
+    ],
+    "horizon_limited_h": [
+      15.0,
+      15.7
+    ],
+    "scale_ann_hard_bounds": [
+      0.05,
+      3.0
+    ],
+    "scale_ann_support_bounds": [
+      0.15,
+      1.25
+    ],
+    "har_ratio_limited_gt": 1.5,
+    "rv_ratio_post_spike_limited_gt": 2.0,
+    "min_payout_count_valid": 20,
+    "max_top1_share_valid": 0.35,
+    "max_top3_share_valid": 0.65,
+    "calm_to_shock_blind_spot": "Zero-warning jumps from low-vol regime cannot be forecast from historical RV.",
+    "put_unbounded_btc_note": true,
+    "dynamic_m1_tp85_cost_included": false
+  },
+  "ext633_replay_verification": {
+    "n_cycles": 633,
+    "quality_status_counts": {
+      "VALID": 564,
+      "LIMITED": 69,
+      "UNAVAILABLE": 0
+    },
+    "mean_put_P_pct": 19.843,
+    "mean_put_R_ubtc": 206.67,
+    "mean_call_P_pct": 20.824,
+    "mean_call_R_ubtc": 194.41,
+    "max_identity_err_R_minus_PD_btc": 1.6263032587282567e-19,
+    "max_decimal_err_btc": 9.75781955236954e-18,
+    "latency_median_us": 395.2,
+    "latency_p95_us": 424.0
+  },
+  "core_module_sha256": "F446E2FF0CC6F2BB7082DA86DC3F3A01F5A925B8C2D50D8CA88C7846BB40FEE7"
+}

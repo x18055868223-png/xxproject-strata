@@ -1,0 +1,2275 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "mrd-v1",
+  "generated_at_utc": "2026-12-01T09:03:58.855349+00:00",
+  "bucket": "gs://xxproject",
+  "window_utc": [
+    "2020-11-01T00:00:00+00:00",
+    "2026-11-01T00:00:00+00:00"
+  ],
+  "object_counts": {
+    "total_custody_objects": 225,
+    "binance_raw_zip_and_checksum": 144,
+    "binance_canonical_parquet": 72,
+    "deribit_raw": 1,
+    "deribit_canonical_parquet": 5
+  },
+  "total_custody_bytes": 333704760,
+  "total_all_buckets_bytes": 391010854,
+  "storage_cap_bytes": 10737418240,
+  "exposure_governance": {
+    "early_24m_2020_11_to_2022_10": "CUSTODY_ARCHIVE_ONLY_PENDING_EXPOSURE_AUDIT",
+    "dev_2022_11_to_2025_03": "FROZEN_DEV_ELIGIBLE",
+    "confirm_and_holdout": "USED_HISTORICAL_SPENT"
+  },
+  "license_scope": "Personal, private, non-production research only (Binance Vision CC BY-NC-SA 4.0; Deribit FZE §2.10 & §27.1(i)).",
+  "objects": [
+    {
+      "uri": "gs://xxproject/canary/synth_custody_canary.json#1796115038760558",
+      "name": "canary/synth_custody_canary.json",
+      "bytes": 161,
+      "generation": "1796115038760558",
+      "md5_hex": "FE30326997F10C42CAB922312DFE9C3D",
+      "crc32c": "Rz6o3A==",
+      "updated": "2026-12-01T08:50:38.769000+00:00"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2020-11.parquet#1796115166390562",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2020-11.parquet",
+      "bytes": 3143352,
+      "generation": "1796115166390562",
+      "md5_hex": "9409E64EA72A8BADCACF26A64066A532",
+      "crc32c": "0VKa5A==",
+      "updated": "2026-12-01T08:52:46.398000+00:00",
+      "sha256": "F458D1DB7C0045643884C56BA3E6B65F6B2175BC13D844BECCCEB24150B47243"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2020-12.parquet#1796115187333758",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2020-12.parquet",
+      "bytes": 3298520,
+      "generation": "1796115187333758",
+      "md5_hex": "B881015A0B19AB0E6E0DBD80CBA45C58",
+      "crc32c": "xpvGQg==",
+      "updated": "2026-12-01T08:53:07.343000+00:00",
+      "sha256": "86D230C8697C7BABA66A5BD8A150FCD7B659155AB7FA66A500ADE0957D17AA3C"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-01.parquet#1796115208707496",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-01.parquet",
+      "bytes": 3466569,
+      "generation": "1796115208707496",
+      "md5_hex": "99CFF668BA077B563681C5011114A69F",
+      "crc32c": "nfdVvQ==",
+      "updated": "2026-12-01T08:53:28.715000+00:00",
+      "sha256": "2E713EAE70CEBFC5AC2A66A9936943338DF01FDDF136882B2040551FFB5239E0"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-02.parquet#1796115229603524",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-02.parquet",
+      "bytes": 3116244,
+      "generation": "1796115229603524",
+      "md5_hex": "D125EA8A695911C097DB5C8806A505A5",
+      "crc32c": "8edbHw==",
+      "updated": "2026-12-01T08:53:49.610000+00:00",
+      "sha256": "E859A3DE76EA71F861441A5E7E201A219192FF4D90D5E4A28844A61B7FFAAFA3"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-03.parquet#1796115253497497",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-03.parquet",
+      "bytes": 3408477,
+      "generation": "1796115253497497",
+      "md5_hex": "9FADFBE470E52364E65F42ADEB90B898",
+      "crc32c": "79a+hw==",
+      "updated": "2026-12-01T08:54:13.504000+00:00",
+      "sha256": "AE21CB3F2AFF64AD0BA9F0C0A614ED6B74FAAE9CFF470101C4BF66DAB09C4928"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-04.parquet#1796115275340521",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-04.parquet",
+      "bytes": 3309264,
+      "generation": "1796115275340521",
+      "md5_hex": "FCDBFF8F11935928A928FB1186B58892",
+      "crc32c": "XLx8HQ==",
+      "updated": "2026-12-01T08:54:35.347000+00:00",
+      "sha256": "1C41800616A20CD2E156781D6C6F671118E58ED6ABDD3D810B76A5EE56F38874"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-05.parquet#1796115297773736",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-05.parquet",
+      "bytes": 3453657,
+      "generation": "1796115297773736",
+      "md5_hex": "9D7EC428FA699366B159CFE81F315439",
+      "crc32c": "ed6Ohw==",
+      "updated": "2026-12-01T08:54:57.782000+00:00",
+      "sha256": "7136ED62F9008BC4226E33BE9927EC1DC19AFD7A92E8494DBB1663BEB426E458"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-06.parquet#1796115321342625",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-06.parquet",
+      "bytes": 3317876,
+      "generation": "1796115321342625",
+      "md5_hex": "87C21DDE9F108FB96AD9FBFB6B43E3C3",
+      "crc32c": "8rCw8Q==",
+      "updated": "2026-12-01T08:55:21.350000+00:00",
+      "sha256": "9CC0FBF7D3F585F977551D5072E96AD921EEB76336A933609EBA2847AB3D6150"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-07.parquet#1796115341855689",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-07.parquet",
+      "bytes": 3364356,
+      "generation": "1796115341855689",
+      "md5_hex": "5DF737235487DAC21C0DFBA0187DD53C",
+      "crc32c": "QBjv9g==",
+      "updated": "2026-12-01T08:55:41.864000+00:00",
+      "sha256": "C2499FCE88E238BACCAA1602DA0F1BC499D4C7DB2733EB275EB504C43CEF4971"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-08.parquet#1796115363995508",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-08.parquet",
+      "bytes": 3360146,
+      "generation": "1796115363995508",
+      "md5_hex": "028E6F9A59A2832701F6576EB48CCE30",
+      "crc32c": "Q5ooQQ==",
+      "updated": "2026-12-01T08:56:04.001000+00:00",
+      "sha256": "9298B8BC44F4E68C4E7B3E083BCA959F03F6091704B91B2F56023DB3092E8C0D"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-09.parquet#1796115386345597",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-09.parquet",
+      "bytes": 3275844,
+      "generation": "1796115386345597",
+      "md5_hex": "0CB311EC9FF12D89CD51B987EAD7DA5F",
+      "crc32c": "JSZz1w==",
+      "updated": "2026-12-01T08:56:26.353000+00:00",
+      "sha256": "7520C70557846C0C4BADE48531824ADC42FA13A3F8F658A940B05DA8A6A3FE76"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-10.parquet#1796115410921766",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-10.parquet",
+      "bytes": 3417329,
+      "generation": "1796115410921766",
+      "md5_hex": "E8AE150D094E127645A0D5A1B574F995",
+      "crc32c": "NG7CwA==",
+      "updated": "2026-12-01T08:56:50.928000+00:00",
+      "sha256": "121A1A404E7BB728E8D7EE7BEA39367D60B0CAD846287D3C2D0318FF2AA16AC5"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-11.parquet#1796115432400975",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-11.parquet",
+      "bytes": 3296371,
+      "generation": "1796115432400975",
+      "md5_hex": "335F78BFB19F6E1D4B93599A74C1E34E",
+      "crc32c": "uZb0HA==",
+      "updated": "2026-12-01T08:57:12.410000+00:00",
+      "sha256": "FBAF07B691EB35FFA687CA760D8522C3EC85888BE15AAA9272E0912584FBD75F"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-12.parquet#1796115452897650",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2021-12.parquet",
+      "bytes": 3384301,
+      "generation": "1796115452897650",
+      "md5_hex": "EEB0A32AD8848B2BFA01BF5B14A00FC9",
+      "crc32c": "y37jMA==",
+      "updated": "2026-12-01T08:57:32.903000+00:00",
+      "sha256": "AC478CB94B034C7931219448C66567D9B3A39294D97FD0C7F291DB45205EFFB4"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-01.parquet#1796115474797220",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-01.parquet",
+      "bytes": 3341861,
+      "generation": "1796115474797220",
+      "md5_hex": "DC137198CEB4AF50E4072881A354308A",
+      "crc32c": "D/2BeA==",
+      "updated": "2026-12-01T08:57:54.807000+00:00",
+      "sha256": "F677C0B3096EBDF1240323884045A2F95B27E564B4956FA92BB79B53E9305778"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-02.parquet#1796115496826794",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-02.parquet",
+      "bytes": 3096918,
+      "generation": "1796115496826794",
+      "md5_hex": "94030A16986F54C46F5BCD3FA05A67D8",
+      "crc32c": "vScqrQ==",
+      "updated": "2026-12-01T08:58:16.835000+00:00",
+      "sha256": "98B0FDA496C912064CDF6810F16E42ADD075F4B1876F80AB723632E3422D8EB5"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-03.parquet#1796115517929298",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-03.parquet",
+      "bytes": 3324165,
+      "generation": "1796115517929298",
+      "md5_hex": "141BD7722DEED87C26E23D77EE256625",
+      "crc32c": "W2EB/Q==",
+      "updated": "2026-12-01T08:58:37.936000+00:00",
+      "sha256": "DC9388719B8EF9B683571FE125B5415633520B9017B6EDDB519322D777888C88"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-04.parquet#1796115540170055",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-04.parquet",
+      "bytes": 3196818,
+      "generation": "1796115540170055",
+      "md5_hex": "C497A2E9B2F5181974270E6490627B36",
+      "crc32c": "QgcEMQ==",
+      "updated": "2026-12-01T08:59:00.178000+00:00",
+      "sha256": "42EF5D049A97EECE4D99995F3E2365B40D78FE031CB2F6ACC3AD67AF25BEC67E"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-05.parquet#1796115562139861",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-05.parquet",
+      "bytes": 3378975,
+      "generation": "1796115562139861",
+      "md5_hex": "99598C67B69DABA2190C6906130BC4E8",
+      "crc32c": "txuwuw==",
+      "updated": "2026-12-01T08:59:22.147000+00:00",
+      "sha256": "2557176779C3FF17B40AE40BA439C0B0FD85A8EA2A5B18C1C5F2B85030A84BCF"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-06.parquet#1796115583766189",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-06.parquet",
+      "bytes": 3234008,
+      "generation": "1796115583766189",
+      "md5_hex": "45C4988573A5FFFEE00866BEAC3BF1E7",
+      "crc32c": "9Pa/ag==",
+      "updated": "2026-12-01T08:59:43.772000+00:00",
+      "sha256": "376932920AF1A21B8E7B3C759EBF067F15ED845531D757FD0DD50219DFDA4156"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-07.parquet#1796115605521430",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-07.parquet",
+      "bytes": 3357192,
+      "generation": "1796115605521430",
+      "md5_hex": "4B16880AFCEFDF369E1A3600CB77A124",
+      "crc32c": "puLPyg==",
+      "updated": "2026-12-01T09:00:05.558000+00:00",
+      "sha256": "1AC3311BC65FB32FFF80A909B55AACB2A88896E6A4FABCF4775E4248F1E06546"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-08.parquet#1796115624574035",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-08.parquet",
+      "bytes": 3290754,
+      "generation": "1796115624574035",
+      "md5_hex": "9DA96AB6286DB65831C14E6C12D29852",
+      "crc32c": "CrdlyQ==",
+      "updated": "2026-12-01T09:00:24.582000+00:00",
+      "sha256": "424B563A1C880BD980F4254DA24DB1A31040D8207FC6D393DC54F1437567B33A"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-09.parquet#1796115676828739",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-09.parquet",
+      "bytes": 3159868,
+      "generation": "1796115676828739",
+      "md5_hex": "398B6D42E71347DB8E9078B6C13297AA",
+      "crc32c": "v+bT+g==",
+      "updated": "2026-12-01T09:01:16.835000+00:00",
+      "sha256": "51C734408D076FA9B9393BAC4F21C5F3FADCF7778D28F06D2D9261147F42027D"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-10.parquet#1796115699659092",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-10.parquet",
+      "bytes": 3238622,
+      "generation": "1796115699659092",
+      "md5_hex": "B73F746B8098EDF89374D6F2AFCB5BD8",
+      "crc32c": "icImcQ==",
+      "updated": "2026-12-01T09:01:39.666000+00:00",
+      "sha256": "65C3A096BB7C3D12339923DE277C16B01A2A690E9F2E72953E5F0D90EC9F9332"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-11.parquet#1796115071164505",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-11.parquet",
+      "bytes": 2005302,
+      "generation": "1796115071164505",
+      "md5_hex": "91C5D296C475A8819F21796648447285",
+      "crc32c": "Jnagmw==",
+      "updated": "2026-12-01T08:51:11.171000+00:00",
+      "sha256": "CB7629D85F0F6472F1EB213D29E5C369A5336E8BF244A35D6515BADD6475B1D9"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-12.parquet#1796115065390910",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2022-12.parquet",
+      "bytes": 2024607,
+      "generation": "1796115065390910",
+      "md5_hex": "AC3ADDE8BA523B094DB3D0BAEB081F92",
+      "crc32c": "CbCZRA==",
+      "updated": "2026-12-01T08:51:05.398000+00:00",
+      "sha256": "030B992D24CFB9291890F7E4E5C4CFD44F20EBAD99FE8D89F74E54C2C354B6ED"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-01.parquet#1796115063560630",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-01.parquet",
+      "bytes": 2063306,
+      "generation": "1796115063560630",
+      "md5_hex": "22A7900F73D34180E301BB5F7D17C50A",
+      "crc32c": "DCG0BQ==",
+      "updated": "2026-12-01T08:51:03.568000+00:00",
+      "sha256": "7976C711D50A16BA5375A961EA22F2309D0E7A36304D3A51297409FDD70FBEAA"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-02.parquet#1796115074958399",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-02.parquet",
+      "bytes": 1882575,
+      "generation": "1796115074958399",
+      "md5_hex": "6A790342D88E182C972C74BB2D6BEF09",
+      "crc32c": "K0tFjw==",
+      "updated": "2026-12-01T08:51:14.965000+00:00",
+      "sha256": "934DE029A3C66D72DACF86952266F0F3EB2566256017E683F3D6D6A6D528752D"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-03.parquet#1796115063420377",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-03.parquet",
+      "bytes": 2094174,
+      "generation": "1796115063420377",
+      "md5_hex": "62BE95D7A77C36E2B3BBDEEAC15930BA",
+      "crc32c": "6JMecw==",
+      "updated": "2026-12-01T08:51:03.435000+00:00",
+      "sha256": "72EE7263046B244FB886F276FB8A2A0A39A323924E4B0CB5D23BB4EBFDF1417F"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-04.parquet#1796115080236396",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-04.parquet",
+      "bytes": 1971383,
+      "generation": "1796115080236396",
+      "md5_hex": "3EB289357FEB953AFABCC7D58C958CED",
+      "crc32c": "SbQfMQ==",
+      "updated": "2026-12-01T08:51:20.243000+00:00",
+      "sha256": "58B5B219AAEBCA6D2169B9B9B9DFC85506D5770842F1501B38AB54A8A57BCF3C"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-05.parquet#1796115072917584",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-05.parquet",
+      "bytes": 2040240,
+      "generation": "1796115072917584",
+      "md5_hex": "8D8363368B4762CEFAD58A9BCD39CBA3",
+      "crc32c": "aJPfPw==",
+      "updated": "2026-12-01T08:51:12.925000+00:00",
+      "sha256": "F0D27D59991873DDB73C0C77BC724672BDE9B8BD5817AFB64B6E354B880F12EC"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-06.parquet#1796115075434896",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-06.parquet",
+      "bytes": 1970393,
+      "generation": "1796115075434896",
+      "md5_hex": "F9184EA9764C55AEED682CC6F39BA594",
+      "crc32c": "EmsxNA==",
+      "updated": "2026-12-01T08:51:15.442000+00:00",
+      "sha256": "831C92A566B150ED9CC3301760BBE5D4B06860E78DEC0250DAD95C421893F429"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-07.parquet#1796115082114904",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-07.parquet",
+      "bytes": 1989544,
+      "generation": "1796115082114904",
+      "md5_hex": "31E0CB9033873ED2EFD728DEDB602409",
+      "crc32c": "Mn2+Rw==",
+      "updated": "2026-12-01T08:51:22.121000+00:00",
+      "sha256": "04D967DDA33C78EB1B2ED1D0FB1D4F4BC4F8616D521CBCAA3A78DE2273081CD8"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-08.parquet#1796115083278267",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-08.parquet",
+      "bytes": 1974292,
+      "generation": "1796115083278267",
+      "md5_hex": "E6EB72BF125FBBB0899044AFE78BC7A4",
+      "crc32c": "kWtuPg==",
+      "updated": "2026-12-01T08:51:23.285000+00:00",
+      "sha256": "1650C850CF3E737C2218B22C1B3747584F228B2F794DC85D611B9A26B501CA20"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-09.parquet#1796115084502610",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-09.parquet",
+      "bytes": 1938179,
+      "generation": "1796115084502610",
+      "md5_hex": "99FE279A7D1BB08C7209E6270304219B",
+      "crc32c": "Rbc89g==",
+      "updated": "2026-12-01T08:51:24.510000+00:00",
+      "sha256": "3BF8ADFFDB50E04BA9EDF4607401C43D44635BA23DFF2FC1C8DAD8F036D7FBAF"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-10.parquet#1796115089700873",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-10.parquet",
+      "bytes": 2032413,
+      "generation": "1796115089700873",
+      "md5_hex": "01274FDFF23DD535D739EE885052E1A5",
+      "crc32c": "NC9taA==",
+      "updated": "2026-12-01T08:51:29.707000+00:00",
+      "sha256": "3737AAF4D0618CE9C641C9A6572FE8D2580AAE1B88CF3D7BECC0D52DB886B4DE"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-11.parquet#1796115093568833",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-11.parquet",
+      "bytes": 1970748,
+      "generation": "1796115093568833",
+      "md5_hex": "988973FEE1E2C16DEEC22EAECE2A33AA",
+      "crc32c": "VpEQnA==",
+      "updated": "2026-12-01T08:51:33.575000+00:00",
+      "sha256": "E57B1D45A02A1900276F06E369315448D5B82179919AFDE66F0AF2E3825149AE"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-12.parquet#1796115095854750",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2023-12.parquet",
+      "bytes": 2039446,
+      "generation": "1796115095854750",
+      "md5_hex": "EDBF853D6447E3000F84617D4AB2FF74",
+      "crc32c": "a8DvBA==",
+      "updated": "2026-12-01T08:51:35.864000+00:00",
+      "sha256": "38BB3F08CCB68AF73E847C97194695743ED039EDFC4291662254C0F30E8103E0"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-01.parquet#1796115097079360",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-01.parquet",
+      "bytes": 2052169,
+      "generation": "1796115097079360",
+      "md5_hex": "955C7037D78095C46055CDBD2802BB1C",
+      "crc32c": "Ya/ogg==",
+      "updated": "2026-12-01T08:51:37.085000+00:00",
+      "sha256": "F1E7D51BBCE6F5A8E2F8082CD1D144AAD9CA93F1555878BFE86861748E24E3B6"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-02.parquet#1796115100082773",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-02.parquet",
+      "bytes": 1916301,
+      "generation": "1796115100082773",
+      "md5_hex": "8EF9302D08C96360B9C77FB795E1B29B",
+      "crc32c": "Dz1Vew==",
+      "updated": "2026-12-01T08:51:40.090000+00:00",
+      "sha256": "72585C9E3B65EFC3A6FC47676E34AA60F805173890945A850F6AFA7D5059D3F2"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-03.parquet#1796115103816998",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-03.parquet",
+      "bytes": 2054150,
+      "generation": "1796115103816998",
+      "md5_hex": "7D0B78281C0B4D801120FDC2E6A0DEE7",
+      "crc32c": "FY6N1A==",
+      "updated": "2026-12-01T08:51:43.824000+00:00",
+      "sha256": "39EEE21BD5A6F33C489FC8885EEF7405C033B986F5637680B5AFB66639BDF733"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-04.parquet#1796115107366778",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-04.parquet",
+      "bytes": 1992002,
+      "generation": "1796115107366778",
+      "md5_hex": "38D5CE3DA57112319D24A74619EEB0F7",
+      "crc32c": "20Oedg==",
+      "updated": "2026-12-01T08:51:47.373000+00:00",
+      "sha256": "45FDFE4E38C03A48A2DAB411D8E984EAD4EB88368E4D72260BB4F7288BDAE9F3"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-05.parquet#1796115108238426",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-05.parquet",
+      "bytes": 2044677,
+      "generation": "1796115108238426",
+      "md5_hex": "8571224E5ED0E83963242BAA90F117C7",
+      "crc32c": "Z8/M6w==",
+      "updated": "2026-12-01T08:51:48.246000+00:00",
+      "sha256": "84032F0DDED52A4139174B406FCF38100E7B0C7BE3FD0F810EDFD28F0EFCD4E9"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-06.parquet#1796115110681085",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-06.parquet",
+      "bytes": 1956442,
+      "generation": "1796115110681085",
+      "md5_hex": "3DC0D16270C14E030B2193AE53BA39BE",
+      "crc32c": "guvecA==",
+      "updated": "2026-12-01T08:51:50.688000+00:00",
+      "sha256": "45C8CB3001D27985EF66A29DB23423A3ABE3D187FE562F1115AE54C32DE1C35A"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-07.parquet#1796115111217264",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-07.parquet",
+      "bytes": 2030981,
+      "generation": "1796115111217264",
+      "md5_hex": "81FE93C708F59D86D8791291AE83FD16",
+      "crc32c": "iyd8oA==",
+      "updated": "2026-12-01T08:51:51.225000+00:00",
+      "sha256": "FE052E04F53A20E0932D9CF8FDB8F13A174EDA042AE45B842602B963018712EE"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-08.parquet#1796114589014884",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-08.parquet",
+      "bytes": 2062874,
+      "generation": "1796114589014884",
+      "md5_hex": "3248685EBAE3EF6CA6D640477C63ADF7",
+      "crc32c": "ooJN5Q==",
+      "updated": "2026-12-01T08:43:09.023000+00:00",
+      "sha256": "5A6CB67C76059C95B3956390329F466171DAEEA2009AA952C70C5BA5955C7B5F"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-09.parquet#1796115117033168",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-09.parquet",
+      "bytes": 1965524,
+      "generation": "1796115117033168",
+      "md5_hex": "E616B15BDE2DB8C925EB2C0916541D53",
+      "crc32c": "K791fQ==",
+      "updated": "2026-12-01T08:51:57.039000+00:00",
+      "sha256": "5DD9A12F3ED106FEF17AFE7C30068A71BF5EDE906E9B939415C9E8CA78C36A23"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-10.parquet#1796115117552590",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-10.parquet",
+      "bytes": 2044650,
+      "generation": "1796115117552590",
+      "md5_hex": "ABC542F8551DBEB3887BB8BF9925F3D0",
+      "crc32c": "cJ/qfg==",
+      "updated": "2026-12-01T08:51:57.559000+00:00",
+      "sha256": "033B282833D31252465BDD7B0989DA13277B5DA61CCFB72FDBE56BB33A87A560"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-11.parquet#1796115122768516",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-11.parquet",
+      "bytes": 2003485,
+      "generation": "1796115122768516",
+      "md5_hex": "595D67C9876C8B993525DD5430450226",
+      "crc32c": "PXaVnA==",
+      "updated": "2026-12-01T08:52:02.775000+00:00",
+      "sha256": "731FE3296A4403997C5B04BD08CA77DE13B7B78D73046F7D9353A69DA27DBC0B"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-12.parquet#1796115123083006",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2024-12.parquet",
+      "bytes": 2105397,
+      "generation": "1796115123083006",
+      "md5_hex": "F527524F48AA56D393953768AC388900",
+      "crc32c": "pfDyyw==",
+      "updated": "2026-12-01T08:52:03.092000+00:00",
+      "sha256": "77FD713B09F6A151817A5D8B50F489B1AC4495CFB8C43951060001A7FB7B4BD7"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-01.parquet#1796115125969334",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-01.parquet",
+      "bytes": 2105286,
+      "generation": "1796115125969334",
+      "md5_hex": "AF7E01B4B64C4920ACCCCE114FD2C389",
+      "crc32c": "B4pPLg==",
+      "updated": "2026-12-01T08:52:05.978000+00:00",
+      "sha256": "406CB3ED3B5B32E910D7536231DF72086420F853A06812CC5321378C5FF376EC"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-02.parquet#1796115125754751",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-02.parquet",
+      "bytes": 1891634,
+      "generation": "1796115125754751",
+      "md5_hex": "84008126D2049625A9DF92BE046A9436",
+      "crc32c": "xuUFdg==",
+      "updated": "2026-12-01T08:52:05.761000+00:00",
+      "sha256": "DB8178142137BD6D5E6FB45B77FA9398B464250859F3BF615557F22FE7579149"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-03.parquet#1796115132760245",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-03.parquet",
+      "bytes": 2093855,
+      "generation": "1796115132760245",
+      "md5_hex": "1901C6CE90D4BE6A6C9B326F7202631E",
+      "crc32c": "oig4kg==",
+      "updated": "2026-12-01T08:52:12.767000+00:00",
+      "sha256": "E9678AB3D33C3B24FFD134B48A77187187B87F481B55C0A8D7F068755A403D0C"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-04.parquet#1796115130929751",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-04.parquet",
+      "bytes": 2027726,
+      "generation": "1796115130929751",
+      "md5_hex": "B93C9020BFA59A5D85EDB6FB77A496E3",
+      "crc32c": "ybjJlw==",
+      "updated": "2026-12-01T08:52:10.937000+00:00",
+      "sha256": "FA502C7B40FEBCF6D2BFF06A44B576C2F7AAF6AAC3D766A122F33E234C90170E"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-05.parquet#1796115136753776",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-05.parquet",
+      "bytes": 2081031,
+      "generation": "1796115136753776",
+      "md5_hex": "5EA884CC9E0FE06131ABD9CC143A7BD6",
+      "crc32c": "efolXQ==",
+      "updated": "2026-12-01T08:52:16.760000+00:00",
+      "sha256": "591B6CCDDB3452165534DFBF25FBF51D89E02DD7B263E53CCAAE40DC88957086"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-06.parquet#1796115132955428",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-06.parquet",
+      "bytes": 2007190,
+      "generation": "1796115132955428",
+      "md5_hex": "4B6C22DE383A6CD99593351613A6103F",
+      "crc32c": "acIdtg==",
+      "updated": "2026-12-01T08:52:12.962000+00:00",
+      "sha256": "F92FA6FB141293AB2156F9E7E34BD050188FDA7B81459B163D7929E5AEF10FE2"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-07.parquet#1796115141778634",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-07.parquet",
+      "bytes": 2066300,
+      "generation": "1796115141778634",
+      "md5_hex": "723F7C1C9C4C2AD54D7BA0CE28C3B946",
+      "crc32c": "+iSSsw==",
+      "updated": "2026-12-01T08:52:21.787000+00:00",
+      "sha256": "56251353374E301F9B3B29926EAD49FC0D818AD2235614EF484C385C06446C4D"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-08.parquet#1796115142623511",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-08.parquet",
+      "bytes": 2082402,
+      "generation": "1796115142623511",
+      "md5_hex": "36D0E30CB895A0A8312624D7F5A90345",
+      "crc32c": "vM3iyA==",
+      "updated": "2026-12-01T08:52:22.631000+00:00",
+      "sha256": "A6C8399668A53986D432A7338987AE25E5A10F98965A43F9E343CC6BDC2B8521"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-09.parquet#1796115142049854",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-09.parquet",
+      "bytes": 1988455,
+      "generation": "1796115142049854",
+      "md5_hex": "BA22E48DBF35631F782C07E24DEF0BDD",
+      "crc32c": "kIeS1w==",
+      "updated": "2026-12-01T08:52:22.055000+00:00",
+      "sha256": "F3F3D3C3CADFE37810283C14CE9C234CED0A9322D8F8E112AA713A64E3A2E141"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-10.parquet#1796115147767552",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-10.parquet",
+      "bytes": 2110175,
+      "generation": "1796115147767552",
+      "md5_hex": "0E7C99F32FFF57B4914EBD19482F26C9",
+      "crc32c": "OQGqow==",
+      "updated": "2026-12-01T08:52:27.774000+00:00",
+      "sha256": "6663365B16E1188C36766AEE6D0A3089AF196AC1E8B252EE2D1925232AB6DC4A"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-11.parquet#1796115153488945",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-11.parquet",
+      "bytes": 2031760,
+      "generation": "1796115153488945",
+      "md5_hex": "62BCBFB029E648F78CA0FE5F8AFA7D7E",
+      "crc32c": "ZEERXA==",
+      "updated": "2026-12-01T08:52:33.495000+00:00",
+      "sha256": "2EB78BB704D69713AFC74D1DEF9CB09D38DFF0203BE01970347067C7FCC2C18D"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-12.parquet#1796115151243392",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2025-12.parquet",
+      "bytes": 2082964,
+      "generation": "1796115151243392",
+      "md5_hex": "1E25F7029DE63B200B8C04E262A6E87E",
+      "crc32c": "PU8gBQ==",
+      "updated": "2026-12-01T08:52:31.251000+00:00",
+      "sha256": "133473E0DE536C65B5195C3A54133516D2C8BE4BCB072A4D31B0CB98ED0EC941"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-01.parquet#1796115152560572",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-01.parquet",
+      "bytes": 2084936,
+      "generation": "1796115152560572",
+      "md5_hex": "4E3182E8C6AAEC028050109BE873ECE0",
+      "crc32c": "7+8emw==",
+      "updated": "2026-12-01T08:52:32.569000+00:00",
+      "sha256": "8A9707ED1545A3434297EEE7BF1C4C51420DF31F27685048F14B7960EB6CBC88"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-02.parquet#1796115154651646",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-02.parquet",
+      "bytes": 1899301,
+      "generation": "1796115154651646",
+      "md5_hex": "15206937CB6AF56ABDB778442D291B1D",
+      "crc32c": "H1QoXA==",
+      "updated": "2026-12-01T08:52:34.658000+00:00",
+      "sha256": "5EA167DCFD93E28E54CCF0315F466795538E78BC7CC9D024015489F122E0F790"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-03.parquet#1796115159818606",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-03.parquet",
+      "bytes": 2105851,
+      "generation": "1796115159818606",
+      "md5_hex": "30146534BE91DE6EE19BF075D2C26EAC",
+      "crc32c": "geg2Ow==",
+      "updated": "2026-12-01T08:52:39.824000+00:00",
+      "sha256": "D5831A7F85C3967607EAA540AA343A1977D89402A2BD931615BF16D21B8BBC29"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-04.parquet#1796115161886971",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-04.parquet",
+      "bytes": 2015944,
+      "generation": "1796115161886971",
+      "md5_hex": "FD2DAB225B19EB1E2856CF831AA466C7",
+      "crc32c": "w9OSrQ==",
+      "updated": "2026-12-01T08:52:41.893000+00:00",
+      "sha256": "E7A2BA9F45EC2355094F4D200DBE327E09B75D44AD5502B50D3F0F95A746E5DC"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-05.parquet#1796115161912575",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-05.parquet",
+      "bytes": 2070223,
+      "generation": "1796115161912575",
+      "md5_hex": "670C1107DD26A50EFED5844B71357F1D",
+      "crc32c": "WcICFg==",
+      "updated": "2026-12-01T08:52:41.918000+00:00",
+      "sha256": "F4908537E5EBB2D0907269846AA83480B860846B5984ADCE6C46BFC4463ECAEB"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-06.parquet#1796115164833740",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-06.parquet",
+      "bytes": 2004792,
+      "generation": "1796115164833740",
+      "md5_hex": "98A2B3F92C30301707F37A03F268F684",
+      "crc32c": "U8ZBvg==",
+      "updated": "2026-12-01T08:52:44.841000+00:00",
+      "sha256": "52CF0047BB0C13CC8E2ED2B3CAFBE72BB6813F7975272EAC27F027C028C1E546"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-07.parquet#1796115166509239",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-07.parquet",
+      "bytes": 2052399,
+      "generation": "1796115166509239",
+      "md5_hex": "9D8E170CCC4F0E83D36EEECAE15DAC8A",
+      "crc32c": "n4sQag==",
+      "updated": "2026-12-01T08:52:46.515000+00:00",
+      "sha256": "7A53CB783C3AF7543A252EEBCAA0132C560924A992DD4955640822F6D84B0C96"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-08.parquet#1796115171386621",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-08.parquet",
+      "bytes": 2043251,
+      "generation": "1796115171386621",
+      "md5_hex": "B8692A711C3203406A14F54046E0C70B",
+      "crc32c": "dknOUg==",
+      "updated": "2026-12-01T08:52:51.395000+00:00",
+      "sha256": "EE05248C4B9DF04F0181288050B997B3611D607765A86A0D4D33E77C1AD38ABA"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-09.parquet#1796115171153083",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-09.parquet",
+      "bytes": 1979861,
+      "generation": "1796115171153083",
+      "md5_hex": "C8422C29C4B8BCAF598CBCF0C860DCB0",
+      "crc32c": "HGE0kg==",
+      "updated": "2026-12-01T08:52:51.161000+00:00",
+      "sha256": "499628E63EDF22BD9A116997BCEDE15FFC383383D6BCE3A29CA02D55B1D66502"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-10.parquet#1796115171958696",
+      "name": "canonical/mrd-v1/binance_spot_1m/BTCUSDT-1m-2026-10.parquet",
+      "bytes": 2043936,
+      "generation": "1796115171958696",
+      "md5_hex": "FF09EF3BED2E4EC29ADF88C35CA56F09",
+      "crc32c": "MdmiWw==",
+      "updated": "2026-12-01T08:52:51.966000+00:00",
+      "sha256": "4740BF75E6CE423CD4195038709D449492A7A5B0DACFAAC0BEF101724D96365D"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/deribit_existing/btc_usd_delivery_prices.parquet#1796114522759501",
+      "name": "canonical/mrd-v1/deribit_existing/btc_usd_delivery_prices.parquet",
+      "bytes": 26840,
+      "generation": "1796114522759501",
+      "md5_hex": "3F8C997D9E82CBBC5B99A33969159147",
+      "crc32c": "hKwxcw==",
+      "updated": "2026-12-01T08:42:02.768000+00:00",
+      "sha256": "156311DB8DB9CF66BE50EACDE34B6FC5B49D4F550078B33A549821FD76AC7864"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/deribit_existing/btc_usd_index_1h.parquet#1796114902522122",
+      "name": "canonical/mrd-v1/deribit_existing/btc_usd_index_1h.parquet",
+      "bytes": 878608,
+      "generation": "1796114902522122",
+      "md5_hex": "CF715DCDA29FEF477B11E74EBE9254D4",
+      "crc32c": "HcOtqQ==",
+      "updated": "2026-12-01T08:48:22.529000+00:00",
+      "sha256": "EC4BEFB35DFDB1A897858A2259F38E8C36F9147A1AAA5C2CE46ECBAA71D024D9"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/deribit_existing/btc_usd_index_1m_sample.parquet#1796114524515021",
+      "name": "canonical/mrd-v1/deribit_existing/btc_usd_index_1m_sample.parquet",
+      "bytes": 159506,
+      "generation": "1796114524515021",
+      "md5_hex": "EAB4FB43F3E8C27231326264C795B68B",
+      "crc32c": "+PiYWg==",
+      "updated": "2026-12-01T08:42:04.521000+00:00",
+      "sha256": "DC7A82491FBCA809707B3F74C8C7D832578F387E3E3BE5F500927B1013BC5FA0"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/deribit_existing/twap_windows_1m.parquet#1796114525500272",
+      "name": "canonical/mrd-v1/deribit_existing/twap_windows_1m.parquet",
+      "bytes": 48510,
+      "generation": "1796114525500272",
+      "md5_hex": "A944DF3633626E9B04A3D73C83032020",
+      "crc32c": "VQeUIg==",
+      "updated": "2026-12-01T08:42:05.508000+00:00",
+      "sha256": "8A62231C7EA9EA4811AC79E563FAC7B0EFAB6624E2F87F30D40842A819EA7304"
+    },
+    {
+      "uri": "gs://xxproject/canonical/mrd-v1/deribit_existing/twap_windows_summary.parquet#1796114517236257",
+      "name": "canonical/mrd-v1/deribit_existing/twap_windows_summary.parquet",
+      "bytes": 3127,
+      "generation": "1796114517236257",
+      "md5_hex": "CA784BC1185A0086BDBF2A7D28E57A50",
+      "crc32c": "zEp6Ng==",
+      "updated": "2026-12-01T08:41:57.245000+00:00",
+      "sha256": "04BA200BDE4DF1595C2AE1980E329D060C1DB0FD8283CF6D9F30B34EC36F8DDD"
+    },
+    {
+      "uri": "gs://xxproject/manifests/mrd-v1/d2_missing_24m_summary.json#1796115703315144",
+      "name": "manifests/mrd-v1/d2_missing_24m_summary.json",
+      "bytes": 28939,
+      "generation": "1796115703315144",
+      "md5_hex": "8D49435AE1AF9ADC87110D98715BEEFB",
+      "crc32c": "R3z2tg==",
+      "updated": "2026-12-01T09:01:43.321000+00:00"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-11.zip#1796115159051971",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-11.zip",
+      "bytes": 2228577,
+      "generation": "1796115159051971",
+      "md5_hex": "563958AD97A94C5E1A7C44D5571A3E22",
+      "crc32c": "BeOrjA==",
+      "updated": "2026-12-01T08:52:39.057000+00:00",
+      "sha256": "07FF8E3AA21D340A9E25C32644A4CD6C15E4280879D39815159EB5C858895488"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-11.zip.CHECKSUM#1796115152157130",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-11.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115152157130",
+      "md5_hex": "C390F9D856DB4DFC2DF324E5B7BBD098",
+      "crc32c": "1eUj+w==",
+      "updated": "2026-12-01T08:52:32.167000+00:00",
+      "sha256": "CC312803C2342D2232A5356E37499A5DB1C062F0E87AEB270CEC2674AD8A4304"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-12.zip#1796115180054214",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-12.zip",
+      "bytes": 2304125,
+      "generation": "1796115180054214",
+      "md5_hex": "28E8165C87D4F6192E54728FD48846D6",
+      "crc32c": "1GyNJQ==",
+      "updated": "2026-12-01T08:53:00.061000+00:00",
+      "sha256": "A53A9352FD808D10981F68191138B39EF142E15CA88E03A061309F1699419749"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-12.zip.CHECKSUM#1796115173455537",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2020-12.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115173455537",
+      "md5_hex": "7159B7E9BF791009E63BE78FF144E2BA",
+      "crc32c": "McRqUQ==",
+      "updated": "2026-12-01T08:52:53.466000+00:00",
+      "sha256": "6B9BFBDD4EEC50493E8D98E3503202DEECD4026944177651CF976E9D7D66954F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-01.zip#1796115201667117",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-01.zip",
+      "bytes": 2399851,
+      "generation": "1796115201667117",
+      "md5_hex": "256CDC43AA70CF181DC0C31FBC6A2D57",
+      "crc32c": "HysfEQ==",
+      "updated": "2026-12-01T08:53:21.675000+00:00",
+      "sha256": "9364A063EFA0604D5B9D2536FB68F922DA5AFA3D8F94A26A527471A1E2F87801"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-01.zip.CHECKSUM#1796115194999482",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-01.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115194999482",
+      "md5_hex": "8BDA2186A2B8D182F899ED334CCDC218",
+      "crc32c": "BKMKVg==",
+      "updated": "2026-12-01T08:53:15.005000+00:00",
+      "sha256": "48F283B451453332FEDA080B0A675C42D9DF529B70EECF933B756F849823336A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-02.zip#1796115222423996",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-02.zip",
+      "bytes": 2157176,
+      "generation": "1796115222423996",
+      "md5_hex": "EA8C96BEE90292A93763304E2045419B",
+      "crc32c": "z6g9wA==",
+      "updated": "2026-12-01T08:53:42.434000+00:00",
+      "sha256": "21723E4951BA30037CB8417278B7CF4A38D47C625B1CB5AC97864D539AE6D407"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-02.zip.CHECKSUM#1796115216120330",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-02.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115216120330",
+      "md5_hex": "629D7A0E240E46D2EF1BBD34E591D75D",
+      "crc32c": "uuwUng==",
+      "updated": "2026-12-01T08:53:36.129000+00:00",
+      "sha256": "CD696E7BB6C52CEAF14551A95E183E13276E5D9695F4A8568393323B90352AB8"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-03.zip#1796115245034971",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-03.zip",
+      "bytes": 2375057,
+      "generation": "1796115245034971",
+      "md5_hex": "7E7B3C1B27629E870F9895C52C1D904D",
+      "crc32c": "TddW5w==",
+      "updated": "2026-12-01T08:54:05.043000+00:00",
+      "sha256": "54387EC23E27440B220C693B94E97C21DBB3A82D3B7606FD8CFE9F40A69CC85B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-03.zip.CHECKSUM#1796115237230193",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-03.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115237230193",
+      "md5_hex": "E51AA166D09CFE66649330DDE3916A33",
+      "crc32c": "k45qbg==",
+      "updated": "2026-12-01T08:53:57.240000+00:00",
+      "sha256": "98D262588A2D0D4ADCB792E822F2A3536E734AD73D3588A07A88B1567FC0C1E8"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-04.zip#1796115267576130",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-04.zip",
+      "bytes": 2265385,
+      "generation": "1796115267576130",
+      "md5_hex": "83561FA33E57F88B4B11B2AD43B4D14C",
+      "crc32c": "NMdcDA==",
+      "updated": "2026-12-01T08:54:27.584000+00:00",
+      "sha256": "016EA34EE7E52C4783C1E03EC65C710361C1CCF228D3A4C0B44A4D0BAA859641"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-04.zip.CHECKSUM#1796115261117770",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-04.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115261117770",
+      "md5_hex": "71EB162B228E15064DB9CE64A5CE8EF9",
+      "crc32c": "vnbuVA==",
+      "updated": "2026-12-01T08:54:21.124000+00:00",
+      "sha256": "C43526463F085CAC189D8ADAF064ED7119A41994F9EBE116DA4C5A98410D1304"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-05.zip#1796115288628740",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-05.zip",
+      "bytes": 2407992,
+      "generation": "1796115288628740",
+      "md5_hex": "AA4D7F4D18482A92C79901181CED4A70",
+      "crc32c": "Y5J2dA==",
+      "updated": "2026-12-01T08:54:48.639000+00:00",
+      "sha256": "AFED5EC95EDE42509EDB5FFCE2D64C4AF0916CAC9878DF99B8BB15C8E7D1488A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-05.zip.CHECKSUM#1796115281963075",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-05.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115281963075",
+      "md5_hex": "2288906AF1941063E7DC7F5BDFB0CF61",
+      "crc32c": "Mxx6iQ==",
+      "updated": "2026-12-01T08:54:41.968000+00:00",
+      "sha256": "B441C01C5133510E57C10EBB8F7153344133781F42E604CBC10BC5802C2367CD"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-06.zip#1796115312755247",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-06.zip",
+      "bytes": 2299606,
+      "generation": "1796115312755247",
+      "md5_hex": "F98DD505125B2BCA9DC7B2314CA6C6C3",
+      "crc32c": "VrHmug==",
+      "updated": "2026-12-01T08:55:12.763000+00:00",
+      "sha256": "29FF5A78BE8701D67376D480041F93957F5D26B3435C9FEB48001A77AC973C62"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-06.zip.CHECKSUM#1796115305319751",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-06.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115305319751",
+      "md5_hex": "EC3D5BBEB378323343694F9733098846",
+      "crc32c": "YzNeJA==",
+      "updated": "2026-12-01T08:55:05.326000+00:00",
+      "sha256": "8D77336061D3BD41BA6322DEBA4829BC73C38F1071E3F4C7E2946876AAC04AE3"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-07.zip#1796115333335156",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-07.zip",
+      "bytes": 2322442,
+      "generation": "1796115333335156",
+      "md5_hex": "CAD22A0FC982B2BABC718BCD1FEB1DDC",
+      "crc32c": "Ml8QRw==",
+      "updated": "2026-12-01T08:55:33.343000+00:00",
+      "sha256": "B7BEFCE6203924E3C782AD19859BBE7D4FE38A2BD2D525101235CC6FC6FC10A8"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-07.zip.CHECKSUM#1796115327299931",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-07.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115327299931",
+      "md5_hex": "237112DB9D1A4A24D56F7B3E6EE89533",
+      "crc32c": "dLfTDw==",
+      "updated": "2026-12-01T08:55:27.306000+00:00",
+      "sha256": "FDF356F2F0EE0A8CB622B00E1B22EF82A400E6F2A48FA8A2D5762E610EF5693C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-08.zip#1796115356392008",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-08.zip",
+      "bytes": 2309698,
+      "generation": "1796115356392008",
+      "md5_hex": "3C41C049F4E6EA63C3EFF026BCE47F92",
+      "crc32c": "Sg/DBg==",
+      "updated": "2026-12-01T08:55:56.397000+00:00",
+      "sha256": "8E886C3AEB7EB625493E875BFAF181EEB5A316DAD424C86D042AD2C73CAD563B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-08.zip.CHECKSUM#1796115349072317",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-08.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115349072317",
+      "md5_hex": "95CAEAA21EEF45FA96ADAB28EC2D52C1",
+      "crc32c": "0FrLwQ==",
+      "updated": "2026-12-01T08:55:49.080000+00:00",
+      "sha256": "4C2C370669BAC15866081A45FFC9A5BD7B578351E75ED8070E99342DEFB48512"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-09.zip#1796115378993937",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-09.zip",
+      "bytes": 2172157,
+      "generation": "1796115378993937",
+      "md5_hex": "5F2630E7D17CA6FD3A2A3D8D3ACADE15",
+      "crc32c": "tSpi1Q==",
+      "updated": "2026-12-01T08:56:19.003000+00:00",
+      "sha256": "27EDB4A4623701BA3C5B3F6D4DE1848964ABB31188036236827FD28CF9BDB853"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-09.zip.CHECKSUM#1796115371741012",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-09.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115371741012",
+      "md5_hex": "DB0B4F02D5E53BC230A507B09EADA5E3",
+      "crc32c": "4gh3jQ==",
+      "updated": "2026-12-01T08:56:11.747000+00:00",
+      "sha256": "4A7EC240CD440FFCC7CB5A1CBD43A68D20EBBB05ABFB4D602948D69FC4DB20B0"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-10.zip#1796115403163495",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-10.zip",
+      "bytes": 2259946,
+      "generation": "1796115403163495",
+      "md5_hex": "946119F3BCFB430A8A7C1A4A4747E1CD",
+      "crc32c": "r0qNRA==",
+      "updated": "2026-12-01T08:56:43.171000+00:00",
+      "sha256": "AAD7E2FA6D48C33098B61AC5F7DBBBB4D4234222B5A5EBB4E9B1BBCED7670F3F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-10.zip.CHECKSUM#1796115393432465",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-10.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115393432465",
+      "md5_hex": "4F6CE9CCC0A47E4F03C8ABD082B5EAFB",
+      "crc32c": "ysGZHw==",
+      "updated": "2026-12-01T08:56:33.438000+00:00",
+      "sha256": "E5CE6786E1F5C590C46A294C319B1DC49DD4E408DB6EC6B6DFF1E4CCE6F13189"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-11.zip#1796115425479742",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-11.zip",
+      "bytes": 2183167,
+      "generation": "1796115425479742",
+      "md5_hex": "E25A6F7240AC69F2DF398CEF771F4174",
+      "crc32c": "8jCaiQ==",
+      "updated": "2026-12-01T08:57:05.488000+00:00",
+      "sha256": "CB4CF36E1590663A803B28261189A719FD00BC1D8EEF672378DF02A934862DF2"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-11.zip.CHECKSUM#1796115418469500",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-11.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115418469500",
+      "md5_hex": "F780B37B8FFB0CB5B87BDC432759EEC4",
+      "crc32c": "PrWvag==",
+      "updated": "2026-12-01T08:56:58.478000+00:00",
+      "sha256": "1E91166355979098176E561058FAC10053F326B399DFA45247B71BAEB49CE541"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-12.zip#1796115445810020",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-12.zip",
+      "bytes": 2242006,
+      "generation": "1796115445810020",
+      "md5_hex": "C8E102194B153E73D81B46FD4824E61B",
+      "crc32c": "JcAHLg==",
+      "updated": "2026-12-01T08:57:25.819000+00:00",
+      "sha256": "2B6C79547DA2D87E6735D29FCB2D75F0E15C9CBFCEC6396C8D8F20B3632D8E0B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-12.zip.CHECKSUM#1796115439161362",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2021-12.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115439161362",
+      "md5_hex": "6B871F7A79EF444C259804D209623031",
+      "crc32c": "203eiQ==",
+      "updated": "2026-12-01T08:57:19.166000+00:00",
+      "sha256": "937CA4AB3DDF43F2BE26FBB9292B824331CC1DF8BB440ECA7A029B5BB2BF615D"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-01.zip#1796115467559569",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-01.zip",
+      "bytes": 2229634,
+      "generation": "1796115467559569",
+      "md5_hex": "216239D6117D2A6833DF8D413262EFF3",
+      "crc32c": "G+eNJQ==",
+      "updated": "2026-12-01T08:57:47.566000+00:00",
+      "sha256": "CE0E16E834331E70B3041677C7F409818D5904BB59CB7B880695E4CACD34FC09"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-01.zip.CHECKSUM#1796115460815000",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-01.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115460815000",
+      "md5_hex": "9289E51BCD8657A588B24CFDDFF98EC2",
+      "crc32c": "2jJp7A==",
+      "updated": "2026-12-01T08:57:40.823000+00:00",
+      "sha256": "9BCDBA1856458C4A53E5FB844F245FE3E1A99F467FEB585D5CA9445845927C78"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-02.zip#1796115488041752",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-02.zip",
+      "bytes": 2011133,
+      "generation": "1796115488041752",
+      "md5_hex": "F86632F19B6C646EEF41DE046221ACE8",
+      "crc32c": "tJAiLg==",
+      "updated": "2026-12-01T08:58:08.049000+00:00",
+      "sha256": "748844587C78902E4C35886620197053EE39F3E7104FBDCBFDE00FE829BBFD1A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-02.zip.CHECKSUM#1796115481348128",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-02.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115481348128",
+      "md5_hex": "7EE6116E6427CD3176BF77EA63C90B47",
+      "crc32c": "HQoCHw==",
+      "updated": "2026-12-01T08:58:01.356000+00:00",
+      "sha256": "6A35BF87F6B445C145E89206D53B8522C0E710A4D3DF314290F8AB834324D519"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-03.zip#1796115511164887",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-03.zip",
+      "bytes": 2207992,
+      "generation": "1796115511164887",
+      "md5_hex": "E48BF3B9E5C677178A8FBB050D047A15",
+      "crc32c": "22rUrg==",
+      "updated": "2026-12-01T08:58:31.172000+00:00",
+      "sha256": "F8A05F6657CB7F8AC41C047BAE65BFF74703F058F56517DCA28A817D390B82D3"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-03.zip.CHECKSUM#1796115504458033",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-03.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115504458033",
+      "md5_hex": "AF7D193853F7836D1E55CE5ABD7E7114",
+      "crc32c": "RalW8A==",
+      "updated": "2026-12-01T08:58:24.466000+00:00",
+      "sha256": "9D4184E51FE354B963D9DCB66D9DD08D19F728D71B2D5483A6941CE6D1A81A55"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-04.zip#1796115532283745",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-04.zip",
+      "bytes": 2103010,
+      "generation": "1796115532283745",
+      "md5_hex": "455CCDC685921C82648FC5C49193D302",
+      "crc32c": "yy/o4w==",
+      "updated": "2026-12-01T08:58:52.293000+00:00",
+      "sha256": "6E840C81076AC25E6ACDBFE4AAEB7AA8B1895A70D8111A3C2908C5134072F097"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-04.zip.CHECKSUM#1796115525134031",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-04.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115525134031",
+      "md5_hex": "B82833AAF712DE4D5B73B0CCFE895EEA",
+      "crc32c": "gK1GhA==",
+      "updated": "2026-12-01T08:58:45.141000+00:00",
+      "sha256": "F39625A63BB1C4897BB2F644DFE407E5C32E7AE1421BACEEEF812D38CE974B90"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-05.zip#1796115554771349",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-05.zip",
+      "bytes": 2216492,
+      "generation": "1796115554771349",
+      "md5_hex": "AFEF8198BBE6F6CC3D4DFD2787390F15",
+      "crc32c": "RJU2BA==",
+      "updated": "2026-12-01T08:59:14.777000+00:00",
+      "sha256": "154311F08AA264E233B0C7B472AA490C8CFD1B6083BA86CF6C18134E50536B89"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-05.zip.CHECKSUM#1796115547360468",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-05.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115547360468",
+      "md5_hex": "27AB86E4437D46A9CBF6C9CFA25E30BC",
+      "crc32c": "Z/IOJw==",
+      "updated": "2026-12-01T08:59:07.367000+00:00",
+      "sha256": "0F88F55530BBC781CE084BDA7E299561CC37C455936458A06344ACC1D9E54C60"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-06.zip#1796115575284563",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-06.zip",
+      "bytes": 2158139,
+      "generation": "1796115575284563",
+      "md5_hex": "626000FAA70984FA75185B927174A815",
+      "crc32c": "0XjxKg==",
+      "updated": "2026-12-01T08:59:35.293000+00:00",
+      "sha256": "0CED8899E9C3B2C098E1C5FC4993250BAC22D8684D2D38404310351F35E32C0C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-06.zip.CHECKSUM#1796115568575890",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-06.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115568575890",
+      "md5_hex": "3BCD855C813D71416FBA50667911B10B",
+      "crc32c": "URlT6A==",
+      "updated": "2026-12-01T08:59:28.582000+00:00",
+      "sha256": "30ED4C4CE515ACEB2DF64D36FD1C87E720F7747C0D3F26C3579B7D718D05905D"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-07.zip#1796115597260379",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-07.zip",
+      "bytes": 2298791,
+      "generation": "1796115597260379",
+      "md5_hex": "F59A81F23B2820C853EFD205A77CF740",
+      "crc32c": "zAM8/w==",
+      "updated": "2026-12-01T08:59:57.266000+00:00",
+      "sha256": "B7B9100066D75037063D0798B91FAB91D62C348A21888ACE2363A75A6089E7CC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-07.zip.CHECKSUM#1796115589951094",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-07.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115589951094",
+      "md5_hex": "8A9CDA22DABEA7F030190C50303C4A16",
+      "crc32c": "9j+DYA==",
+      "updated": "2026-12-01T08:59:49.960000+00:00",
+      "sha256": "C8594A011529DFBEA6231C9599B2C51A5E246D63951DB8E4F4F330384E8D3E59"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-08.zip#1796115618101308",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-08.zip",
+      "bytes": 2318381,
+      "generation": "1796115618101308",
+      "md5_hex": "477E7700EB657BE88897C8A4A2841F3D",
+      "crc32c": "c3F30g==",
+      "updated": "2026-12-01T09:00:18.108000+00:00",
+      "sha256": "7517A604803C40CD38B29FB490D7BCE83D01E1E4AC9E9AE2BCD52ADAEA55A291"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-08.zip.CHECKSUM#1796115611951592",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-08.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115611951592",
+      "md5_hex": "F473C5E7480F982E24CDA830491BC8B4",
+      "crc32c": "ce5Efw==",
+      "updated": "2026-12-01T09:00:11.957000+00:00",
+      "sha256": "349AE0CE8D9F1435186F2A09CA0F4C4CCF2084165A328047195B5BBB083CEFC2"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-09.zip#1796115668622831",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-09.zip",
+      "bytes": 2260540,
+      "generation": "1796115668622831",
+      "md5_hex": "2A47BFFAC21678C2E22B3E16B775599F",
+      "crc32c": "UojwtA==",
+      "updated": "2026-12-01T09:01:08.629000+00:00",
+      "sha256": "72B22AE8BBB91342C672C2915680729CE2E7223D21386DE08D4AF906E6BB0713"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-09.zip.CHECKSUM#1796115632037245",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-09.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115632037245",
+      "md5_hex": "26DA8EBB7598D576B013D306EDFF8E9F",
+      "crc32c": "ljSSWw==",
+      "updated": "2026-12-01T09:00:32.048000+00:00",
+      "sha256": "E4A2C242D17DF37F0B025E0AC3F812831785095B88B2F72964FD8B2911A0BBFD"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-10.zip#1796115691723242",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-10.zip",
+      "bytes": 2300603,
+      "generation": "1796115691723242",
+      "md5_hex": "2A9CCF9CE4946E3CE9A864393731B8F0",
+      "crc32c": "QCQu3w==",
+      "updated": "2026-12-01T09:01:31.731000+00:00",
+      "sha256": "5C9497D81E565C88256B1B17E86BC7257FC1F4A133EC50109C6A5A9BBD180F3F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-10.zip.CHECKSUM#1796115684670032",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-10.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796115684670032",
+      "md5_hex": "66AF63412D0BA434C08C3C7C11F26147",
+      "crc32c": "cSbP2w==",
+      "updated": "2026-12-01T09:01:24.680000+00:00",
+      "sha256": "21C4C9DF8E442D2F518A0F2223F505E8B0D0080B513DBD09C0166802103A0454"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-11.zip#1796114800386553",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-11.zip",
+      "bytes": 2241831,
+      "generation": "1796114800386553",
+      "md5_hex": "18D710668DDD5968EDF9C6AA229F2F0A",
+      "crc32c": "tG8P4Q==",
+      "updated": "2026-12-01T08:46:40.395000+00:00",
+      "sha256": "7B7463638505F303EA91ABABADFF27BBB46C6D448428F99288F5FAF790250A71"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-11.zip.CHECKSUM#1796114696696136",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-11.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114696696136",
+      "md5_hex": "9B0AB3C6DCE4D0BAAEF5FF2927E74471",
+      "crc32c": "REr4IA==",
+      "updated": "2026-12-01T08:44:56.714000+00:00",
+      "sha256": "2D84298019449D7445E18A70D004844C8E4C10739E69A56D835F321126D22C25"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-12.zip#1796114791408987",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-12.zip",
+      "bytes": 2261860,
+      "generation": "1796114791408987",
+      "md5_hex": "98EF40E423E1AC1EE7F830E38C46FED8",
+      "crc32c": "4SC3wQ==",
+      "updated": "2026-12-01T08:46:31.417000+00:00",
+      "sha256": "38F93AD56A5F13491094B0EF965F03CEA2D6097CC72B7179489B7D60D5FD446B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-12.zip.CHECKSUM#1796114699219421",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2022-12.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114699219421",
+      "md5_hex": "033B7E75585CB6994E4F6995D0FA4E04",
+      "crc32c": "iZWdeg==",
+      "updated": "2026-12-01T08:44:59.237000+00:00",
+      "sha256": "CA54C8BD065AE9AA0679EB65A9D7C946546DB722D38417608376EF9F28A564DC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-01.zip#1796114788707212",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-01.zip",
+      "bytes": 2304509,
+      "generation": "1796114788707212",
+      "md5_hex": "7FF0E3A9CAE8B0AF8ECC5ACE473ACF7F",
+      "crc32c": "ETka2g==",
+      "updated": "2026-12-01T08:46:28.712000+00:00",
+      "sha256": "664116C2F33465D191684887F0D4834C02EB0A2635ADA43ECA855A99E6B6B0C5"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-01.zip.CHECKSUM#1796114699189415",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-01.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114699189415",
+      "md5_hex": "EDCB69A8A51D697DAB9BB1AD65FECB3A",
+      "crc32c": "KvenJg==",
+      "updated": "2026-12-01T08:44:59.210000+00:00",
+      "sha256": "3347492DF4ABFFDABB9DB9D232DC7F5815BE4C2DB8D7BA64E2809C5D7CE51EA7"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-02.zip#1796114801707595",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-02.zip",
+      "bytes": 2109501,
+      "generation": "1796114801707595",
+      "md5_hex": "EE0950EF557772A489BDFB0DE74793A2",
+      "crc32c": "uk89EA==",
+      "updated": "2026-12-01T08:46:41.715000+00:00",
+      "sha256": "BFF03104AA247F791A12A122336CB8C928E19FEA5B74276D83A248878B9A619A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-02.zip.CHECKSUM#1796114698798148",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-02.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698798148",
+      "md5_hex": "DF2DE24BC8A329EE85523BCA781F267F",
+      "crc32c": "7eGOsw==",
+      "updated": "2026-12-01T08:44:58.815000+00:00",
+      "sha256": "84BD5E37D2F9030B4502A114AF4DA5C8F7101FA3A54DD2C6C510C1BE74E26D70"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-03.zip#1796114789799308",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-03.zip",
+      "bytes": 2300446,
+      "generation": "1796114789799308",
+      "md5_hex": "77A07E52FAD6BD56E0E9DADF618C8AC2",
+      "crc32c": "XlytgQ==",
+      "updated": "2026-12-01T08:46:29.807000+00:00",
+      "sha256": "5591171A15F210AF647A2FB68AB8CBAD45A3A595CFE9A0EEC9D06E5E84928BEC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-03.zip.CHECKSUM#1796114698469679",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-03.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698469679",
+      "md5_hex": "09D61E7241A747D2D4FA8E62F74B9F4B",
+      "crc32c": "TK6a1w==",
+      "updated": "2026-12-01T08:44:58.487000+00:00",
+      "sha256": "F7F452C298B3A650FBC9604688EEC17F76938DB8A0BF19C168625E9E88B14077"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-04.zip#1796114808168758",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-04.zip",
+      "bytes": 2064504,
+      "generation": "1796114808168758",
+      "md5_hex": "9D16FF40B5139625BCDE8604C011608A",
+      "crc32c": "fCm7tg==",
+      "updated": "2026-12-01T08:46:48.176000+00:00",
+      "sha256": "C71BAEDEA84F9FC1A0AD297B383505B1CB84C0A7FC111CAA149AA6FB2DEFA5DA"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-04.zip.CHECKSUM#1796114698392667",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-04.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698392667",
+      "md5_hex": "FEE17A1868A808A798C6591962A09AB0",
+      "crc32c": "c80DEg==",
+      "updated": "2026-12-01T08:44:58.408000+00:00",
+      "sha256": "21AF7FFBC2E2D3988268A28227B293A187E819F9E0EEAC9F7DB59E64A988B08B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-05.zip#1796114776843864",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-05.zip",
+      "bytes": 2111728,
+      "generation": "1796114776843864",
+      "md5_hex": "C7D56B5BE3B09A18B242D9693A494681",
+      "crc32c": "//Pg8w==",
+      "updated": "2026-12-01T08:46:16.851000+00:00",
+      "sha256": "C83BD079DC67B9E542D07FE9491F8B1BF513185D6D7CC4CE17710F21C8D0037B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-05.zip.CHECKSUM#1796114698363431",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-05.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698363431",
+      "md5_hex": "4E9FB572A03E06B3750F65794DB90C61",
+      "crc32c": "wB3KtQ==",
+      "updated": "2026-12-01T08:44:58.380000+00:00",
+      "sha256": "A68839C4E9A1C6DC2785F77BA1BA13D52A1D7C599F5AADAF2AF7829FFCA30AB3"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-06.zip#1796114797046454",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-06.zip",
+      "bytes": 2043702,
+      "generation": "1796114797046454",
+      "md5_hex": "BD71AF7404533B2AF9BD7F7E01CCD410",
+      "crc32c": "l7PVJg==",
+      "updated": "2026-12-01T08:46:37.054000+00:00",
+      "sha256": "D8CF5D1817FA1D8CBA8EAF4D189614CF05B15D7233E9E29A0156D2DEE2CFAAD1"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-06.zip.CHECKSUM#1796114698271628",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-06.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698271628",
+      "md5_hex": "E1291AA39084506BC48938D29305C362",
+      "crc32c": "eCfF4g==",
+      "updated": "2026-12-01T08:44:58.287000+00:00",
+      "sha256": "221B87159F09F082E506CE688EEB7C19488CF1069356441FD029517B03BBFB84"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-07.zip#1796114794387698",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-07.zip",
+      "bytes": 2033186,
+      "generation": "1796114794387698",
+      "md5_hex": "C20E1E3D3CDD92E96365205C62B0E25E",
+      "crc32c": "q1WZKA==",
+      "updated": "2026-12-01T08:46:34.403000+00:00",
+      "sha256": "8F32A4EF47BD758B33BFAF680A71792F8D97CA4D89AE55FF3D2272CC3974560C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-07.zip.CHECKSUM#1796114698309211",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-07.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698309211",
+      "md5_hex": "02672622C002166619AFCFC57F576037",
+      "crc32c": "VeEVLw==",
+      "updated": "2026-12-01T08:44:58.326000+00:00",
+      "sha256": "CF0248DF2FA6F8A80ECE6F4CFBE440915083422E9A4F9BF66264EC5C5DB3B8FC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-08.zip#1796114776625893",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-08.zip",
+      "bytes": 2018512,
+      "generation": "1796114776625893",
+      "md5_hex": "7C655A03474BE009ADF89863B830F713",
+      "crc32c": "zdWUQQ==",
+      "updated": "2026-12-01T08:46:16.633000+00:00",
+      "sha256": "B4D775D24D905660D8AD00BFA1FC0157EC83C4B4F0C4AACCA8818DAD5D17C6C6"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-08.zip.CHECKSUM#1796114698687338",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-08.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698687338",
+      "md5_hex": "5243ACA15EA1DF03AEE3D14B389F804E",
+      "crc32c": "5HdMWA==",
+      "updated": "2026-12-01T08:44:58.703000+00:00",
+      "sha256": "65D3B1FF637EF2068693BF1D53E9C6E300A3BA06B6C4FD346F1902BD13799469"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-09.zip#1796114762629354",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-09.zip",
+      "bytes": 1967613,
+      "generation": "1796114762629354",
+      "md5_hex": "CD21E79BF982E6AD94B97F0D91484337",
+      "crc32c": "C7ZwoA==",
+      "updated": "2026-12-01T08:46:02.637000+00:00",
+      "sha256": "22333EAA3F971AD0686C02532B7B23D02E5E32C298D9BF4FA55894FBB755DA99"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-09.zip.CHECKSUM#1796114698032155",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-09.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698032155",
+      "md5_hex": "74775DBA3DF5B40CCF07B47B2385E978",
+      "crc32c": "T4jj+g==",
+      "updated": "2026-12-01T08:44:58.046000+00:00",
+      "sha256": "81BF50464EF0F21AF6DA24E34A59A8D9A0D629D027B44F746A112F3436422B09"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-10.zip#1796114800740122",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-10.zip",
+      "bytes": 2099200,
+      "generation": "1796114800740122",
+      "md5_hex": "6534C63404E48D1D1FD7726ADC87C626",
+      "crc32c": "5gBbAQ==",
+      "updated": "2026-12-01T08:46:40.744000+00:00",
+      "sha256": "9E854972545806398D124571916348238CE39961072730C200CCA3C2E0BD50A3"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-10.zip.CHECKSUM#1796114698348039",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-10.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698348039",
+      "md5_hex": "0C7AF4D2E42E8D4296486676A6DD697A",
+      "crc32c": "rHprxg==",
+      "updated": "2026-12-01T08:44:58.364000+00:00",
+      "sha256": "B79E8B2543927DE4DCA40FC157A44C0846045841A2EB409F01B989619CC416F5"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-11.zip#1796114780629581",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-11.zip",
+      "bytes": 2056098,
+      "generation": "1796114780629581",
+      "md5_hex": "2CE649C3735808C2619E2CECE8DE8E6B",
+      "crc32c": "MY1nog==",
+      "updated": "2026-12-01T08:46:20.639000+00:00",
+      "sha256": "4B1462878F31FD736385B761F6BB0A3F525936A6AE9F5F52C3E3B95EE2DF35B4"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-11.zip.CHECKSUM#1796114698371983",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-11.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698371983",
+      "md5_hex": "61D290BBCD9DCFDC9C30CF20817305DF",
+      "crc32c": "vlXj7w==",
+      "updated": "2026-12-01T08:44:58.396000+00:00",
+      "sha256": "3DC91EA810B2C9804C3BBD20A8DE446B68C602EFB18F7F50903C20544CC1F5F2"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-12.zip#1796114771376854",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-12.zip",
+      "bytes": 2144300,
+      "generation": "1796114771376854",
+      "md5_hex": "521F8C3F052447A9B999BE9DF705FB31",
+      "crc32c": "EnjPgg==",
+      "updated": "2026-12-01T08:46:11.386000+00:00",
+      "sha256": "C8B684A66B5DDBB58BF116251359C2DD83A07CE46791F4CAA16DD4301EB17636"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-12.zip.CHECKSUM#1796114697626356",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2023-12.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697626356",
+      "md5_hex": "C2742EBA9789655CD1479F02550BB378",
+      "crc32c": "z0ZppQ==",
+      "updated": "2026-12-01T08:44:57.642000+00:00",
+      "sha256": "02924B75848352BD8F228E5A0E9E143FD46AF2E75A596A9EA05FD35DFF7929EC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-01.zip#1796114767711944",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-01.zip",
+      "bytes": 2169570,
+      "generation": "1796114767711944",
+      "md5_hex": "6071234472EEC511EAF4E5629348C73A",
+      "crc32c": "/I3nuA==",
+      "updated": "2026-12-01T08:46:07.720000+00:00",
+      "sha256": "40B78258091A468F8756843F207F5913EAFC1D6E756C40A78711320D93FA5E75"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-01.zip.CHECKSUM#1796114698212497",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-01.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698212497",
+      "md5_hex": "7A422CE183ACB7952FC05507F7A26DDD",
+      "crc32c": "6zwXQw==",
+      "updated": "2026-12-01T08:44:58.230000+00:00",
+      "sha256": "58937DB8D3F1D6AA0F5D8E7B8D091BB3DB240B8198416F7527BA7590510BF760"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-02.zip#1796114786619846",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-02.zip",
+      "bytes": 2013843,
+      "generation": "1796114786619846",
+      "md5_hex": "5CDB4A6DC897371C741F6BF5CF102C92",
+      "crc32c": "LmgJSA==",
+      "updated": "2026-12-01T08:46:26.625000+00:00",
+      "sha256": "431132E0DB8B9FE6E5C93C8E9BA3AE37DBCFA0EDCDD57618B1B78AC18D14BE79"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-02.zip.CHECKSUM#1796114697508970",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-02.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697508970",
+      "md5_hex": "F79DBA135A486A05A59EBEAE81FF8CF4",
+      "crc32c": "AD97Mw==",
+      "updated": "2026-12-01T08:44:57.524000+00:00",
+      "sha256": "E91C7F4BFCA6258F4CD4FB637D3AF87438F97BE8866EC6D12CA46B6336C2E69E"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-03.zip#1796114797880654",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-03.zip",
+      "bytes": 2221094,
+      "generation": "1796114797880654",
+      "md5_hex": "89997F70CAE24CBC8F210C3A8BE0C50D",
+      "crc32c": "1BwTbQ==",
+      "updated": "2026-12-01T08:46:37.887000+00:00",
+      "sha256": "A9AF86295EAE839F1D072643C67EED7FCC47BB1D82C12EF312D041EEC9511E7B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-03.zip.CHECKSUM#1796114698168212",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-03.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698168212",
+      "md5_hex": "C5E33345BC30D6FD5F862F5D9FA79990",
+      "crc32c": "rT23+w==",
+      "updated": "2026-12-01T08:44:58.184000+00:00",
+      "sha256": "15B6A2DE2D2455B2541EF8FE60C4130C11A032E7B1175F4E76621415F7E229D0"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-04.zip#1796114785544675",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-04.zip",
+      "bytes": 2120723,
+      "generation": "1796114785544675",
+      "md5_hex": "A8698945E2871831F419CB524B4692C8",
+      "crc32c": "k21e6w==",
+      "updated": "2026-12-01T08:46:25.551000+00:00",
+      "sha256": "753040CBFAA72BF9B1FDC6253A3B521A9A174A664DFD0929A556BE327B016BC6"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-04.zip.CHECKSUM#1796114698009251",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-04.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698009251",
+      "md5_hex": "18A00CBB87137E8008811CF8B0FBE455",
+      "crc32c": "M9pnHg==",
+      "updated": "2026-12-01T08:44:58.028000+00:00",
+      "sha256": "B4C9A93EB29100151D112262AA16D98E3A76E4B1DF82A6816750978CFA9704DB"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-05.zip#1796114766284477",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-05.zip",
+      "bytes": 2144250,
+      "generation": "1796114766284477",
+      "md5_hex": "91D0A2CC33D81C9485E4EB0579C0584A",
+      "crc32c": "kV5fhw==",
+      "updated": "2026-12-01T08:46:06.293000+00:00",
+      "sha256": "0F709143F66A09ACC430D24A5F27F9ACCD52689C23CE10F2C0B6EA26997BFA8A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-05.zip.CHECKSUM#1796114697072210",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-05.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697072210",
+      "md5_hex": "33AAA61BCC7CD77118A5E0419252A54F",
+      "crc32c": "xADefg==",
+      "updated": "2026-12-01T08:44:57.091000+00:00",
+      "sha256": "20AF4B32E12CE08E075BEBD03C9F43785210EF365D52F8F41C271566CFDF4BCF"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-06.zip#1796114797142399",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-06.zip",
+      "bytes": 2018857,
+      "generation": "1796114797142399",
+      "md5_hex": "CAC2E00368357770297DE1606ADF6934",
+      "crc32c": "WTft5w==",
+      "updated": "2026-12-01T08:46:37.149000+00:00",
+      "sha256": "90F4FC3F55918787848C71F4CD0F2F1A5851BBFFAF6392E76E9AB555B7479D2B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-06.zip.CHECKSUM#1796114697136077",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-06.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697136077",
+      "md5_hex": "E3E0C6F7787BEB86B41974BFED01C43E",
+      "crc32c": "rzwfRg==",
+      "updated": "2026-12-01T08:44:57.152000+00:00",
+      "sha256": "AC279400992D5B462E365B4B2A446FE1875828236DFC9A5BAAF4B94E6C5E265F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-07.zip#1796114783484660",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-07.zip",
+      "bytes": 2141506,
+      "generation": "1796114783484660",
+      "md5_hex": "CF15FE91DEB89B06B0967530C7AA121E",
+      "crc32c": "NZ6Jzg==",
+      "updated": "2026-12-01T08:46:23.496000+00:00",
+      "sha256": "9CFD749FD2027A0C6F261BED607B49DD1256369FB41B784934544A3676F8162E"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-07.zip.CHECKSUM#1796114696930387",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-07.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114696930387",
+      "md5_hex": "74948A14F888232A95253BFAACCC421E",
+      "crc32c": "3bBIuA==",
+      "updated": "2026-12-01T08:44:56.946000+00:00",
+      "sha256": "469A5311CC7501550DCF8BE19171F4497A29EA05C68AA0663719E2CA496C125A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-08.zip#1796114824591768",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-08.zip",
+      "bytes": 2164472,
+      "generation": "1796114824591768",
+      "md5_hex": "010CE8F47A590BDB90237FCFC707D415",
+      "crc32c": "R8wfbA==",
+      "updated": "2026-12-01T08:47:04.598000+00:00",
+      "sha256": "6A1CAC2A5482132DC5A030534AA028E2BECC560877F2B93B7ADD90194F576C42"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-08.zip.CHECKSUM#1796114698001279",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-08.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698001279",
+      "md5_hex": "AE10D02CFFFCD73D7F358924D84F581B",
+      "crc32c": "RZnBmA==",
+      "updated": "2026-12-01T08:44:58.016000+00:00",
+      "sha256": "11BF30D52752D4379C59936D2DEF177A3E3A4177D992BAEA8EAB357AFE904275"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-09.zip#1796114804286417",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-09.zip",
+      "bytes": 2049758,
+      "generation": "1796114804286417",
+      "md5_hex": "0BD824791AC18CFE8DDD23ACFA03CCFC",
+      "crc32c": "bZSUUg==",
+      "updated": "2026-12-01T08:46:44.294000+00:00",
+      "sha256": "1E30F6091B05EEB7B0449735D749354B81AB429AB1449BAE82A21E316DB8EAC3"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-09.zip.CHECKSUM#1796114699140066",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-09.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114699140066",
+      "md5_hex": "B1DC925E561FC4871F1F8B4084BB1468",
+      "crc32c": "epRHSQ==",
+      "updated": "2026-12-01T08:44:59.158000+00:00",
+      "sha256": "C5B1DD7D721D16E8553793F36D2E739452A94FA337D862CD02BF782AD50DC13C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-10.zip#1796114791997358",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-10.zip",
+      "bytes": 2121607,
+      "generation": "1796114791997358",
+      "md5_hex": "AF18358F704C6DC73BC18BDFFEA78144",
+      "crc32c": "XecUcg==",
+      "updated": "2026-12-01T08:46:32.003000+00:00",
+      "sha256": "13F7F9F9BED652FD152422246CFBCAEFA6223692C5C37FB3CA4E72F45501E607"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-10.zip.CHECKSUM#1796114697194376",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-10.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697194376",
+      "md5_hex": "8B4992C3DA7ED8F042396D9DB220EF73",
+      "crc32c": "mMteIg==",
+      "updated": "2026-12-01T08:44:57.212000+00:00",
+      "sha256": "6033DCDCA22FE73C764C7794D2F42EF5E55230BEE26F4ED7D8C7FEF0149E744D"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-11.zip#1796114788867528",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-11.zip",
+      "bytes": 2146495,
+      "generation": "1796114788867528",
+      "md5_hex": "206BD4BF9572C963C5CB0D731895F4B5",
+      "crc32c": "i3ar5g==",
+      "updated": "2026-12-01T08:46:28.875000+00:00",
+      "sha256": "C30A63BD0E8A77F2D18A2A019272B907F29A84FD5378796CF9333B041EDCB12B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-11.zip.CHECKSUM#1796114697145336",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-11.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697145336",
+      "md5_hex": "771BF78102F71CDB5935850DD302F1E2",
+      "crc32c": "fHiklg==",
+      "updated": "2026-12-01T08:44:57.163000+00:00",
+      "sha256": "F6CD2B7576D32F2775B620C241FB300C7F5C3B306C572447CE87F6489B8B3C89"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-12.zip#1796114810188111",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-12.zip",
+      "bytes": 2218893,
+      "generation": "1796114810188111",
+      "md5_hex": "3AD5C05AB63FC668F09BB9B485EEC376",
+      "crc32c": "P/sIXw==",
+      "updated": "2026-12-01T08:46:50.197000+00:00",
+      "sha256": "58FEF0B7C7ABCE7A0201EFD04ED3732F236F607F3FCECF228FB8384CAD1AE2C1"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-12.zip.CHECKSUM#1796114697665097",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2024-12.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697665097",
+      "md5_hex": "0B3E90E7A07B817F4FE192F5AB20D8A3",
+      "crc32c": "g0QS9w==",
+      "updated": "2026-12-01T08:44:57.682000+00:00",
+      "sha256": "4BEFFD1C8C2BA68A487B26BF67E155FB5B01CE68944AA488B91A27F1105AB28C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-01.zip#1796114795109689",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-01.zip",
+      "bytes": 2222830,
+      "generation": "1796114795109689",
+      "md5_hex": "1DB0D334B7602FD2F2300C4A75467EDF",
+      "crc32c": "HvnraQ==",
+      "updated": "2026-12-01T08:46:35.116000+00:00",
+      "sha256": "8D028B2F91AAD57D6B693D44449C93F9C4B7044F55F298C8A3AC40AB676DAFAC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-01.zip.CHECKSUM#1796114697272630",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-01.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697272630",
+      "md5_hex": "C0C18A5BDD99907D95EBB281D9AB3BB3",
+      "crc32c": "8PDGjw==",
+      "updated": "2026-12-01T08:44:57.288000+00:00",
+      "sha256": "29DAEEBD9A37CF7B0CA09B66C3F738244537AAAC9584D3710D36232F19A229A9"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-02.zip#1796114790987569",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-02.zip",
+      "bytes": 1993970,
+      "generation": "1796114790987569",
+      "md5_hex": "4DFCCA11A74587D8BB8390A871575C82",
+      "crc32c": "nB/i6Q==",
+      "updated": "2026-12-01T08:46:30.994000+00:00",
+      "sha256": "26B3795072983A66BDBE8327E0D5E71069BDD5CA831D4DA3850BA68EF7A991EF"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-02.zip.CHECKSUM#1796114698077910",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-02.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698077910",
+      "md5_hex": "B74B3947235CB63D363EA590B539F6B6",
+      "crc32c": "pX7MYQ==",
+      "updated": "2026-12-01T08:44:58.096000+00:00",
+      "sha256": "A7E23CF12059D30485609E064C13CE0A83CA27B8B9B0E080BC8FF4EBA2122A4C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-03.zip#1796114789846874",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-03.zip",
+      "bytes": 2215591,
+      "generation": "1796114789846874",
+      "md5_hex": "4AF73F579C4C3F5901CAFA207C28DDE9",
+      "crc32c": "UFGmqw==",
+      "updated": "2026-12-01T08:46:29.854000+00:00",
+      "sha256": "E333601B6C721434F3CDD6670FFDE2371BEF7946572864C49BA6431A690AB1CA"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-03.zip.CHECKSUM#1796114698473504",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-03.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698473504",
+      "md5_hex": "27109CBD2928EC8050052179D6262F37",
+      "crc32c": "gVrXtw==",
+      "updated": "2026-12-01T08:44:58.490000+00:00",
+      "sha256": "638A35476B9FFA4B667194C719153B3DF5876E7EAE4728EBC7A81E54FAD65D47"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-04.zip#1796114802858303",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-04.zip",
+      "bytes": 2120466,
+      "generation": "1796114802858303",
+      "md5_hex": "B294A7840DA406AB168D86BD552DA0A6",
+      "crc32c": "QY9pcw==",
+      "updated": "2026-12-01T08:46:42.865000+00:00",
+      "sha256": "4103D48887F9F5EC04144B190314EC31DB9E3094674E5D53A3436B338854848F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-04.zip.CHECKSUM#1796114696609171",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-04.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114696609171",
+      "md5_hex": "D847EBBE7E4E790E2DFAA1CD8CCA6D8C",
+      "crc32c": "ZUw+TQ==",
+      "updated": "2026-12-01T08:44:56.628000+00:00",
+      "sha256": "879C848CEB00F9E0F7200383A486D1BEEF123E9C1A8E63A1FC57CFA9094878DD"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-05.zip#1796114777394343",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-05.zip",
+      "bytes": 2184868,
+      "generation": "1796114777394343",
+      "md5_hex": "408D5CC9FEDBC5E280729DBF4BBBB34D",
+      "crc32c": "yw5noQ==",
+      "updated": "2026-12-01T08:46:17.401000+00:00",
+      "sha256": "7F95BF97E3CCFBB55CD002F124A54DC1726CED7CFD54E6FD200E59845CA95D5C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-05.zip.CHECKSUM#1796114697968091",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-05.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697968091",
+      "md5_hex": "C47371973FB3FA303A9F4D270C7EC17A",
+      "crc32c": "G7d5hw==",
+      "updated": "2026-12-01T08:44:57.991000+00:00",
+      "sha256": "F3D16409D511E1C1CD6FCEE122A64DA0D1349EB905C2E5CA047FA83A3D45C179"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-06.zip#1796114781633363",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-06.zip",
+      "bytes": 2074513,
+      "generation": "1796114781633363",
+      "md5_hex": "C9EFF3DD612C3A0B19EF59CF9002B52D",
+      "crc32c": "uKLOUw==",
+      "updated": "2026-12-01T08:46:21.652000+00:00",
+      "sha256": "F95F6169E253D38FB321C87984C827878634250CDCC3FF84FC3507F036BCABBD"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-06.zip.CHECKSUM#1796114697911759",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-06.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697911759",
+      "md5_hex": "11A9C73B6C6423EA4EBA35F661BCF2FA",
+      "crc32c": "BCdo4w==",
+      "updated": "2026-12-01T08:44:57.926000+00:00",
+      "sha256": "C737306CE2C0DD88EFD145F61CFA551B1F8ECCAD117D70CC54D80DB0FFAD9135"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-07.zip#1796114780564176",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-07.zip",
+      "bytes": 2136490,
+      "generation": "1796114780564176",
+      "md5_hex": "517A0617F16ADA3E67D5472E504B319B",
+      "crc32c": "TxLNGA==",
+      "updated": "2026-12-01T08:46:20.569000+00:00",
+      "sha256": "3377E023FE252418CFAF46C9E23B3F0D1E56FB2FD89B4191FC66262B947A0EE2"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-07.zip.CHECKSUM#1796114696918881",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-07.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114696918881",
+      "md5_hex": "6CFB3C47AB14E914EB3B2CC2B93C8A5E",
+      "crc32c": "5atoRw==",
+      "updated": "2026-12-01T08:44:56.940000+00:00",
+      "sha256": "EE42389C97A91776B7B4358592F7C246492D35A3B5014BDB28AEB0F359752E71"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-08.zip#1796114803874294",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-08.zip",
+      "bytes": 2150048,
+      "generation": "1796114803874294",
+      "md5_hex": "B44397996F7140F2715211F28713BAC9",
+      "crc32c": "eSIU5g==",
+      "updated": "2026-12-01T08:46:43.881000+00:00",
+      "sha256": "11DA1C7DB8949CBDCBB757531756EDA55F2A3D663CFAC671C5D1A8A87911318F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-08.zip.CHECKSUM#1796114697250138",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-08.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697250138",
+      "md5_hex": "C7A116DB2ACC1A3696EDE15152D99DDD",
+      "crc32c": "E3omVQ==",
+      "updated": "2026-12-01T08:44:57.273000+00:00",
+      "sha256": "CFF244D59FD844785F18A41E28C280E6D013B97EC4B280438B89E066B640B7F6"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-09.zip#1796114804438692",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-09.zip",
+      "bytes": 2045189,
+      "generation": "1796114804438692",
+      "md5_hex": "4349682CCBC8C09E736962F2E47816C7",
+      "crc32c": "ueBp3A==",
+      "updated": "2026-12-01T08:46:44.445000+00:00",
+      "sha256": "52BB4A4A52AFBCC0AF77E3EB92C114BF810982CA63BF02F8FE15062E59C5F44B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-09.zip.CHECKSUM#1796114697282813",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-09.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697282813",
+      "md5_hex": "2FCEC3583004A5F48167DC0785A9ED5C",
+      "crc32c": "/6wDig==",
+      "updated": "2026-12-01T08:44:57.300000+00:00",
+      "sha256": "2EFF94856E59A879EC95564637C14333C918AE357E406E897B0114B24B7B311F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-10.zip#1796114798820272",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-10.zip",
+      "bytes": 2216628,
+      "generation": "1796114798820272",
+      "md5_hex": "C67610127F463DD812D0FE6697184A67",
+      "crc32c": "Baet2Q==",
+      "updated": "2026-12-01T08:46:38.829000+00:00",
+      "sha256": "985D878CACBFDDE85C9E0DA2E8830AB913FE01BFDCDE6E488563D8194DF11F6B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-10.zip.CHECKSUM#1796114698313919",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-10.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698313919",
+      "md5_hex": "29E6918817F7C48E44ED9E8DD63FFB49",
+      "crc32c": "UeVzVQ==",
+      "updated": "2026-12-01T08:44:58.331000+00:00",
+      "sha256": "DC312BBFD2D5D08135078339EBC6DC1C6F82791BCB7F399F9D511348422C6B3A"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-11.zip#1796114808245726",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-11.zip",
+      "bytes": 2165376,
+      "generation": "1796114808245726",
+      "md5_hex": "920AAADC6CF1D0226EDE0BB67E9537DD",
+      "crc32c": "uWZB1Q==",
+      "updated": "2026-12-01T08:46:48.252000+00:00",
+      "sha256": "C54159D1216AB07F040A96D6678748E8746AC4200CBA373FB6B758F2CDD1E5E5"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-11.zip.CHECKSUM#1796114698016743",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-11.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698016743",
+      "md5_hex": "A2713E50F48996A3A3B9C3F16619E285",
+      "crc32c": "9jzEWg==",
+      "updated": "2026-12-01T08:44:58.031000+00:00",
+      "sha256": "00F41C6665BEE5CE90860DA569A7C287B6FDA578FED93234617A7CD93F0EAC35"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-12.zip#1796114794372911",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-12.zip",
+      "bytes": 2154846,
+      "generation": "1796114794372911",
+      "md5_hex": "AC2C57FC1C4632D71B0260A497391EEE",
+      "crc32c": "c+E/iw==",
+      "updated": "2026-12-01T08:46:34.380000+00:00",
+      "sha256": "7B47647352B01356DCD678A1438EFB8BAAC03ED798785ED2179D428AAB0CCA9B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-12.zip.CHECKSUM#1796114697150708",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2025-12.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697150708",
+      "md5_hex": "7B65E589DBABF0C43E88D0C58F8CB641",
+      "crc32c": "5YcJiA==",
+      "updated": "2026-12-01T08:44:57.168000+00:00",
+      "sha256": "AE2CD3E7EEF11D29F204728071F6B8E67C15F83CB1CDF5CC87CD78573A63F0ED"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-01.zip#1796114795886237",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-01.zip",
+      "bytes": 2127988,
+      "generation": "1796114795886237",
+      "md5_hex": "20841390C9D663AE5CF14B84C36032DC",
+      "crc32c": "vdvUpg==",
+      "updated": "2026-12-01T08:46:35.898000+00:00",
+      "sha256": "D28B369DA32A6EA84BA0AF517B1847AB67B2FCC1E0E111C1B24D56AE07240CB9"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-01.zip.CHECKSUM#1796114698362249",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-01.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698362249",
+      "md5_hex": "6F017CC06274FA3CDF756CC05AE4900F",
+      "crc32c": "U55Mew==",
+      "updated": "2026-12-01T08:44:58.378000+00:00",
+      "sha256": "A0E0076D05B7A7DE767C16FCDFB9172ADDFB7E03885E43E7BF7D79056DB1C9E7"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-02.zip#1796114791779207",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-02.zip",
+      "bytes": 2021779,
+      "generation": "1796114791779207",
+      "md5_hex": "B588A1A98D8D6251C5FFDE2B632DC892",
+      "crc32c": "oAcBEw==",
+      "updated": "2026-12-01T08:46:31.785000+00:00",
+      "sha256": "CEE2E913ED07E02834E2387C65CA430FE3576F620588BAD8A02229238F385407"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-02.zip.CHECKSUM#1796114697226912",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-02.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697226912",
+      "md5_hex": "53C5C038DA084071B78ECFB65E3C042D",
+      "crc32c": "34/iAQ==",
+      "updated": "2026-12-01T08:44:57.244000+00:00",
+      "sha256": "FF5189E9D0A8F3DA58C8FB2A4606935B234E05ED0CCDBB98E1692DEA75276CBC"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-03.zip#1796114804822280",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-03.zip",
+      "bytes": 2213444,
+      "generation": "1796114804822280",
+      "md5_hex": "7C14CECAD147E5EF3DA85643ED0BF701",
+      "crc32c": "oBlIJw==",
+      "updated": "2026-12-01T08:46:44.833000+00:00",
+      "sha256": "A2C1E689D39AA7877E218F436F15162E9A4436778A377D32E9D9B81B081381CD"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-03.zip.CHECKSUM#1796114698104750",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-03.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698104750",
+      "md5_hex": "6934303AC7A043FE9E9F93A59ED754EE",
+      "crc32c": "nT28aA==",
+      "updated": "2026-12-01T08:44:58.125000+00:00",
+      "sha256": "62B4344E2E21996877699EF1FDF3514C68E9484F412719B39622126B3F3C4C0F"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-04.zip#1796114799725595",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-04.zip",
+      "bytes": 2088776,
+      "generation": "1796114799725595",
+      "md5_hex": "51AB3FA648C8472D4AB122EFC995B850",
+      "crc32c": "B0Q6yw==",
+      "updated": "2026-12-01T08:46:39.732000+00:00",
+      "sha256": "318AFD4F5ACFBCFBB40FBE727A77EEE8E9E7B54D8941589C78A32283D90B4A01"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-04.zip.CHECKSUM#1796114697384290",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-04.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697384290",
+      "md5_hex": "157362BEA76C2B5376300064AB2AFB19",
+      "crc32c": "bGbDUQ==",
+      "updated": "2026-12-01T08:44:57.399000+00:00",
+      "sha256": "4A15C1EEC916A07547D4B0462CAE9E0018F8892C62E9BD227C908354FF9DB8A3"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-05.zip#1796114795809951",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-05.zip",
+      "bytes": 2120776,
+      "generation": "1796114795809951",
+      "md5_hex": "6630A16C36DBBF65BDE66E5EA7103A37",
+      "crc32c": "l2HMpg==",
+      "updated": "2026-12-01T08:46:35.816000+00:00",
+      "sha256": "62983D93C35E26EC6C29116C629E443B7DDFE3D301ACA83331FF58112199D8D0"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-05.zip.CHECKSUM#1796114697319886",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-05.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697319886",
+      "md5_hex": "9527D79654C1697B5530973163A3AC12",
+      "crc32c": "HE7a9A==",
+      "updated": "2026-12-01T08:44:57.339000+00:00",
+      "sha256": "0FD9CF17E652DACA79E44DC6FA7EA21A5DE72699011E7704866CD6AD75C9EC98"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-06.zip#1796114783878909",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-06.zip",
+      "bytes": 2092027,
+      "generation": "1796114783878909",
+      "md5_hex": "A885399807213BCC6E0D32BF3A206106",
+      "crc32c": "d7Xl6Q==",
+      "updated": "2026-12-01T08:46:23.886000+00:00",
+      "sha256": "C8E1D5E70B766DD2312FC9CD7085785BB25708E27E75C21A5A5AABA61A6D07F5"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-06.zip.CHECKSUM#1796114698690205",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-06.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698690205",
+      "md5_hex": "B18E19436E6441AC39DBB0A71C337B2C",
+      "crc32c": "8/h0Lg==",
+      "updated": "2026-12-01T08:44:58.706000+00:00",
+      "sha256": "1B97197F34F7E2794F3DEFA8E93EC2C02F1496303AEC1AAF200DED1F3DAF9741"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-07.zip#1796114771229145",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-07.zip",
+      "bytes": 2112275,
+      "generation": "1796114771229145",
+      "md5_hex": "F060A01531822AA8CFCA5116EB80CBEA",
+      "crc32c": "jQhPDg==",
+      "updated": "2026-12-01T08:46:11.239000+00:00",
+      "sha256": "3EF15C84353DA48E1C7C5FD99B9751CB036BF8986ED47F7CD1BE63359C0D4F6B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-07.zip.CHECKSUM#1796114698017196",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-07.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114698017196",
+      "md5_hex": "72D26F9D71B2BC22B4C24D92DD9C14D2",
+      "crc32c": "hu1Pcw==",
+      "updated": "2026-12-01T08:44:58.038000+00:00",
+      "sha256": "E182119AFC15DED08BB0292C56418C34E975BBA38E6F7E80BDE2597676BA976D"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-08.zip#1796114790718978",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-08.zip",
+      "bytes": 2084946,
+      "generation": "1796114790718978",
+      "md5_hex": "DC64ECEBC4C92C4044870C40CAD1D5B6",
+      "crc32c": "gctEQA==",
+      "updated": "2026-12-01T08:46:30.728000+00:00",
+      "sha256": "ACAB442E02745177063031D402929703AE983715010064B40CF811C4BEB843D4"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-08.zip.CHECKSUM#1796114697940158",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-08.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697940158",
+      "md5_hex": "5C4ACCCE7B0678528A3FF4860C17A8B3",
+      "crc32c": "NePspg==",
+      "updated": "2026-12-01T08:44:57.960000+00:00",
+      "sha256": "7E5BEB54A36E7E7DA778F844F93EA28A62DAEAAD94013C28A33715610FC7C3F6"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-09.zip#1796114785366694",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-09.zip",
+      "bytes": 2054117,
+      "generation": "1796114785366694",
+      "md5_hex": "5190751213BDB285A4723E4F540C6776",
+      "crc32c": "zdetsg==",
+      "updated": "2026-12-01T08:46:25.377000+00:00",
+      "sha256": "7A021FB5981CFDB1A56457D68FA81360AB27350C981DDFE63112B2322DF44B56"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-09.zip.CHECKSUM#1796114697294687",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-09.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697294687",
+      "md5_hex": "7ACEB5AC425E1AC5A7CADF79F09DDFC3",
+      "crc32c": "WRfgwQ==",
+      "updated": "2026-12-01T08:44:57.313000+00:00",
+      "sha256": "62ABA1C1AD38EF6F83CB623E5105326132E043BBC4D26D2987A105B843E13D7B"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-10.zip#1796114790629192",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-10.zip",
+      "bytes": 2111822,
+      "generation": "1796114790629192",
+      "md5_hex": "8AFEEB3560CCDA7A767C8154200C8B82",
+      "crc32c": "d0OsEQ==",
+      "updated": "2026-12-01T08:46:30.638000+00:00",
+      "sha256": "17168F260306752E39177A6C038BB8952F52BF08FF20E36D8DA6068732621F1C"
+    },
+    {
+      "uri": "gs://xxproject/raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-10.zip.CHECKSUM#1796114697277898",
+      "name": "raw/binance_vision_spot_1m/mrd-v1/BTCUSDT-1m-2026-10.zip.CHECKSUM",
+      "bytes": 88,
+      "generation": "1796114697277898",
+      "md5_hex": "9FC47EB4F3167C421F485F77895E0AD6",
+      "crc32c": "kkiwmQ==",
+      "updated": "2026-12-01T08:44:57.301000+00:00",
+      "sha256": "BF97A7AB3098FA96AF0C738F53A0544EF50BA5786F5EF832B7B20C5F9E64E57D"
+    },
+    {
+      "uri": "gs://xxproject/raw/deribit_existing/mrd-v1/deribit_delivery_raw.json#1796114509308585",
+      "name": "raw/deribit_existing/mrd-v1/deribit_delivery_raw.json",
+      "bytes": 187234,
+      "generation": "1796114509308585",
+      "md5_hex": "DBE59BDB103BFFAA5990A9AC878B5F0D",
+      "crc32c": "yES2xA==",
+      "updated": "2026-12-01T08:41:49.315000+00:00",
+      "sha256": "2889FEF599447A63DC3420329D696E305CA2C7B9BB5EA5C54C5DC9A2B78E1F0A"
+    },
+    {
+      "uri": "gs://xxproject/scripts/mrd_cloud_etl.py#1796114910856275",
+      "name": "scripts/mrd_cloud_etl.py",
+      "bytes": 10763,
+      "generation": "1796114910856275",
+      "md5_hex": "E04CBC5FC72272AC1000E78060915209",
+      "crc32c": "qPpUxQ==",
+      "updated": "2026-12-01T08:48:30.862000+00:00"
+    }
+  ]
+}

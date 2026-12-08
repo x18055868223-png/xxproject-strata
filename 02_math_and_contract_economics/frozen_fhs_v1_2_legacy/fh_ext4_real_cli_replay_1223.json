@@ -1,0 +1,43 @@
+{
+  "n_replayed": 1223,
+  "determinism_verified": true,
+  "quality_status_counts": {
+    "VALID": 1014,
+    "LIMITED": 209,
+    "UNAVAILABLE": 0
+  },
+  "quality_status_by_period": {
+    "ORIG_590": {
+      "VALID": 442,
+      "LIMITED": 148,
+      "UNAVAILABLE": 0
+    },
+    "NEW_633": {
+      "VALID": 572,
+      "LIMITED": 61,
+      "UNAVAILABLE": 0
+    }
+  },
+  "limited_reason_counts": {
+    "put_low_payout_sample_support": 98,
+    "put_high_top1_tail_concentration": 72,
+    "put_high_top3_tail_concentration": 71,
+    "call_low_payout_sample_support": 76,
+    "rapid_volatility_regime_shift_rv_ratio": 120,
+    "call_high_top1_tail_concentration": 4,
+    "call_high_top3_tail_concentration": 12
+  },
+  "latency_us_median": 507.3,
+  "latency_us_p95": 632.28,
+  "latency_us_mean": 505.23,
+  "colab_parity": {
+    "checked": true,
+    "n_matched": 1223,
+    "max_abs_diff_put_P": 0.0,
+    "max_abs_diff_call_P": 0.0,
+    "max_abs_diff_put_D_btc": 5.204170427930421e-18,
+    "max_abs_diff_call_D_btc": 8.023096076392733e-18,
+    "max_abs_diff_put_R_btc": 3.2526065174565133e-19,
+    "max_abs_diff_call_R_btc": 3.2526065174565133e-19
+  }
+}

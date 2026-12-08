@@ -1,0 +1,913 @@
+{
+  "schema_version": "1.0",
+  "status": "FROZEN_RAW_SNAPSHOT",
+  "charter_anchor": "xxproject_v1_0.md",
+  "charter_sha256": "D198E0E8FCD0C01D5284377AAE88B760D03572E105A3A993994BA34952FE851D",
+  "created_at_utc": "2026-11-26T12:37:36.050059+00:00",
+  "raw_root_dir": "C:\\Users\\Xu\\Documents\\因子工程\\data_vault\\raw_readonly",
+  "snapshot_root_sha256": "F057270037AB741DCA6DB05A342E91CD85AC87CE3A3AD85ACDF056FC9AF27CB7",
+  "file_count": 150,
+  "total_bytes": 200399398,
+  "files": [
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2022-11.parquet",
+      "bytes": 2005302,
+      "mtime_utc": "2026-11-26T12:24:55.973919+00:00",
+      "sha256": "CB7629D85F0F6472F1EB213D29E5C369A5336E8BF244A35D6515BADD6475B1D9"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2022-12.parquet",
+      "bytes": 2024607,
+      "mtime_utc": "2026-11-26T12:25:00.247536+00:00",
+      "sha256": "030B992D24CFB9291890F7E4E5C4CFD44F20EBAD99FE8D89F74E54C2C354B6ED"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-01.parquet",
+      "bytes": 2063306,
+      "mtime_utc": "2026-11-26T12:25:05.056358+00:00",
+      "sha256": "7976C711D50A16BA5375A961EA22F2309D0E7A36304D3A51297409FDD70FBEAA"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-02.parquet",
+      "bytes": 1882575,
+      "mtime_utc": "2026-11-26T12:25:09.142514+00:00",
+      "sha256": "934DE029A3C66D72DACF86952266F0F3EB2566256017E683F3D6D6A6D528752D"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-03.parquet",
+      "bytes": 2094174,
+      "mtime_utc": "2026-11-26T12:25:13.483661+00:00",
+      "sha256": "72EE7263046B244FB886F276FB8A2A0A39A323924E4B0CB5D23BB4EBFDF1417F"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-04.parquet",
+      "bytes": 1971383,
+      "mtime_utc": "2026-11-26T12:25:17.543165+00:00",
+      "sha256": "58B5B219AAEBCA6D2169B9B9B9DFC85506D5770842F1501B38AB54A8A57BCF3C"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-05.parquet",
+      "bytes": 2040240,
+      "mtime_utc": "2026-11-26T12:25:22.156303+00:00",
+      "sha256": "F0D27D59991873DDB73C0C77BC724672BDE9B8BD5817AFB64B6E354B880F12EC"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-06.parquet",
+      "bytes": 1970393,
+      "mtime_utc": "2026-11-26T12:25:26.413815+00:00",
+      "sha256": "831C92A566B150ED9CC3301760BBE5D4B06860E78DEC0250DAD95C421893F429"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-07.parquet",
+      "bytes": 1989544,
+      "mtime_utc": "2026-11-26T12:25:30.581935+00:00",
+      "sha256": "04D967DDA33C78EB1B2ED1D0FB1D4F4BC4F8616D521CBCAA3A78DE2273081CD8"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-08.parquet",
+      "bytes": 1974292,
+      "mtime_utc": "2026-11-26T12:25:34.689164+00:00",
+      "sha256": "1650C850CF3E737C2218B22C1B3747584F228B2F794DC85D611B9A26B501CA20"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-09.parquet",
+      "bytes": 1938179,
+      "mtime_utc": "2026-11-26T12:25:38.671102+00:00",
+      "sha256": "3BF8ADFFDB50E04BA9EDF4607401C43D44635BA23DFF2FC1C8DAD8F036D7FBAF"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-10.parquet",
+      "bytes": 2032413,
+      "mtime_utc": "2026-11-26T12:25:42.850970+00:00",
+      "sha256": "3737AAF4D0618CE9C641C9A6572FE8D2580AAE1B88CF3D7BECC0D52DB886B4DE"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-11.parquet",
+      "bytes": 1970748,
+      "mtime_utc": "2026-11-26T12:25:47.296138+00:00",
+      "sha256": "E57B1D45A02A1900276F06E369315448D5B82179919AFDE66F0AF2E3825149AE"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2023-12.parquet",
+      "bytes": 2039446,
+      "mtime_utc": "2026-11-26T12:25:51.715885+00:00",
+      "sha256": "38BB3F08CCB68AF73E847C97194695743ED039EDFC4291662254C0F30E8103E0"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-01.parquet",
+      "bytes": 2052169,
+      "mtime_utc": "2026-11-26T12:25:55.868721+00:00",
+      "sha256": "F1E7D51BBCE6F5A8E2F8082CD1D144AAD9CA93F1555878BFE86861748E24E3B6"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-02.parquet",
+      "bytes": 1916301,
+      "mtime_utc": "2026-11-26T12:25:59.968278+00:00",
+      "sha256": "72585C9E3B65EFC3A6FC47676E34AA60F805173890945A850F6AFA7D5059D3F2"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-03.parquet",
+      "bytes": 2054150,
+      "mtime_utc": "2026-11-26T12:26:04.214879+00:00",
+      "sha256": "39EEE21BD5A6F33C489FC8885EEF7405C033B986F5637680B5AFB66639BDF733"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-04.parquet",
+      "bytes": 1992002,
+      "mtime_utc": "2026-11-26T12:26:08.315554+00:00",
+      "sha256": "45FDFE4E38C03A48A2DAB411D8E984EAD4EB88368E4D72260BB4F7288BDAE9F3"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-05.parquet",
+      "bytes": 2044677,
+      "mtime_utc": "2026-11-26T12:26:12.475681+00:00",
+      "sha256": "84032F0DDED52A4139174B406FCF38100E7B0C7BE3FD0F810EDFD28F0EFCD4E9"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-06.parquet",
+      "bytes": 1956442,
+      "mtime_utc": "2026-11-26T12:26:16.506142+00:00",
+      "sha256": "45C8CB3001D27985EF66A29DB23423A3ABE3D187FE562F1115AE54C32DE1C35A"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-07.parquet",
+      "bytes": 2030981,
+      "mtime_utc": "2026-11-26T12:26:20.452559+00:00",
+      "sha256": "FE052E04F53A20E0932D9CF8FDB8F13A174EDA042AE45B842602B963018712EE"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-08.parquet",
+      "bytes": 2062874,
+      "mtime_utc": "2026-11-26T12:26:25.333385+00:00",
+      "sha256": "5A6CB67C76059C95B3956390329F466171DAEEA2009AA952C70C5BA5955C7B5F"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-09.parquet",
+      "bytes": 1965524,
+      "mtime_utc": "2026-11-26T12:26:29.777347+00:00",
+      "sha256": "5DD9A12F3ED106FEF17AFE7C30068A71BF5EDE906E9B939415C9E8CA78C36A23"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-10.parquet",
+      "bytes": 2044650,
+      "mtime_utc": "2026-11-26T12:26:33.954443+00:00",
+      "sha256": "033B282833D31252465BDD7B0989DA13277B5DA61CCFB72FDBE56BB33A87A560"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-11.parquet",
+      "bytes": 2003485,
+      "mtime_utc": "2026-11-26T12:26:38.084696+00:00",
+      "sha256": "731FE3296A4403997C5B04BD08CA77DE13B7B78D73046F7D9353A69DA27DBC0B"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2024-12.parquet",
+      "bytes": 2105397,
+      "mtime_utc": "2026-11-26T12:26:42.331577+00:00",
+      "sha256": "77FD713B09F6A151817A5D8B50F489B1AC4495CFB8C43951060001A7FB7B4BD7"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-01.parquet",
+      "bytes": 2105286,
+      "mtime_utc": "2026-11-26T12:26:46.741436+00:00",
+      "sha256": "406CB3ED3B5B32E910D7536231DF72086420F853A06812CC5321378C5FF376EC"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-02.parquet",
+      "bytes": 1891634,
+      "mtime_utc": "2026-11-26T12:26:50.701434+00:00",
+      "sha256": "DB8178142137BD6D5E6FB45B77FA9398B464250859F3BF615557F22FE7579149"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-03.parquet",
+      "bytes": 2093855,
+      "mtime_utc": "2026-11-26T12:26:55.392970+00:00",
+      "sha256": "E9678AB3D33C3B24FFD134B48A77187187B87F481B55C0A8D7F068755A403D0C"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-04.parquet",
+      "bytes": 2027726,
+      "mtime_utc": "2026-11-26T12:26:59.506805+00:00",
+      "sha256": "FA502C7B40FEBCF6D2BFF06A44B576C2F7AAF6AAC3D766A122F33E234C90170E"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-05.parquet",
+      "bytes": 2081031,
+      "mtime_utc": "2026-11-26T12:27:03.749408+00:00",
+      "sha256": "591B6CCDDB3452165534DFBF25FBF51D89E02DD7B263E53CCAAE40DC88957086"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-06.parquet",
+      "bytes": 2007190,
+      "mtime_utc": "2026-11-26T12:27:09.159151+00:00",
+      "sha256": "F92FA6FB141293AB2156F9E7E34BD050188FDA7B81459B163D7929E5AEF10FE2"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-07.parquet",
+      "bytes": 2066300,
+      "mtime_utc": "2026-11-26T12:27:13.999360+00:00",
+      "sha256": "56251353374E301F9B3B29926EAD49FC0D818AD2235614EF484C385C06446C4D"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-08.parquet",
+      "bytes": 2082402,
+      "mtime_utc": "2026-11-26T12:27:18.167783+00:00",
+      "sha256": "A6C8399668A53986D432A7338987AE25E5A10F98965A43F9E343CC6BDC2B8521"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-09.parquet",
+      "bytes": 1988455,
+      "mtime_utc": "2026-11-26T12:27:21.983073+00:00",
+      "sha256": "F3F3D3C3CADFE37810283C14CE9C234CED0A9322D8F8E112AA713A64E3A2E141"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-10.parquet",
+      "bytes": 2110175,
+      "mtime_utc": "2026-11-26T12:27:26.543451+00:00",
+      "sha256": "6663365B16E1188C36766AEE6D0A3089AF196AC1E8B252EE2D1925232AB6DC4A"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-11.parquet",
+      "bytes": 2031760,
+      "mtime_utc": "2026-11-26T12:27:31.650626+00:00",
+      "sha256": "2EB78BB704D69713AFC74D1DEF9CB09D38DFF0203BE01970347067C7FCC2C18D"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2025-12.parquet",
+      "bytes": 2082964,
+      "mtime_utc": "2026-11-26T12:27:35.992875+00:00",
+      "sha256": "133473E0DE536C65B5195C3A54133516D2C8BE4BCB072A4D31B0CB98ED0EC941"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-01.parquet",
+      "bytes": 2084936,
+      "mtime_utc": "2026-11-26T12:27:40.229476+00:00",
+      "sha256": "8A9707ED1545A3434297EEE7BF1C4C51420DF31F27685048F14B7960EB6CBC88"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-02.parquet",
+      "bytes": 1899301,
+      "mtime_utc": "2026-11-26T12:27:44.299976+00:00",
+      "sha256": "5EA167DCFD93E28E54CCF0315F466795538E78BC7CC9D024015489F122E0F790"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-03.parquet",
+      "bytes": 2105851,
+      "mtime_utc": "2026-11-26T12:27:49.597056+00:00",
+      "sha256": "D5831A7F85C3967607EAA540AA343A1977D89402A2BD931615BF16D21B8BBC29"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-04.parquet",
+      "bytes": 2015944,
+      "mtime_utc": "2026-11-26T12:27:53.778258+00:00",
+      "sha256": "E7A2BA9F45EC2355094F4D200DBE327E09B75D44AD5502B50D3F0F95A746E5DC"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-05.parquet",
+      "bytes": 2070223,
+      "mtime_utc": "2026-11-26T12:27:57.952503+00:00",
+      "sha256": "F4908537E5EBB2D0907269846AA83480B860846B5984ADCE6C46BFC4463ECAEB"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-06.parquet",
+      "bytes": 2004792,
+      "mtime_utc": "2026-11-26T12:28:02.133403+00:00",
+      "sha256": "52CF0047BB0C13CC8E2ED2B3CAFBE72BB6813F7975272EAC27F027C028C1E546"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-07.parquet",
+      "bytes": 2052399,
+      "mtime_utc": "2026-11-26T12:28:06.342900+00:00",
+      "sha256": "7A53CB783C3AF7543A252EEBCAA0132C560924A992DD4955640822F6D84B0C96"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-08.parquet",
+      "bytes": 2043251,
+      "mtime_utc": "2026-11-26T12:28:10.547760+00:00",
+      "sha256": "EE05248C4B9DF04F0181288050B997B3611D607765A86A0D4D33E77C1AD38ABA"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-09.parquet",
+      "bytes": 1979861,
+      "mtime_utc": "2026-11-26T12:28:15.118920+00:00",
+      "sha256": "499628E63EDF22BD9A116997BCEDE15FFC383383D6BCE3A29CA02D55B1D66502"
+    },
+    {
+      "relative_path": "btc_spot_hf/BTCUSDT-1m-2026-10.parquet",
+      "bytes": 2043936,
+      "mtime_utc": "2026-11-26T12:28:19.411377+00:00",
+      "sha256": "4740BF75E6CE423CD4195038709D449492A7A5B0DACFAAC0BEF101724D96365D"
+    },
+    {
+      "relative_path": "deribit_delivery/btc_usd_delivery_prices.parquet",
+      "bytes": 26840,
+      "mtime_utc": "2026-11-26T12:28:35.805435+00:00",
+      "sha256": "156311DB8DB9CF66BE50EACDE34B6FC5B49D4F550078B33A549821FD76AC7864"
+    },
+    {
+      "relative_path": "deribit_index_1h/btc_usd_index_1h.parquet",
+      "bytes": 878608,
+      "mtime_utc": "2026-11-26T12:29:32.949915+00:00",
+      "sha256": "EC4BEFB35DFDB1A897858A2259F38E8C36F9147A1AAA5C2CE46ECBAA71D024D9"
+    },
+    {
+      "relative_path": "deribit_index_1m_sample/btc_usd_index_1m_sample.parquet",
+      "bytes": 159506,
+      "mtime_utc": "2026-11-26T12:37:02.573419+00:00",
+      "sha256": "DC7A82491FBCA809707B3F74C8C7D832578F387E3E3BE5F500927B1013BC5FA0"
+    },
+    {
+      "relative_path": "deribit_index_twap_sample/twap_windows_1m.parquet",
+      "bytes": 48510,
+      "mtime_utc": "2026-11-26T12:30:42.248133+00:00",
+      "sha256": "8A62231C7EA9EA4811AC79E563FAC7B0EFAB6624E2F87F30D40842A819EA7304"
+    },
+    {
+      "relative_path": "deribit_index_twap_sample/twap_windows_summary.parquet",
+      "bytes": 3127,
+      "mtime_utc": "2026-11-26T12:30:42.250157+00:00",
+      "sha256": "04BA200BDE4DF1595C2AE1980E329D060C1DB0FD8283CF6D9F30B34EC36F8DDD"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2022-11.zip",
+      "bytes": 2241831,
+      "mtime_utc": "2026-11-26T12:24:55.464997+00:00",
+      "sha256": "7B7463638505F303EA91ABABADFF27BBB46C6D448428F99288F5FAF790250A71"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2022-11.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:24:51.041156+00:00",
+      "sha256": "2D84298019449D7445E18A70D004844C8E4C10739E69A56D835F321126D22C25"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2022-12.zip",
+      "bytes": 2261860,
+      "mtime_utc": "2026-11-26T12:24:59.754949+00:00",
+      "sha256": "38F93AD56A5F13491094B0EF965F03CEA2D6097CC72B7179489B7D60D5FD446B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2022-12.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:24:56.599163+00:00",
+      "sha256": "CA54C8BD065AE9AA0679EB65A9D7C946546DB722D38417608376EF9F28A564DC"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-01.zip",
+      "bytes": 2304509,
+      "mtime_utc": "2026-11-26T12:25:04.567003+00:00",
+      "sha256": "664116C2F33465D191684887F0D4834C02EB0A2635ADA43ECA855A99E6B6B0C5"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-01.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:00.870363+00:00",
+      "sha256": "3347492DF4ABFFDABB9DB9D232DC7F5815BE4C2DB8D7BA64E2809C5D7CE51EA7"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-02.zip",
+      "bytes": 2109501,
+      "mtime_utc": "2026-11-26T12:25:08.687449+00:00",
+      "sha256": "BFF03104AA247F791A12A122336CB8C928E19FEA5B74276D83A248878B9A619A"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-02.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:05.669879+00:00",
+      "sha256": "84BD5E37D2F9030B4502A114AF4DA5C8F7101FA3A54DD2C6C510C1BE74E26D70"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-03.zip",
+      "bytes": 2300446,
+      "mtime_utc": "2026-11-26T12:25:12.983741+00:00",
+      "sha256": "5591171A15F210AF647A2FB68AB8CBAD45A3A595CFE9A0EEC9D06E5E84928BEC"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-03.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:09.771154+00:00",
+      "sha256": "F7F452C298B3A650FBC9604688EEC17F76938DB8A0BF19C168625E9E88B14077"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-04.zip",
+      "bytes": 2064504,
+      "mtime_utc": "2026-11-26T12:25:17.063571+00:00",
+      "sha256": "C71BAEDEA84F9FC1A0AD297B383505B1CB84C0A7FC111CAA149AA6FB2DEFA5DA"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-04.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:14.103720+00:00",
+      "sha256": "21AF7FFBC2E2D3988268A28227B293A187E819F9E0EEAC9F7DB59E64A988B08B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-05.zip",
+      "bytes": 2111728,
+      "mtime_utc": "2026-11-26T12:25:21.663518+00:00",
+      "sha256": "C83BD079DC67B9E542D07FE9491F8B1BF513185D6D7CC4CE17710F21C8D0037B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-05.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:18.173876+00:00",
+      "sha256": "A68839C4E9A1C6DC2785F77BA1BA13D52A1D7C599F5AADAF2AF7829FFCA30AB3"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-06.zip",
+      "bytes": 2043702,
+      "mtime_utc": "2026-11-26T12:25:25.932563+00:00",
+      "sha256": "D8CF5D1817FA1D8CBA8EAF4D189614CF05B15D7233E9E29A0156D2DEE2CFAAD1"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-06.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:22.799670+00:00",
+      "sha256": "221B87159F09F082E506CE688EEB7C19488CF1069356441FD029517B03BBFB84"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-07.zip",
+      "bytes": 2033186,
+      "mtime_utc": "2026-11-26T12:25:30.089324+00:00",
+      "sha256": "8F32A4EF47BD758B33BFAF680A71792F8D97CA4D89AE55FF3D2272CC3974560C"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-07.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:27.048254+00:00",
+      "sha256": "CF0248DF2FA6F8A80ECE6F4CFBE440915083422E9A4F9BF66264EC5C5DB3B8FC"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-08.zip",
+      "bytes": 2018512,
+      "mtime_utc": "2026-11-26T12:25:34.202319+00:00",
+      "sha256": "B4D775D24D905660D8AD00BFA1FC0157EC83C4B4F0C4AACCA8818DAD5D17C6C6"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-08.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:31.214899+00:00",
+      "sha256": "65D3B1FF637EF2068693BF1D53E9C6E300A3BA06B6C4FD346F1902BD13799469"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-09.zip",
+      "bytes": 1967613,
+      "mtime_utc": "2026-11-26T12:25:38.187101+00:00",
+      "sha256": "22333EAA3F971AD0686C02532B7B23D02E5E32C298D9BF4FA55894FBB755DA99"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-09.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:35.320568+00:00",
+      "sha256": "81BF50464EF0F21AF6DA24E34A59A8D9A0D629D027B44F746A112F3436422B09"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-10.zip",
+      "bytes": 2099200,
+      "mtime_utc": "2026-11-26T12:25:42.359987+00:00",
+      "sha256": "9E854972545806398D124571916348238CE39961072730C200CCA3C2E0BD50A3"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-10.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:39.286411+00:00",
+      "sha256": "B79E8B2543927DE4DCA40FC157A44C0846045841A2EB409F01B989619CC416F5"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-11.zip",
+      "bytes": 2056098,
+      "mtime_utc": "2026-11-26T12:25:46.824214+00:00",
+      "sha256": "4B1462878F31FD736385B761F6BB0A3F525936A6AE9F5F52C3E3B95EE2DF35B4"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-11.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:43.595895+00:00",
+      "sha256": "3DC91EA810B2C9804C3BBD20A8DE446B68C602EFB18F7F50903C20544CC1F5F2"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-12.zip",
+      "bytes": 2144300,
+      "mtime_utc": "2026-11-26T12:25:51.226835+00:00",
+      "sha256": "C8B684A66B5DDBB58BF116251359C2DD83A07CE46791F4CAA16DD4301EB17636"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2023-12.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:47.693048+00:00",
+      "sha256": "02924B75848352BD8F228E5A0E9E143FD46AF2E75A596A9EA05FD35DFF7929EC"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-01.zip",
+      "bytes": 2169570,
+      "mtime_utc": "2026-11-26T12:25:55.382657+00:00",
+      "sha256": "40B78258091A468F8756843F207F5913EAFC1D6E756C40A78711320D93FA5E75"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-01.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:52.336387+00:00",
+      "sha256": "58937DB8D3F1D6AA0F5D8E7B8D091BB3DB240B8198416F7527BA7590510BF760"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-02.zip",
+      "bytes": 2013843,
+      "mtime_utc": "2026-11-26T12:25:59.502712+00:00",
+      "sha256": "431132E0DB8B9FE6E5C93C8E9BA3AE37DBCFA0EDCDD57618B1B78AC18D14BE79"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-02.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:25:56.499568+00:00",
+      "sha256": "E91C7F4BFCA6258F4CD4FB637D3AF87438F97BE8866EC6D12CA46B6336C2E69E"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-03.zip",
+      "bytes": 2221094,
+      "mtime_utc": "2026-11-26T12:26:03.728475+00:00",
+      "sha256": "A9AF86295EAE839F1D072643C67EED7FCC47BB1D82C12EF312D041EEC9511E7B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-03.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:00.595219+00:00",
+      "sha256": "15B6A2DE2D2455B2541EF8FE60C4130C11A032E7B1175F4E76621415F7E229D0"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-04.zip",
+      "bytes": 2120723,
+      "mtime_utc": "2026-11-26T12:26:07.842283+00:00",
+      "sha256": "753040CBFAA72BF9B1FDC6253A3B521A9A174A664DFD0929A556BE327B016BC6"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-04.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:04.832323+00:00",
+      "sha256": "B4C9A93EB29100151D112262AA16D98E3A76E4B1DF82A6816750978CFA9704DB"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-05.zip",
+      "bytes": 2144250,
+      "mtime_utc": "2026-11-26T12:26:11.988985+00:00",
+      "sha256": "0F709143F66A09ACC430D24A5F27F9ACCD52689C23CE10F2C0B6EA26997BFA8A"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-05.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:08.938896+00:00",
+      "sha256": "20AF4B32E12CE08E075BEBD03C9F43785210EF365D52F8F41C271566CFDF4BCF"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-06.zip",
+      "bytes": 2018857,
+      "mtime_utc": "2026-11-26T12:26:16.020214+00:00",
+      "sha256": "90F4FC3F55918787848C71F4CD0F2F1A5851BBFFAF6392E76E9AB555B7479D2B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-06.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:13.094084+00:00",
+      "sha256": "AC279400992D5B462E365B4B2A446FE1875828236DFC9A5BAAF4B94E6C5E265F"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-07.zip",
+      "bytes": 2141506,
+      "mtime_utc": "2026-11-26T12:26:19.965383+00:00",
+      "sha256": "9CFD749FD2027A0C6F261BED607B49DD1256369FB41B784934544A3676F8162E"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-07.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:16.904228+00:00",
+      "sha256": "469A5311CC7501550DCF8BE19171F4497A29EA05C68AA0663719E2CA496C125A"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-08.zip",
+      "bytes": 2164472,
+      "mtime_utc": "2026-11-26T12:26:24.851888+00:00",
+      "sha256": "6A1CAC2A5482132DC5A030534AA028E2BECC560877F2B93B7ADD90194F576C42"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-08.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:21.303209+00:00",
+      "sha256": "11BF30D52752D4379C59936D2DEF177A3E3A4177D992BAEA8EAB357AFE904275"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-09.zip",
+      "bytes": 2049758,
+      "mtime_utc": "2026-11-26T12:26:29.305209+00:00",
+      "sha256": "1E30F6091B05EEB7B0449735D749354B81AB429AB1449BAE82A21E316DB8EAC3"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-09.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:25.955984+00:00",
+      "sha256": "C5B1DD7D721D16E8553793F36D2E739452A94FA337D862CD02BF782AD50DC13C"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-10.zip",
+      "bytes": 2121607,
+      "mtime_utc": "2026-11-26T12:26:33.467536+00:00",
+      "sha256": "13F7F9F9BED652FD152422246CFBCAEFA6223692C5C37FB3CA4E72F45501E607"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-10.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:30.397511+00:00",
+      "sha256": "6033DCDCA22FE73C764C7794D2F42EF5E55230BEE26F4ED7D8C7FEF0149E744D"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-11.zip",
+      "bytes": 2146495,
+      "mtime_utc": "2026-11-26T12:26:37.608797+00:00",
+      "sha256": "C30A63BD0E8A77F2D18A2A019272B907F29A84FD5378796CF9333B041EDCB12B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-11.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:34.572972+00:00",
+      "sha256": "F6CD2B7576D32F2775B620C241FB300C7F5C3B306C572447CE87F6489B8B3C89"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-12.zip",
+      "bytes": 2218893,
+      "mtime_utc": "2026-11-26T12:26:41.845650+00:00",
+      "sha256": "58FEF0B7C7ABCE7A0201EFD04ED3732F236F607F3FCECF228FB8384CAD1AE2C1"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2024-12.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:38.695034+00:00",
+      "sha256": "4BEFFD1C8C2BA68A487B26BF67E155FB5B01CE68944AA488B91A27F1105AB28C"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-01.zip",
+      "bytes": 2222830,
+      "mtime_utc": "2026-11-26T12:26:46.253259+00:00",
+      "sha256": "8D028B2F91AAD57D6B693D44449C93F9C4B7044F55F298C8A3AC40AB676DAFAC"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-01.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:42.955312+00:00",
+      "sha256": "29DAEEBD9A37CF7B0CA09B66C3F738244537AAAC9584D3710D36232F19A229A9"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-02.zip",
+      "bytes": 1993970,
+      "mtime_utc": "2026-11-26T12:26:50.251068+00:00",
+      "sha256": "26B3795072983A66BDBE8327E0D5E71069BDD5CA831D4DA3850BA68EF7A991EF"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-02.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:47.354536+00:00",
+      "sha256": "A7E23CF12059D30485609E064C13CE0A83CA27B8B9B0E080BC8FF4EBA2122A4C"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-03.zip",
+      "bytes": 2215591,
+      "mtime_utc": "2026-11-26T12:26:54.908433+00:00",
+      "sha256": "E333601B6C721434F3CDD6670FFDE2371BEF7946572864C49BA6431A690AB1CA"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-03.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:51.319049+00:00",
+      "sha256": "638A35476B9FFA4B667194C719153B3DF5876E7EAE4728EBC7A81E54FAD65D47"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-04.zip",
+      "bytes": 2120466,
+      "mtime_utc": "2026-11-26T12:26:59.024079+00:00",
+      "sha256": "4103D48887F9F5EC04144B190314EC31DB9E3094674E5D53A3436B338854848F"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-04.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:26:56.011379+00:00",
+      "sha256": "879C848CEB00F9E0F7200383A486D1BEEF123E9C1A8E63A1FC57CFA9094878DD"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-05.zip",
+      "bytes": 2184868,
+      "mtime_utc": "2026-11-26T12:27:03.259599+00:00",
+      "sha256": "7F95BF97E3CCFBB55CD002F124A54DC1726CED7CFD54E6FD200E59845CA95D5C"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-05.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:00.122857+00:00",
+      "sha256": "F3D16409D511E1C1CD6FCEE122A64DA0D1349EB905C2E5CA047FA83A3D45C179"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-06.zip",
+      "bytes": 2074513,
+      "mtime_utc": "2026-11-26T12:27:08.680821+00:00",
+      "sha256": "F95F6169E253D38FB321C87984C827878634250CDCC3FF84FC3507F036BCABBD"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-06.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:04.361133+00:00",
+      "sha256": "C737306CE2C0DD88EFD145F61CFA551B1F8ECCAD117D70CC54D80DB0FFAD9135"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-07.zip",
+      "bytes": 2136490,
+      "mtime_utc": "2026-11-26T12:27:13.512222+00:00",
+      "sha256": "3377E023FE252418CFAF46C9E23B3F0D1E56FB2FD89B4191FC66262B947A0EE2"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-07.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:09.781126+00:00",
+      "sha256": "EE42389C97A91776B7B4358592F7C246492D35A3B5014BDB28AEB0F359752E71"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-08.zip",
+      "bytes": 2150048,
+      "mtime_utc": "2026-11-26T12:27:17.677119+00:00",
+      "sha256": "11DA1C7DB8949CBDCBB757531756EDA55F2A3D663CFAC671C5D1A8A87911318F"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-08.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:14.616754+00:00",
+      "sha256": "CFF244D59FD844785F18A41E28C280E6D013B97EC4B280438B89E066B640B7F6"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-09.zip",
+      "bytes": 2045189,
+      "mtime_utc": "2026-11-26T12:27:21.508813+00:00",
+      "sha256": "52BB4A4A52AFBCC0AF77E3EB92C114BF810982CA63BF02F8FE15062E59C5F44B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-09.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:18.563566+00:00",
+      "sha256": "2EFF94856E59A879EC95564637C14333C918AE357E406E897B0114B24B7B311F"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-10.zip",
+      "bytes": 2216628,
+      "mtime_utc": "2026-11-26T12:27:26.054165+00:00",
+      "sha256": "985D878CACBFDDE85C9E0DA2E8830AB913FE01BFDCDE6E488563D8194DF11F6B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-10.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:22.603055+00:00",
+      "sha256": "DC312BBFD2D5D08135078339EBC6DC1C6F82791BCB7F399F9D511348422C6B3A"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-11.zip",
+      "bytes": 2165376,
+      "mtime_utc": "2026-11-26T12:27:31.180734+00:00",
+      "sha256": "C54159D1216AB07F040A96D6678748E8746AC4200CBA373FB6B758F2CDD1E5E5"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-11.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:27.160689+00:00",
+      "sha256": "00F41C6665BEE5CE90860DA569A7C287B6FDA578FED93234617A7CD93F0EAC35"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-12.zip",
+      "bytes": 2154846,
+      "mtime_utc": "2026-11-26T12:27:35.504273+00:00",
+      "sha256": "7B47647352B01356DCD678A1438EFB8BAAC03ED798785ED2179D428AAB0CCA9B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2025-12.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:32.269196+00:00",
+      "sha256": "AE2CD3E7EEF11D29F204728071F6B8E67C15F83CB1CDF5CC87CD78573A63F0ED"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-01.zip",
+      "bytes": 2127988,
+      "mtime_utc": "2026-11-26T12:27:39.745035+00:00",
+      "sha256": "D28B369DA32A6EA84BA0AF517B1847AB67B2FCC1E0E111C1B24D56AE07240CB9"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-01.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:36.612122+00:00",
+      "sha256": "A0E0076D05B7A7DE767C16FCDFB9172ADDFB7E03885E43E7BF7D79056DB1C9E7"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-02.zip",
+      "bytes": 2021779,
+      "mtime_utc": "2026-11-26T12:27:43.849569+00:00",
+      "sha256": "CEE2E913ED07E02834E2387C65CA430FE3576F620588BAD8A02229238F385407"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-02.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:40.845496+00:00",
+      "sha256": "FF5189E9D0A8F3DA58C8FB2A4606935B234E05ED0CCDBB98E1692DEA75276CBC"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-03.zip",
+      "bytes": 2213444,
+      "mtime_utc": "2026-11-26T12:27:49.101721+00:00",
+      "sha256": "A2C1E689D39AA7877E218F436F15162E9A4436778A377D32E9D9B81B081381CD"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-03.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:44.920545+00:00",
+      "sha256": "62B4344E2E21996877699EF1FDF3514C68E9484F412719B39622126B3F3C4C0F"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-04.zip",
+      "bytes": 2088776,
+      "mtime_utc": "2026-11-26T12:27:53.309889+00:00",
+      "sha256": "318AFD4F5ACFBCFBB40FBE727A77EEE8E9E7B54D8941589C78A32283D90B4A01"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-04.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:50.230191+00:00",
+      "sha256": "4A15C1EEC916A07547D4B0462CAE9E0018F8892C62E9BD227C908354FF9DB8A3"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-05.zip",
+      "bytes": 2120776,
+      "mtime_utc": "2026-11-26T12:27:57.470308+00:00",
+      "sha256": "62983D93C35E26EC6C29116C629E443B7DDFE3D301ACA83331FF58112199D8D0"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-05.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:54.397512+00:00",
+      "sha256": "0FD9CF17E652DACA79E44DC6FA7EA21A5DE72699011E7704866CD6AD75C9EC98"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-06.zip",
+      "bytes": 2092027,
+      "mtime_utc": "2026-11-26T12:28:01.665942+00:00",
+      "sha256": "C8E1D5E70B766DD2312FC9CD7085785BB25708E27E75C21A5A5AABA61A6D07F5"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-06.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:27:58.566242+00:00",
+      "sha256": "1B97197F34F7E2794F3DEFA8E93EC2C02F1496303AEC1AAF200DED1F3DAF9741"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-07.zip",
+      "bytes": 2112275,
+      "mtime_utc": "2026-11-26T12:28:05.858858+00:00",
+      "sha256": "3EF15C84353DA48E1C7C5FD99B9751CB036BF8986ED47F7CD1BE63359C0D4F6B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-07.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:28:02.750894+00:00",
+      "sha256": "E182119AFC15DED08BB0292C56418C34E975BBA38E6F7E80BDE2597676BA976D"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-08.zip",
+      "bytes": 2084946,
+      "mtime_utc": "2026-11-26T12:28:10.054710+00:00",
+      "sha256": "ACAB442E02745177063031D402929703AE983715010064B40CF811C4BEB843D4"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-08.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:28:06.958981+00:00",
+      "sha256": "7E5BEB54A36E7E7DA778F844F93EA28A62DAEAAD94013C28A33715610FC7C3F6"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-09.zip",
+      "bytes": 2054117,
+      "mtime_utc": "2026-11-26T12:28:14.642908+00:00",
+      "sha256": "7A021FB5981CFDB1A56457D68FA81360AB27350C981DDFE63112B2322DF44B56"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-09.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:28:11.170501+00:00",
+      "sha256": "62ABA1C1AD38EF6F83CB623E5105326132E043BBC4D26D2987A105B843E13D7B"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-10.zip",
+      "bytes": 2111822,
+      "mtime_utc": "2026-11-26T12:28:18.918493+00:00",
+      "sha256": "17168F260306752E39177A6C038BB8952F52BF08FF20E36D8DA6068732621F1C"
+    },
+    {
+      "relative_path": "raw_archives/binance_1m/BTCUSDT-1m-2026-10.zip.CHECKSUM",
+      "bytes": 88,
+      "mtime_utc": "2026-11-26T12:28:15.742584+00:00",
+      "sha256": "BF97A7AB3098FA96AF0C738F53A0544EF50BA5786F5EF832B7B20C5F9E64E57D"
+    },
+    {
+      "relative_path": "raw_archives/deribit_delivery_raw.json",
+      "bytes": 187234,
+      "mtime_utc": "2026-11-26T12:28:35.793072+00:00",
+      "sha256": "2889FEF599447A63DC3420329D696E305CA2C7B9BB5EA5C54C5DC9A2B78E1F0A"
+    }
+  ]
+}

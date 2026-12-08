@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "status": "FROZEN_PARTITION_SPLIT",
+  "charter_anchor": "xxproject_v1_0.md",
+  "raw_snapshot_root_sha256": "F057270037AB741DCA6DB05A342E91CD85AC87CE3A3AD85ACDF056FC9AF27CB7",
+  "created_at_utc": "2026-11-26T12:37:42.196915+00:00",
+  "settlement_anchor_utc": "08:00:00Z",
+  "embargo_cycles": 14,
+  "embargo_hours": 336,
+  "causal_warmup_days": 14,
+  "total_complete_cycles": 1460,
+  "partitions": {
+    "Dev": {
+      "start_utc": "2022-11-01T08:00:00+00:00",
+      "end_utc": "2025-03-09T08:00:00+00:00",
+      "cycle_count": 859,
+      "first_cycle_id": "2022-11-02",
+      "last_cycle_id": "2025-03-09"
+    },
+    "Embargo_1": {
+      "start_utc": "2025-03-09T08:00:00+00:00",
+      "end_utc": "2025-03-23T08:00:00+00:00",
+      "cycle_count": 14
+    },
+    "Confirm": {
+      "start_utc": "2025-03-23T08:00:00+00:00",
+      "end_utc": "2026-01-03T08:00:00+00:00",
+      "cycle_count": 286,
+      "first_cycle_id": "2025-03-24",
+      "last_cycle_id": "2026-01-03",
+      "sealed_during_a0_a2": true
+    },
+    "Embargo_2": {
+      "start_utc": "2026-01-03T08:00:00+00:00",
+      "end_utc": "2026-01-17T08:00:00+00:00",
+      "cycle_count": 14
+    },
+    "Holdout": {
+      "start_utc": "2026-01-17T08:00:00+00:00",
+      "end_utc": "2026-10-31T08:00:00+00:00",
+      "cycle_count": 287,
+      "first_cycle_id": "2026-01-18",
+      "last_cycle_id": "2026-10-31",
+      "sealed_during_a0_a2": true
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "generated_at_local": "2026-11-30T01:40:00+08:00",
+  "root": "deliveries",
+  "latest": "08_G4_Final_Fixes",
+  "rounds": [
+    {
+      "round": "00_T0_baseline",
+      "title": "T0 基线审计",
+      "status": "T0_BASELINE",
+      "primary": "T0_BASELINE_AUDIT.md",
+      "folder": "00_T0_baseline",
+      "files": 5,
+      "bytes": 109260
+    },
+    {
+      "round": "01_T1_scientific",
+      "title": "T1 科学方法与证据",
+      "status": "T1_C_ACCEPTED",
+      "primary": "T1_REVIEW_SINGLE_FILE.md",
+      "folder": "01_T1_scientific",
+      "files": 9,
+      "bytes": 258464
+    },
+    {
+      "round": "02_T2_prep",
+      "title": "T2 数据/标签准备",
+      "status": "T2_PARTIAL_BLOCKED",
+      "primary": "T2_REVIEW_SINGLE_FILE.md",
+      "folder": "02_T2_prep",
+      "files": 12,
+      "bytes": 123881
+    },
+    {
+      "round": "03_T2C_closeout",
+      "title": "T2-C 数学/合同收口",
+      "status": "T2C_PARTIAL_BLOCKED",
+      "primary": "T2C_CLOSEOUT.md",
+      "folder": "03_T2C_closeout",
+      "files": 6,
+      "bytes": 34873
+    },
+    {
+      "round": "04_T3_toolchain",
+      "title": "T3 工具链与 Colab 适配",
+      "status": "T3_PARTIAL_BLOCKED",
+      "primary": "T3_REVIEW_SINGLE_FILE.md",
+      "folder": "04_T3_toolchain",
+      "files": 19,
+      "bytes": 83301
+    },
+    {
+      "round": "05_Foundation",
+      "title": "DS Foundation 工程收口",
+      "status": "FOUNDATION_PARTIAL_BLOCKED",
+      "primary": "DS_FOUNDATION_CLOSEOUT_REVIEW.md",
+      "folder": "05_Foundation",
+      "files": 14,
+      "bytes": 66221
+    },
+    {
+      "round": "06_Advanced_Integration",
+      "title": "N1 高阶能力集成（G4 前快照）",
+      "status": "ADVANCED_INTEGRATION_PARTIAL_BLOCKED",
+      "primary": "DS_ADVANCED_INTEGRATION_REVIEW.md",
+      "folder": "06_Advanced_Integration",
+      "files": 14,
+      "bytes": 100386
+    },
+    {
+      "round": "07_G4_Final",
+      "title": "G4 最终本地收口（权威）",
+      "status": "G4_PARTIAL_BLOCKED_ON_USER_ACTION",
+      "primary": "G4_FINAL_CLOSEOUT_REVIEW.md",
+      "folder": "07_G4_Final",
+      "files": 17,
+      "bytes": 152383
+    },
+    {
+      "round": "08_G4_Final_Fixes",
+      "title": "G4 最终定点修补、A 操作资产、C Colab 资产",
+      "status": "G4_PARTIAL_BLOCKED_ON_USER_ACTION",
+      "primary": "G4_FINAL_CLOSEOUT_REVIEW.md",
+      "folder": "08_G4_Final_Fixes",
+      "files": 19,
+      "bytes": 217654
+    }
+  ],
+  "policy": "Each round gets one numbered folder; copies only; originals remain in place; update INDEX/MANIFEST when adding a round."
+}

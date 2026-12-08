@@ -1,0 +1,7 @@
+{
+  "plugin": "cap_v1_static_econ",
+  "version": "player_initial_system@3.0-cap-static-econ+render-1.3-cap-econ",
+  "include_cognitive_notes": true,
+  "prompt_file": "deploy/cognitive/cap_v1/prompt_cap_v1_static_econ.json",
+  "_comment": "NON-ACTIVATING EXAMPLE ONLY (CCE-CAP-V1 Arm A: primary lightweight static economics shadow candidate). Production deploy/cognitive/active.json remains default_v1."
+}

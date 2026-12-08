@@ -1,0 +1,79 @@
+schema_version: "1.0"
+template_version: "TRAINING_READINESS_V2_TEMPLATE"
+
+current_governance_status:
+  stage_a: "CLOSED_OUT_ARCHIVED"
+  new_predictive_training: "NO_GO"
+  stage_b: "NO_GO_DEFERRED"
+
+anchors:
+  charter_path: "xxproject_v1_0.md"
+  charter_sha256: "D198E0E8FCD0C01D5284377AAE88B760D03572E105A3A993994BA34952FE851D"
+  raw_manifest_path: "manifests/RAW_MANIFEST_v1.json"
+  raw_snapshot_root_sha256: "F057270037AB741DCA6DB05A342E91CD85AC87CE3A3AD85ACDF056FC9AF27CB7"
+  split_manifest_path: "manifests/SPLIT_MANIFEST_v1.json"
+  split_manifest_sha256: "D53065B2008B7AF64F48EA35E6A03566AEA974635147A0542C20DDA56B0B6A19"
+  consumed_splits_registry_path: "manifests/CONSUMED_SPLITS_REGISTRY_v1.json"
+
+future_split_and_quarantine_policy:
+  settlement_hour_utc: 8
+  min_embargo_cycles: 14
+  forbid_overlap_with_consumed_splits: true
+  min_prospective_blind_start_utc: "2026-11-14T08:00:00+00:00"
+  min_prospective_confirm_cycles: 180
+  min_prospective_holdout_cycles: 180
+  spent_confirm_holdout_rule: "Spent v1 Confirm/Holdout are permanently marked USED_HISTORICAL_SPENT; forbidden as new blind sets or reverse tuning targets."
+
+causal_and_label_contract:
+  require_available_ts_utc: true
+  spot_1m_alignment: "available_ts_utc == open_time_utc + 60s"
+  deribit_index_1h_alignment: "exact HH:00:00Z UTC"
+  deribit_delivery_alignment: "08:00:00Z official 07:30-08:00 TWAP"
+  forbid_spot_proxy_for_deribit_index: true
+  anchor_basis_fix_required: "When predicting Deribit S_deliv, anchor boundary B(t_0) on official Deribit Index at T_{d-1} 08:00 UTC (not Binance Spot 08:01 close) to remove Spot-Index basis bias."
+  intraminute_wick_rule: "Explicitly report close-only vs high/low intraminute breach labels; never conflate them."
+  weekend_regime_conditioning_required: true
+  zero_fee_regime_cutoff_utc: "2023-09-07T00:00:00+00:00"
+  missing_gap_rule: "Preserve gaps as UNKNOWN; never coerce to S0_Untouched."
+
+model_ladder_and_error_budget:
+  baseline_m0_required_features:
+    - "direction_s"
+    - "z_dist"
+    - "tau_hours"
+    - "ln_sigma_14d"
+    - "risk_set_state"
+    - "is_weekend"
+  breached_risk_set_extra_features:
+    - "breach_depth_d"
+    - "sojourn_minutes_u"
+  category_4_twap_extra_features:
+    - "locked_twap_component"
+  ladder:
+    - "M0_state_complete"
+    - "M1_l2_logistic_linear"
+    - "M1b_spline_gam"
+    - "M2_shallow_gbdt_or_monotonic_tree"
+  sesoi:
+    delta_log_loss: -0.005
+    delta_brier: -0.002
+    max_ece_degradation: 0.01
+  epv_cluster_target: 10
+  epv_cluster_hard_floor: 5
+  alpha_total: 0.05
+  alpha_prior: 0.03
+  alpha_dm: 0.02
+  max_search_history_k_v2: 50
+
+compute_and_budget_guardrails:
+  default_executor: "local_cpu_ryzen7_5800x_16t_16gb"
+  duckdb_memory_limit_gb: 10
+  local_gpu_policy: "RTX 3070 Ti 8GB VRAM available locally; engage only after micro-benchmark proves >=3x speedup"
+  remote_paid_cu_authorized: 0
+  current_byte_budget_cap_bytes: 1000000000
+  required_optional_extras_for_ml:
+    - "scikit-learn"
+    - "lightgbm"
+    - "lifelines"
+    - "pysubgroup"
+    - "numba"

@@ -1,0 +1,30 @@
+{
+  "contract_version": "fhs_historical_liability_prior@1.1.0",
+  "distribution_method": "FHS_14D_CENTERED_DERIBIT_INDEX_R16",
+  "player_facing_prior": {
+    "quality_status": "UNAVAILABLE",
+    "blocks_player_decision": false,
+    "as_of_utc": "2026-12-03T08:00:00Z",
+    "expiry_utc": "2026-12-04T00:00:00Z",
+    "horizon_hours": null,
+    "standard_qty_btc": 0.1,
+    "distribution_version": "fhs_pool_deribit_r16_ext1478@1.2.0",
+    "put": null,
+    "call": null,
+    "epistemic_statement": "基于波动率过滤的历史经验分布及当前候选的精确逆向责任映射。未经牌手选边筛选，仅描述到期赔付责任，不包含对当期局部结构的独立预测、市场补偿及主动退出效果。"
+  },
+  "audit_diagnostics": {
+    "quality_status": "UNAVAILABLE",
+    "unavailable_reasons": [
+      "unsupported_expiry_clock_requires_0800z:00:00:00Z",
+      "put_short_instrument_expiry_mismatch:BTC-4DEC26-59000-P",
+      "put_long_instrument_expiry_mismatch:BTC-4DEC26-57000-P",
+      "call_short_instrument_expiry_mismatch:BTC-4DEC26-61000-C",
+      "call_long_instrument_expiry_mismatch:BTC-4DEC26-63000-C"
+    ],
+    "limited_reasons": [],
+    "pool_version": "fhs_pool_deribit_r16_ext1478@1.2.0",
+    "pool_sha256": "99826A2014F1D3022EE3761905BEF0FE60E0E34299C5415EAA53EE7CE4332428",
+    "compute_latency_us": 559.5
+  }
+}

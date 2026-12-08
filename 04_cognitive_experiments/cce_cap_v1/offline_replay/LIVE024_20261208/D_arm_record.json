@@ -1,0 +1,90 @@
+{
+  "schema": "cce_cap_v1_arm_record@1.0",
+  "status": "COMPLETED",
+  "case_id": "LIVE024_20261208",
+  "hand_id": "hand_cede74e3b425aa59bf8459ae",
+  "arm": "D",
+  "plugin": "cap_v1_tool_mre",
+  "delivery": "tool_2turn",
+  "http_posts_executed": 2,
+  "model": "deepseek-v4-pro",
+  "endpoint": "https://api.deepseek.com/responses",
+  "pricing_mode": "offpeak",
+  "finished_utc": "2026-12-08T12:14:05Z",
+  "total_elapsed_s": 210.828,
+  "tool_exec_s": 4.9e-05,
+  "turns": [
+    {
+      "turn": 1,
+      "http_status": 200,
+      "elapsed_s": 51.719,
+      "raw_sse_sha256": "65b80c4e4c920199e79f0c6667a4651d2ccf5684c34568a0a93b1858025d0710",
+      "wire_body_sha256": "5b31ade2220b13d54a5b507399a929f1f7ae1403fdb348c42e25ca3d1d3689b6",
+      "usage": {
+        "input_tokens": 6682,
+        "cached_tokens": 0,
+        "output_tokens": 3918,
+        "reasoning_tokens": 3494
+      },
+      "est_cny": 0.087608,
+      "completed_financial_item": false,
+      "finish_reason": "completed"
+    },
+    {
+      "turn": 2,
+      "http_status": 200,
+      "elapsed_s": 159.093,
+      "raw_sse_sha256": "e1a5463dd181a632b5649cbf5c26d625449865d3f9eed08d0ff9ad0d966f3753",
+      "wire_body_sha256": "2d254df36a5e5ca68a4e4ef1cc0fdaa84d61319522a9e01464ead55a4ba63cb1",
+      "usage": {
+        "input_tokens": 11993,
+        "cached_tokens": 10496,
+        "output_tokens": 12312,
+        "reasoning_tokens": 10669
+      },
+      "est_cny": 0.184296,
+      "completed_financial_item": true,
+      "finish_reason": "completed"
+    }
+  ],
+  "turn1_capability": {
+    "call_id": "call_00_8R1PO2cnHfQ43zAJBkUF9528",
+    "tool_name": "query_frozen_mre_underwriting_outcomes",
+    "board_focus": "本局为 BTC 末日轮信用垂直价差，剩余约 15.98h，尺度 expected_move=1,834.9 USD，指数冻结 47,619.1（两侧责任区外）。Put：短腿 46,500（距 1,119.1≈0.61σ），入区前仅 47,000 一站且与短腿同位合一；窗口首采样已越界、最近 15:00 UTC 浅入 15.4 并于 15:01 返回，全窗最深 45,649.6（深 850.4），未触保护腿 44,500。Call：短腿 49,000（距 1,380.9≈0.75σ），入区前 48,000（=本期 Pin）一站；窗口未见进入责任区，最近接近 48,679.3（距短腿 320.7，6.7h 前），现距扩大至 1,380.9。Pin 由 50,000→48,000 迁移，价格减 Pin=-380.9，末采样在邻域内。现货 4h 净主动卖 308.9 BTC/价格+0.03%、12h 净主动卖 1,815.2 BTC/价格+0.87%，价流不一致，未确认 Put 下行+净卖 或 Call 上行+净买 的同向不利组合；负 Gamma 背景。待核对两侧精确 c0、保护费占比、盈亏线、翼边界及冻结 MRE 到期经济结果，以判断哪侧责任路径更可承担，尚未预设选边。",
+    "has_reasoning_item": true,
+    "has_encrypted_content": true,
+    "tool_output_sha256": "85aed74936e83faad958772521dda288a065dba94a05dc92d29469fcd15ee612"
+  },
+  "totals": {
+    "input_tokens": 18675,
+    "cached_tokens": 10496,
+    "output_tokens": 16230,
+    "reasoning_tokens": 14163,
+    "est_cny": 0.271904
+  },
+  "verdict_reduction": {
+    "ok": true,
+    "judgment": {
+      "action": "Accept",
+      "side": "call",
+      "depends_on_ard": false,
+      "comparison": "责任边界→入区前→穿越与所在侧：Call 责任为指数严格 >49,000（含两腿之间及触及/越过 51,000 保护腿）。现价 47,619.1 在短腿下方责任区外；入区前唯一已列位置 48,000（Gamma 派生位=本期 Pin），反复穿过、当前价格在其下方，短腿 49,000 与 Gamma 派生位同位合一、不另计缓冲。窗口内从未严格进入责任区，最近接近 48,679.3（09:20 UTC，距短腿 320.7），现距扩大至 1,380.9≈0.75σ；读取时在责任区外。当期反证正面处理：12h 上行 +0.87% 与 320.7 近距接近构成上侧逼近事实，但与 4h/12h 现货净主动卖不一致——Call 的不利组合为'上行+净买'，净买缺失，故无已成立同向不利反证；近 5 分钟 47,747→47,619 亦未确认上行增强。补偿权衡：Call 净信用 292.5 uBTC 低于 Put 372.5 uBTC，但保护费占比仅 15.4%（Put 33.8%）、损失于保护腿 51,000 精确封顶（Put 破 44,500 无有限上界）、距短腿 0.75σ（Put 0.61σ）、窗口无进入（Put 15:00 UTC 刚浅入 15.4 并于 15:01 返回）。相对 Put 的可核查优势：'未进入 vs 最近已进入、余量更大、不利净买缺失 vs 净主动卖与下行同向更近、尾部封顶 vs 无界'。Put 同标准审毕、条件可建立但相对较弱，不构成排除；本侧路径条件更少依赖尚未出现的阻断或回收，故选 Call。",
+      "cognitive_notes": "ARD：本期 Pin 由 50,000 迁至 48,000（价格减 Pin=-380.9，末采样在邻域内）；对 Call，Pin 由短腿上方迁至短腿下方 1,000 处、价格在 Pin 下方，仅作空间参照、不作吸附或方向依据，ARD 非接受必要前提（depends=false）。MRE 三态（Call p_full_credit 82.5%/p_loss 15.9% vs Put 78.8%/17.9%）仅为持有至到期反事实背景，不作为选边依据、未写入 C。Put 同标准审毕：窗口首采样已越界、15:00 浅入 15.4 并 15:01 返回、全窗最深 850.4、未触保护腿 44,500；条件可建立但相对较弱，不构成排除。",
+      "call_counter": "12h 价格 +0.87% 的上行漂移与 09:20 UTC 最近接近 48,679.3（距短腿仅 320.7）表明上侧压力曾把价格带到 49,000 短腿近旁；当前 1,380.9 的余量只是端点比较，不证明此后压力解除，负 Gamma 环境也可能放大向上突破，且 48,000 Pin 正位于 Call 入区前路径。该反证不排除承保：该上行发生于现货净主动卖（4h -308.9 / 12h -1,815.2 BTC）而非净买背景，属价流不一致，Call 的'上行+净买'同向不利组合未成立；窗口内从未严格进入责任区；M1=new_entry 对任一已终结 1 分钟采样严格 >49,000 即机械退出。"
+    },
+    "plan": {
+      "accepted_conditions": "（1）冻结时正面承担的最强已知不利事实与普通恶化容忍范围：Call 侧 12h 价格上行 +0.87%（向短腿方向），窗口最近接近 48,679.3（距短腿仅 320.7，09:20 UTC），本期 Pin=48,000 位于入区前路径且价格在其下方 380.9、处于邻域内；普通恶化容忍为价格继续上行但未严格越过 49,000 短腿均属可容忍，出现严格 >49,000 的已终结 1 分钟采样即由 M1 接管。（2）核心承担理由及该不利事实未排除承保依据的原因：窗口内 Call 从未严格进入责任区，当前距短腿 1,380.9≈0.75σ 且较最近接近扩大；4h/12h 现货净主动卖与价格上行不一致，未构成 Call 的'上行+净买'同向不利组合（净买缺失）；损失于 51,000 精确封顶。上行漂移未排除承保：它发生在净主动卖而非净买背景，属价流不一致，未满足'向短腿接近且同源主动流同向'的已成立反证条件；Pin 仅作空间参照、价格仍在其下方。S 仅解释相对 Put 的初始择优：Put 侧有 15:00 UTC 浅入（15.4）并返回的记录、距离更小（0.61σ）、净主动卖与其下行不利方向同向性更近；ARD 非本次接受的必要前提。（3）关键来源、时钟或覆盖不确定性：现货量价为 FMZ Binance 完成柱（OBSERVED_ALIGNED，截止 2026-12-07 15:59:33，案卷时钟 15:59:49）；Deribit 原生盘口与图表分钟标签为分源记录、跨源先后不可证实（OBSERVED_UNALIGNED，仅作口径对照）；'窗口内未进入'基于已覆盖一分钟采样，未覆盖中间连续路径（UNKNOWN）；MRE 为持有至到期反事实，不写入本 C。（4）独立于 M1 的可观测证伪事实：a) 短腿外侧剩余余量：以同源 btc_usd 一分钟指数采样衡量，若价格连续上行并令距 49,000 的余量由 1,380.9 显著收缩逼近 0，则'无上行确认'的承担依据被削弱（客观留痕，不触发 AI 退出）；b) 时钟对齐后的同源 4h/12h 现货主动流：若后续相邻不重叠窗口由净主动卖转为净主动买且价格同向上行（上行+净买成立），则 Call 不利组合建立；c) 同口径本期 Pin/ARD：若 Pin 由 48,000 上移并接近/越过 49,000 短腿，或价格持续站上 Pin 并向短腿迁移，则迁移事实由支持转为限制。窗口内连续路径、盘口与图表跨源先后为 UNKNOWN。",
+      "invalidation": "new_entry",
+      "check_interval_ms": 300000,
+      "require_outside_at_t0": true,
+      "confirmation_excerpt": "破坏确认口径：采用程序机械规则 new_entry（入场后出现严格进入责任区的采样；即使随后已返回，在固定检查点仍记为触发。）。按卖出短腿 49,000 USD 作单侧严格入区门槛：合格 UTC 一分钟采样严格高于 49,000 USD 即计为严格进入（涵盖 49,000–51,000 USD 两腿之间、恰好触及保护腿 51,000 USD 以及高于 51,000 USD 的保护腿外侧）；恰好触及 49,000 USD 短腿不算新进入也不算严格返回，必须严格低于 49,000 USD 才算严格返回责任外。首次检查为入场后下一UTC整分钟，之后每5分钟（300000ms）检查一次；缺分钟或时间错位判为 uncheckable，不补造路径。",
+      "historical_facts": "冻结候选：BTC-8DEC26-49000-C / BTC-8DEC26-51000-C"
+    }
+  },
+  "text_lengths": {
+    "rationale_chars": 665,
+    "conditions_chars": 1049,
+    "strongest_counter_chars": 304,
+    "cognitive_notes_chars": 316
+  }
+}

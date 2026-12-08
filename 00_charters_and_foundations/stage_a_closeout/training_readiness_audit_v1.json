@@ -1,0 +1,635 @@
+{
+  "schema_version": "1.0",
+  "audited_at_utc": "2026-11-26T16:46:57.093447+00:00",
+  "anchors": {
+    "charter_path": "xxproject_v1_0.md",
+    "charter_sha256": "D198E0E8FCD0C01D5284377AAE88B760D03572E105A3A993994BA34952FE851D",
+    "raw_snapshot_root_sha256": "F057270037AB741DCA6DB05A342E91CD85AC87CE3A3AD85ACDF056FC9AF27CB7",
+    "split_manifest_sha256": "D53065B2008B7AF64F48EA35E6A03566AEA974635147A0542C20DDA56B0B6A19",
+    "a1_protocol_yaml_sha256": "CD7CB45DB7927160FF3BBB99F96B84B57D672982272846AB9A31D72328CEF947",
+    "download_budget_used_bytes": 395941218,
+    "download_hard_limit_bytes": 1000000000,
+    "joint_complete_cycles": 1460
+  },
+  "governance_rulings": {
+    "stage_a": {
+      "verdict": "CLOSED_OUT_ARCHIVED",
+      "rationale": "A0–A3 全阶段依规结项，Confirm 与 Holdout 已一次性消耗完毕并封档，产出 2 项高可靠描述结构认知、0 项预测增量、0 项 TOST 反证。"
+    },
+    "new_predictive_training": {
+      "verdict": "NO_GO",
+      "rationale": "现有 Dev+A2+F_DM 探索证实 P4–P6 及 F_DM 相对五要素完备基线 M0 均属冗余（增量=0）；且原 Confirm/Holdout 已消耗至 2026-10-31T08:00:00+00:00，无正当可证伪新目标与未见前瞻盲测集，裁定 NO-GO。",
+      "unlock_conditions": [
+        "提出全新、基于新信息源或明确机制修正（如修正 08:00 指数锚点与工作日/周末分区）的可证伪预测命题并完成 v2 预冻结协议；",
+        "收集/等待严格晚于 2026-11-14T08:00:00+00:00（含 14 周期隔离带）的独立前瞻盲测周期（建议 Confirm_v2 >= 180、Holdout_v2 >= 180）；",
+        "若目标为类别 4（盘中指数）或微结构（aggTrades），先补齐对应全跨度原始数据并重锁快照。"
+      ]
+    },
+    "stage_b": {
+      "verdict": "NO_GO_DEFERRED",
+      "rationale": "阶段 A 仅产生描述结构认知（P1/P2 != 预测增量），无任何递增预测因子或 TOST 反证可接入 P5；维持生产零改动，仅限未来另行立项在 Track B-Arch 下做只读认知审阅。"
+    }
+  },
+  "readiness_dimensions": [
+    {
+      "id": 1,
+      "dimension": "1. 数据来源、频率与覆盖",
+      "status": "PASS_WITH_CAVEAT",
+      "finding": "类别 1–3 数据齐全（2103760 条 1m 现货，仅 1 处 4860s 缺口；35064 条 1h 指数，0 缺口；三源共同完整周期 1460）；但全跨度 1m Deribit 指数与逐笔 aggTrades 缺失，类别 4 必须保持 SUSPENDED。"
+    },
+    {
+      "id": 2,
+      "dimension": "2. 字段因果可得时间",
+      "status": "PASS_WITH_CAVEAT",
+      "finding": "原始 parquet 因果守恒通过（min open->available = 60.0s，Taker 相对误差 2.14e-16）；Caveat：现行 dataset_builder 使用 08:01 现货作 S(t_0) 边界锚点（与 08:00 Deribit 指数 P01/P99 基差达 [-28.912, 27.006] bps）。"
+    },
+    {
+      "id": 3,
+      "dimension": "3. 标签与状态机基线",
+      "status": "PASS_WITH_CAVEAT",
+      "finding": "状态机 S0/S1/S2/S3a/S3b/UNKNOWN 互斥穷尽，四结局独立计数，M0 含 z_dist/tau/sigma/d/u；Caveat：1m close-only 与 high/low 插针标签在 Dev k=2.0 存在 8 周期差异，且 M0 尚未将 P1 工作日/周末结构设为显式基线项。"
+    },
+    {
+      "id": 4,
+      "dimension": "4. 未来切分与既用样本隔离",
+      "status": "BLOCKED_FOR_V2_TRAINING",
+      "finding": "原 Confirm (286 周期) 与 Holdout (287 周期) 已全部一次性启封并写入 CONSUMED_SPLITS_REGISTRY 永久封档；当前至 2026-10-31 无可用新前瞻盲测集，新盲测最早合法起点为 2026-11-14T08:00:00+00:00。"
+    },
+    {
+      "id": 5,
+      "dimension": "5. 事件簇支持度与稀疏格点",
+      "status": "PASS_WITH_CAVEAT",
+      "finding": "Dev 完整周期 844 唯一，Weekday 607 / Weekend 243，后零费率 549 周期；但 k>=2.5（Dev 仅 3–49 簇）与 k=2.0 恢复子群支撑过低，仅可供探索不可立确认预算。"
+    },
+    {
+      "id": 6,
+      "dimension": "6. 制度偏差与潜在泄漏排查",
+      "status": "PASS",
+      "finding": "确认三项关键结构边界：零费率断层（2023-09-07 前后量级差约 10x，Probe 3 已量化）、极端高波动同步负基差 -73 bps（Probe 1 禁用现货代理）、A3 P1 周末效应反转（0.85x–0.88x）；审计日志含 1 次 Confirm 与 1 次 Holdout 启封，零超界。"
+    },
+    {
+      "id": 7,
+      "dimension": "7. 可复现执行环境与依赖栈",
+      "status": "PASS_WITH_CAVEAT",
+      "finding": "core 依赖（Polars 1.44.2 / DuckDB 1.5.6）、Windows IANA DST、pyproject/uv.lock Hash 均就绪；Caveat：a2-explore 扩展包 ['scikit-learn', 'lightgbm', 'xgboost', 'torch', 'lifelines', 'pysubgroup', 'numba'] 当前未安装。"
+    },
+    {
+      "id": 8,
+      "dimension": "8. 模型对照梯队、SESOI 与误差预算",
+      "status": "BLOCKED_FOR_V2_TRAINING",
+      "finding": "A1 误差预算 (0.03 prior + 0.02 DM) 与 SESOI (ΔLL<=-0.005, ΔBrier<=-0.002) 已成体系；但目前尚无突破 M0 且具机制合理性的 v2 候选目标（A2 Search_K=62 均冗余），禁止无目标开启训练。"
+    },
+    {
+      "id": 9,
+      "dimension": "9. 算力、内存与预算清单",
+      "status": "PASS",
+      "finding": "本机 16 线程 / 15.89 GB RAM / GPU NVIDIA GeForce RTX 3070 Ti / 168.99 GB 可用磁盘充足；下载账本 395,941,218 B / 1,000,000,000 B（39.59%），付费 CU = 0。"
+    },
+    {
+      "id": 10,
+      "dimension": "10. P5 / 生产与阶段 B 双隔离",
+      "status": "PASS",
+      "finding": "研究代码全周期物理隔离于独立工作区，A3 结项建议 ARCHIVE_KNOWLEDGE_ONLY_DO_NOT_MODIFY_P5_OR_PRODUCTION；已固化 training_readiness_v2_template.yaml 与 CONSUMED_SPLITS_REGISTRY 防止误用既用盲测。"
+    }
+  ],
+  "dimension_statuses": {
+    "1": "PASS_WITH_CAVEAT",
+    "2": "PASS_WITH_CAVEAT",
+    "3": "PASS_WITH_CAVEAT",
+    "4": "BLOCKED_FOR_V2_TRAINING",
+    "5": "PASS_WITH_CAVEAT",
+    "6": "PASS",
+    "7": "PASS_WITH_CAVEAT",
+    "8": "BLOCKED_FOR_V2_TRAINING",
+    "9": "PASS",
+    "10": "PASS"
+  },
+  "consumed_splits_registry": {
+    "schema_version": "1.0",
+    "status": "QUARANTINE_ACTIVE",
+    "generated_at_utc": "2026-11-26T16:46:53.609111+00:00",
+    "split_manifest_path": "manifests\\SPLIT_MANIFEST_v1.json",
+    "split_manifest_sha256": "D53065B2008B7AF64F48EA35E6A03566AEA974635147A0542C20DDA56B0B6A19",
+    "unseal_ledger_path": "manifests\\A3_UNSEAL_LEDGER.json",
+    "unseal_ledger_sha256": "1221AF9E40BF0D1543DE58EB1B0B174C0C8AF8DC04E4DDE87E65BE3841A318D7",
+    "settlement_anchor_utc": "08:00:00Z",
+    "min_embargo_cycles": 14,
+    "max_spent_end_utc": "2026-10-31T08:00:00+00:00",
+    "min_prospective_blind_start_utc": "2026-11-14T08:00:00+00:00",
+    "spent_intervals": [
+      {
+        "partition": "Confirm",
+        "status": "USED_HISTORICAL_SPENT",
+        "start_utc": "2025-03-23T08:00:00+00:00",
+        "end_utc": "2026-01-03T08:00:00+00:00",
+        "cycle_count": 286,
+        "unsealed_at_utc": "2026-11-26T15:08:40.150577+00:00",
+        "eval_rows": 411840,
+        "eligible_for_new_blind_confirm": false,
+        "eligible_for_new_blind_holdout": false,
+        "eligible_for_reverse_tuning": false
+      },
+      {
+        "partition": "Holdout",
+        "status": "USED_HISTORICAL_SPENT",
+        "start_utc": "2026-01-17T08:00:00+00:00",
+        "end_utc": "2026-10-31T08:00:00+00:00",
+        "cycle_count": 287,
+        "unsealed_at_utc": "2026-11-26T15:10:32.816778+00:00",
+        "eval_rows": 413280,
+        "eligible_for_new_blind_confirm": false,
+        "eligible_for_new_blind_holdout": false,
+        "eligible_for_reverse_tuning": false
+      }
+    ]
+  },
+  "dev_causal_and_label_audit": {
+    "spot_causal_contract": {
+      "status": "CAUSAL_CONTRACT_PASSED",
+      "rows": 1236880,
+      "min_ts_utc": "2022-11-01T08:01:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00",
+      "min_open_to_available_s": 60.0,
+      "max_taker_rel_err": 2.1439292155474255e-16
+    },
+    "index_1h_causal_contract": {
+      "status": "CAUSAL_CONTRACT_PASSED",
+      "rows": 20616,
+      "min_ts_utc": "2022-11-01T09:00:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00",
+      "min_open_to_available_s": null,
+      "max_taker_rel_err": null
+    },
+    "anchor_basis_gap_bps": {
+      "complete_aligned_cycles": 851,
+      "spot_0801_close_vs_deribit_0800_index": {
+        "count": 851,
+        "mean_bps": 0.417,
+        "sd_bps": 9.871,
+        "p01_bps": -28.912,
+        "p05_bps": -12.221,
+        "p50_bps": 0.415,
+        "p95_bps": 13.815,
+        "p99_bps": 27.006
+      },
+      "spot_0800_close_vs_deribit_0800_index": {
+        "count": 851,
+        "mean_bps": -0.491,
+        "sd_bps": 8.188,
+        "p01_bps": -29.545,
+        "p05_bps": -9.347,
+        "p50_bps": -0.744,
+        "p95_bps": 11.537,
+        "p99_bps": 18.734
+      }
+    },
+    "intraminute_close_vs_wick_discrepancy": {
+      "incomplete_or_gap_cycles_isolated": 1,
+      "by_k": {
+        "k_1.0": {
+          "complete_post_warmup_cycles": 850,
+          "breach_1m_close_count": 420,
+          "breach_1m_high_low_wick_count": 449,
+          "wick_only_discrepancy_count": 29,
+          "wick_only_share_of_total_pct": 3.41
+        },
+        "k_1.5": {
+          "complete_post_warmup_cycles": 850,
+          "breach_1m_close_count": 209,
+          "breach_1m_high_low_wick_count": 227,
+          "wick_only_discrepancy_count": 18,
+          "wick_only_share_of_total_pct": 2.12
+        },
+        "k_2.0": {
+          "complete_post_warmup_cycles": 850,
+          "breach_1m_close_count": 122,
+          "breach_1m_high_low_wick_count": 130,
+          "wick_only_discrepancy_count": 8,
+          "wick_only_share_of_total_pct": 0.94
+        }
+      }
+    },
+    "dev_regime_cycle_support": {
+      "complete_post_warmup_cycles": 850,
+      "weekday_cycles": 607,
+      "weekend_cycles": 243,
+      "pre_or_partial_zero_fee_cycles": 301,
+      "post_zero_fee_cycles_since_2023_09_07": 549
+    }
+  },
+  "data_gap_blocking_matrix": [
+    {
+      "gap": "缺口 1：全跨度 1m Deribit BTC Index 缺失（当前仅有 48 个月 1h 指数 + 48 个月初 TWAP + 4 周期 1m 抽样）",
+      "blocked_propositions": "类别 4 全域（Deribit 盘中 1m 精确触界、S1/S2/S3 驻留时间、07:30–08:00 实时 TWAP 锁定预测，以及低 $\\tau<30\\text{m}$ 短时交割收敛模型）",
+      "runnable_with_existing_data": "类别 1（通用现货结构与 DST 时区特性）、类别 2（无量纲 TFI，按零费率分期）、类别 3（以现货+1h指数预测官方 08:00 $S_{\\text{deliv}}$）之方法论审计、基线特征工程消融（仅限 Dev）"
+    },
+    {
+      "gap": "缺口 2：Binance 现货逐笔 aggTrades 缺失（仅 1m 聚合 OHLCV + taker_buy_base）",
+      "blocked_propositions": "亚分钟级订单流不平衡（OFI）、大单/散户拆分流量特征、毫秒级冲击滑点与微观毒性指标训练",
+      "runnable_with_existing_data": "1m 及以上尺度原生 TFI_1h/4h 守恒分析、后零费率期（2023-09-07+）量价背离审计、特征因果延迟核验"
+    },
+    {
+      "gap": "缺口 3：未来独立未见盲测窗口缺失（原 Confirm/Holdout 已消耗至 2026-10-31）",
+      "blocked_propositions": "任何新训练出的预测模型之正式 Confirm 验证、Holdout 终测、以及阶段 B 准入评审",
+      "runnable_with_existing_data": "合成夹具端到端测试、Dev 内部基线审计（如检验修正 08:00 指数锚点及 weekend 标记后的 M0 基准改善幅度，但严禁调参并立项为正式确认发现）"
+    }
+  ],
+  "environment_and_compute": {
+    "env_check": {
+      "checked_at_utc": "2026-11-26T16:46:56.957767+00:00",
+      "project_root": "C:\\Users\\Xu\\Documents\\因子工程",
+      "python_version": "3.12.10",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "cpu_logical_count": 16,
+      "disk_free_gb": 168.99,
+      "charter_path": "C:\\Users\\Xu\\Documents\\因子工程\\xxproject_v1_0.md",
+      "charter_sha256": "D198E0E8FCD0C01D5284377AAE88B760D03572E105A3A993994BA34952FE851D",
+      "charter_integrity_ok": true,
+      "core_packages": {
+        "polars": "1.44.2",
+        "duckdb": "1.5.6",
+        "pyarrow": "26.0.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "statsmodels": "0.15.0",
+        "pyyaml": "6.0.4",
+        "httpx": "0.28.1",
+        "tzdata": "2026.6"
+      },
+      "dev_packages": {
+        "pytest": "9.2.0",
+        "ruff": "0.17.6"
+      },
+      "all_core_packages_installed": true,
+      "windows_iana_dst_ok": true,
+      "dst_details": {
+        "America/New_York": {
+          "winter_offset_h": -5.0,
+          "summer_offset_h": -4.0,
+          "dst_shift_detected": true
+        },
+        "Europe/London": {
+          "winter_offset_h": 0.0,
+          "summer_offset_h": 1.0,
+          "dst_shift_detected": true
+        },
+        "Asia/Tokyo": {
+          "winter_offset_h": 9.0,
+          "summer_offset_h": 9.0,
+          "dst_shift_detected": true
+        }
+      },
+      "raw_readonly_entries": [
+        ".gitkeep",
+        "btc_spot_hf",
+        "deribit_delivery",
+        "deribit_index_1h",
+        "deribit_index_1m_sample",
+        "deribit_index_twap_sample",
+        "raw_archives"
+      ],
+      "raw_readonly_clean": false,
+      "ready": true
+    },
+    "optional_ml_packages": {
+      "scikit-learn": null,
+      "lightgbm": null,
+      "xgboost": null,
+      "torch": null,
+      "lifelines": null,
+      "pysubgroup": null,
+      "numba": null
+    },
+    "missing_optional_ml_packages": [
+      "scikit-learn",
+      "lightgbm",
+      "xgboost",
+      "torch",
+      "lifelines",
+      "pysubgroup",
+      "numba"
+    ],
+    "total_ram_gb": 15.89,
+    "local_gpu": {
+      "name": "NVIDIA GeForce RTX 3070 Ti",
+      "vram": "8192 MiB",
+      "driver_version": "621.14"
+    },
+    "uv_lock_sha256": "D902FAADD217EF81A308303DC25FC4B6EFCB6A0E99775A27E5A62D95A82E3176",
+    "pyproject_sha256": "E721D61B6AD6E8CAA3BAEC3BD9B6479A5B45C19B64E62621FFA3925D079C3982"
+  },
+  "mde_and_prospective_plan": {
+    "parameters": {
+      "alpha": 0.01,
+      "power": 0.8,
+      "z_alpha_one_sided": 2.3263,
+      "z_alpha_two_sided": 2.5758,
+      "z_beta": 0.8416
+    },
+    "paired_delta_log_loss_sample_grid": [
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.015,
+        "autocorr_vif": 1.0,
+        "required_cycles": 91
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.015,
+        "autocorr_vif": 1.25,
+        "required_cycles": 113
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.015,
+        "autocorr_vif": 1.5,
+        "required_cycles": 136
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.025,
+        "autocorr_vif": 1.0,
+        "required_cycles": 251
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.025,
+        "autocorr_vif": 1.25,
+        "required_cycles": 314
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.025,
+        "autocorr_vif": 1.5,
+        "required_cycles": 377
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.04,
+        "autocorr_vif": 1.0,
+        "required_cycles": 643
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.04,
+        "autocorr_vif": 1.25,
+        "required_cycles": 803
+      },
+      {
+        "one_sided_alpha": 0.01,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.04,
+        "autocorr_vif": 1.5,
+        "required_cycles": 964
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.015,
+        "autocorr_vif": 1.0,
+        "required_cycles": 106
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.015,
+        "autocorr_vif": 1.25,
+        "required_cycles": 132
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.015,
+        "autocorr_vif": 1.5,
+        "required_cycles": 158
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.025,
+        "autocorr_vif": 1.0,
+        "required_cycles": 292
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.025,
+        "autocorr_vif": 1.25,
+        "required_cycles": 365
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.025,
+        "autocorr_vif": 1.5,
+        "required_cycles": 438
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.04,
+        "autocorr_vif": 1.0,
+        "required_cycles": 748
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.04,
+        "autocorr_vif": 1.25,
+        "required_cycles": 935
+      },
+      {
+        "one_sided_alpha": 0.005,
+        "power": 0.8,
+        "sesoi_delta_ll": -0.005,
+        "cycle_diff_sd": 0.04,
+        "autocorr_vif": 1.5,
+        "required_cycles": 1122
+      }
+    ],
+    "binary_event_mde_grid": [
+      {
+        "prospective_cycles": 90,
+        "vif": 1.25,
+        "n_effective_cycles": 72.0,
+        "base_rate": 0.1,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1208
+      },
+      {
+        "prospective_cycles": 90,
+        "vif": 1.25,
+        "n_effective_cycles": 72.0,
+        "base_rate": 0.25,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1744
+      },
+      {
+        "prospective_cycles": 90,
+        "vif": 1.25,
+        "n_effective_cycles": 72.0,
+        "base_rate": 0.4,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1973
+      },
+      {
+        "prospective_cycles": 180,
+        "vif": 1.25,
+        "n_effective_cycles": 144.0,
+        "base_rate": 0.1,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.0854
+      },
+      {
+        "prospective_cycles": 180,
+        "vif": 1.25,
+        "n_effective_cycles": 144.0,
+        "base_rate": 0.25,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1233
+      },
+      {
+        "prospective_cycles": 180,
+        "vif": 1.25,
+        "n_effective_cycles": 144.0,
+        "base_rate": 0.4,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1395
+      },
+      {
+        "prospective_cycles": 270,
+        "vif": 1.25,
+        "n_effective_cycles": 216.0,
+        "base_rate": 0.1,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.0698
+      },
+      {
+        "prospective_cycles": 270,
+        "vif": 1.25,
+        "n_effective_cycles": 216.0,
+        "base_rate": 0.25,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1007
+      },
+      {
+        "prospective_cycles": 270,
+        "vif": 1.25,
+        "n_effective_cycles": 216.0,
+        "base_rate": 0.4,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.1139
+      },
+      {
+        "prospective_cycles": 365,
+        "vif": 1.25,
+        "n_effective_cycles": 292.0,
+        "base_rate": 0.1,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.06
+      },
+      {
+        "prospective_cycles": 365,
+        "vif": 1.25,
+        "n_effective_cycles": 292.0,
+        "base_rate": 0.25,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.0866
+      },
+      {
+        "prospective_cycles": 365,
+        "vif": 1.25,
+        "n_effective_cycles": 292.0,
+        "base_rate": 0.4,
+        "two_sided_alpha": 0.01,
+        "power": 0.8,
+        "mde_abs_prob": 0.098
+      }
+    ],
+    "breach_accumulation_calendar_plan": [
+      {
+        "k": 1.0,
+        "dev_breached_cycles": 333,
+        "dev_breach_rate": 0.3941,
+        "days_for_50_events_epv10_c5": 127,
+        "days_for_100_events_epv10_c10": 254
+      },
+      {
+        "k": 1.5,
+        "dev_breached_cycles": 165,
+        "dev_breach_rate": 0.1953,
+        "days_for_50_events_epv10_c5": 257,
+        "days_for_100_events_epv10_c10": 513
+      },
+      {
+        "k": 2.0,
+        "dev_breached_cycles": 89,
+        "dev_breach_rate": 0.1053,
+        "days_for_50_events_epv10_c5": 475,
+        "days_for_100_events_epv10_c10": 950
+      },
+      {
+        "k": 2.5,
+        "dev_breached_cycles": 49,
+        "dev_breach_rate": 0.058,
+        "days_for_50_events_epv10_c5": 863,
+        "days_for_100_events_epv10_c10": 1725
+      },
+      {
+        "k": 3.0,
+        "dev_breached_cycles": 32,
+        "dev_breach_rate": 0.0379,
+        "days_for_50_events_epv10_c5": 1321,
+        "days_for_100_events_epv10_c10": 2641
+      }
+    ]
+  },
+  "stage_a_summary_metrics": {
+    "probe1_dev_cycles_1h": 35064,
+    "probe2_dev_post_warmup_cycles": null,
+    "probe3_dev_1m_rows": null,
+    "a2_search_history_k": {},
+    "stage_a_cards_total": 17
+  },
+  "outputs": {
+    "consumed_splits_registry": "manifests\\CONSUMED_SPLITS_REGISTRY_v1.json",
+    "readiness_audit_json": "outputs\\training_readiness_audit_v1.json",
+    "readiness_audit_md": "outputs\\TRAINING_READINESS_AUDIT_REPORT.md"
+  }
+}

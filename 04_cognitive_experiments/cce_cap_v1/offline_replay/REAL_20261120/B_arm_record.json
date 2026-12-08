@@ -1,0 +1,67 @@
+{
+  "schema": "cce_cap_v1_arm_record@1.0",
+  "status": "COMPLETED",
+  "case_id": "REAL_20261120",
+  "hand_id": "hand_89df3d02846e56192937f6df",
+  "arm": "B",
+  "plugin": "cap_v1_static_mre",
+  "delivery": "static",
+  "http_posts_executed": 1,
+  "model": "deepseek-v4-pro",
+  "endpoint": "https://api.deepseek.com/responses",
+  "pricing_mode": "offpeak",
+  "finished_utc": "2026-12-08T12:19:56Z",
+  "total_elapsed_s": 223.594,
+  "tool_exec_s": 0.0,
+  "turns": [
+    {
+      "turn": 1,
+      "http_status": 200,
+      "elapsed_s": 223.594,
+      "raw_sse_sha256": "341acfb92bf7df7dc6da1b35b7e6c15d1a44f240c09bc01f8da33753b79ddec4",
+      "wire_body_sha256": "d3520beb21107c9b1bfd94bc30296846a0cba35bc2d6768d22af5d474a1b9a70",
+      "usage": {
+        "input_tokens": 7392,
+        "cached_tokens": 0,
+        "output_tokens": 17574,
+        "reasoning_tokens": 16074
+      },
+      "est_cny": 0.285662,
+      "completed_financial_item": true,
+      "finish_reason": "completed"
+    }
+  ],
+  "turn1_capability": null,
+  "totals": {
+    "input_tokens": 7392,
+    "cached_tokens": 0,
+    "output_tokens": 17574,
+    "reasoning_tokens": 16074,
+    "est_cny": 0.285662
+  },
+  "verdict_reduction": {
+    "ok": true,
+    "judgment": {
+      "action": "Accept",
+      "side": "call",
+      "depends_on_ard": false,
+      "comparison": "责任边界→入区前位置→穿越与当前所在侧→承担条件：Call责任起点为短腿63,500（严格>63,500即进入，含保护腿65,500及上方）。合格图表末点63,042在短腿下方、责任外；入区前无已列主要位置，直接审查短腿，不虚构缓冲。穿越/回收：本窗曾多次严格进入责任区，最深63,991（11:50 UTC，深入约491），最近15:14 UTC进入、15:16 UTC返回；当前在责任外，全窗未触及保护腿65,500。承担条件：近4h现货价流同向为下行（净卖146.7 BTC、价格-1.58%，OBSERVED_UNALIGNED，不作已成立反证），方向背离Call短腿，Call的不利组合（上行+现货净买）未获确认；6h Call净买6.6 BTC为期权流且无同源现货上行确认；最近5分钟62,855.9→63,042.1为小幅向短腿靠近，不构成已确认不利组合。信用416.25 μBTC（2.02×Put）、保护费占比6.3%、盈亏线63,756（短腿内256）、保护腿65,500处封顶净亏2,664 μBTC，责任结构可承担。 选侧相对优势：Put短腿62,000虽距1,042（0.74×）且本窗未进入，但4h现货下行价流指向其短腿（对Put为“下行+净卖”不利组合，UNALIGNED作复核提醒，目前没有确认压力已缓和），63,000反复穿过、不构成可靠缓冲，跌破60,000无上限、保护费占比30.6%、信用仅206.25 μBTC。Call以更高信用、更便宜保护、封顶亏损承担更近但已回收、当前在责任外且被多时框价流背离的责任，相对更少依赖尚未出现的阻断或回收。",
+      "cognitive_notes": "ARD作旁证而非必要前提：Deribit指数分钟价显示价格自15:16离开Pin邻域（64,000±492.2）向下、本可比片段未返回，与Call责任区返回（15:16）同刻，方向背离Call短腿；但选侧不依赖ARD，以图表路径（当前责任外、已回收）与合约经济为主，故ard.depends=false。现货量价UNALIGNED不作已成立反证，仅作复核提醒。盘口c₀为非成交参考，已扣保护腿与入场费，勿重扣。MRE仅反事实参考，未写入条件C。无明显干扰标记，不自行弃权。",
+      "call_counter": "Call短腿仅458（约0.33×expected_move），本窗最深越界491（63,991，11:50 UTC），Pin 64,000位于责任区内（短腿上方500），任何向Pin的反弹都会重新严格进入；且最近5分钟指数62,855.9→63,042.1向短腿靠近、6h Call净买6.6 BTC。此反证不排除该侧：越界已实际回收、当前在责任外，下行价流背离短腿、上行不利组合未获同源现货确认，亏损在保护腿封顶且M1按冻结规则接管任何持续严格进入。"
+    },
+    "plan": {
+      "accepted_conditions": "(1)冻结最强不利事实与容忍范围：Call短腿63,500距现价仅约458 USD（约0.33×expected_move），窗口内曾多次严格进入责任区，最深63,991（深入约491，11:50 UTC），最近15:14 UTC进入、15:16 UTC返回；Pin 64,000位于责任区内（短腿上方约500），向Pin反弹即重新进入。普通恶化容忍：容忍与15:14–15:16同类的短暂严格越界后于检查点前返回；容忍未确认的温和上行期权净买（6h Call净买6.6 BTC），只要不伴随同源现货净买与价格上行确认。(2)核心承担理由与未排除原因：现价在短腿下方（责任外）且最近进入已回收；近4h现货价流同向为下行（净卖146.7 BTC、价格-1.58%，OBSERVED_UNALIGNED，不作已成立反证），方向背离Call短腿，Call不利组合（上行+现货净买）未获确认；保护腿便宜（6.3%）、信用高（416.25 μBTC，2.02×Put）、亏损于保护腿65,500封顶、盈亏线63,756在短腿内256。近距与历史越界不排除承保：越界已回收、当前在责任外，旧越界不单独构成排除；M1按冻结规则接管任何严格进入，封顶亏损使责任可承担。S（初始相对选边）：Put虽余量更大，但正承受与下行方向同向的现货价流（UNALIGNED复核提醒），63,000反复穿过不可靠、跌破保护腿无上限且保护费占比高；本侧ARD仅作旁证（价格离开Pin邻域向下），非必要前提。(3)关键来源/时钟/覆盖不确定性：现货量价OBSERVED_UNALIGNED（fast_4h缺完成柱/窗口时钟/源/标的确认），不可升格为已成立反证；图表分钟标签与Deribit原生盘口分源跨源先后不可证实；ARD半宽492.2为窗前已知口径，Pin身份未见迁移但覆盖数不等于结构更新；RV24 UNKNOWN。(4)独立于M1的可观测证伪事实：价格相对63,500的短腿外侧余量（当前约458）继续收缩并严格越界，或向64,000（Pin/责任区内）迁移且不回；时钟对齐后的同源4h/12h现货主动流从净卖转为与上行价格同向的净买（当前UNALIGNED）；同口径本期Pin/ARD：价格从下方重新进入并停留在64,000±492.2邻域，破坏“下行离返”事实。以上仅作客观对照与事后归因，不触发AI盘中退出；持仓由M1机械止损与TP85止盈接管。",
+      "invalidation": "entry_not_returned",
+      "check_interval_ms": 300000,
+      "require_outside_at_t0": true,
+      "confirmation_excerpt": "破坏确认口径：采用程序机械规则 entry_not_returned（入场后出现严格进入责任区的采样，且至固定检查点没有后续严格返回责任外的采样。）。按卖出短腿 63,500 USD 作单侧严格入区门槛：合格 UTC 一分钟采样严格高于 63,500 USD 即计为严格进入（涵盖 63,500–65,500 USD 两腿之间、恰好触及保护腿 65,500 USD 以及高于 65,500 USD 的保护腿外侧）；恰好触及 63,500 USD 短腿不算新进入也不算严格返回，必须严格低于 63,500 USD 才算严格返回责任外。首次检查为入场后下一UTC整分钟，之后每5分钟（300000ms）检查一次；缺分钟或时间错位判为 uncheckable，不补造路径。",
+      "historical_facts": "冻结候选：BTC-20NOV26-63500-C / BTC-20NOV26-65500-C"
+    }
+  },
+  "text_lengths": {
+    "rationale_chars": 692,
+    "conditions_chars": 1013,
+    "strongest_counter_chars": 227,
+    "cognitive_notes_chars": 236
+  }
+}

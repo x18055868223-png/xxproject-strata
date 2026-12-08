@@ -1,0 +1,523 @@
+{
+  "schema": "xxproject_strata_asset_register@1.0",
+  "generated_at_utc": "2026-12-08T14:35:00Z",
+  "archive_tag": "archive-v1.0",
+  "production_baseline_read_only": {
+    "repo": "https://github.com/x18055868223-png/xxproject-v2",
+    "live_release": "V2.3.1 (v2.3.1-0257ab3 / sizing patch v2.3.1-fe9f285)",
+    "active_cognitive_plugin": "default_v1",
+    "regime": "daily_r16@8 / financial-instruction@2 / 0.240Δ / $2,000 wing / M1 + TP85 / P5 retired"
+  },
+  "asset_count": 14,
+  "release_attachment_count": 32,
+  "assets": [
+    {
+      "asset_id": "STR-01-NEUTRAL-LOOP-R3",
+      "category": "factors_and_market_evidence",
+      "name": "Neutral Loop Signal Layer (r3.0) & VRP Pre-Entry Gate v1.1",
+      "source": "xxproject-r3.0 / x18055868223-png/xxproject",
+      "version_or_commit": "v2026.06.22-r3.0 / VRP v1.1",
+      "time_and_sample_range": "2026-05-30 .. 2026-06-22 (90d walk-forward + 268,800 stress runs)",
+      "upstream_dependencies": [
+        "Deribit public market data",
+        "GEX monitor API",
+        "Binance spot"
+      ],
+      "verdict_summary": "Read-only signal stack frozen (ALLOW_TRADING=False, UNCALIBRATED); VRP seller edge unproven; SpaceGate hard gate & fixed scoring later disproven.",
+      "four_axis_status": {
+        "math_acceptance": "UNCALIBRATED",
+        "cognitive_acceptance": "RETIRED_FIXED_SCORING_DISPROVEN",
+        "engineering_loadability": "LEGACY_FROZEN",
+        "production_activation": "RETIRED_REPLACED_BY_V2"
+      },
+      "applicability_boundary": "Historical predecessor only; GEX/Pin and 4h/12h flow concepts migrated to V2 as non-blocking structural context.",
+      "repo_location": "01_factors_and_market_evidence/neutral_loop_r3/",
+      "release_asset": null,
+      "repro_entry": "Read-only historical documentation (legacy stack retired)."
+    },
+    {
+      "asset_id": "STR-02-KPF-SLRP",
+      "category": "negative_results_and_factors",
+      "name": "KPF-F (Key Price Field v1.01-1.1.0) & SLRP (v0.1-0.3)",
+      "source": "Documents/kpf",
+      "version_or_commit": "KPF v1.1.0 / SLRP v0.3",
+      "time_and_sample_range": "2026-05 .. 2026-06 (56 as-of / 520 obs; SLRP 3,696 cases)",
+      "upstream_dependencies": [
+        "Binance USD-M BTCUSDT 90d aggTrades (20.9 GB raw excluded from git)"
+      ],
+      "verdict_summary": "KPF triple-falsified (A/B/C revert 0.308/0.248/0.312 < random 0.360); SLRP widening lost -0.273/-0.350/-0.394 spot% EV.",
+      "four_axis_status": {
+        "math_acceptance": "FALSIFIED",
+        "cognitive_acceptance": "NOT_APPLICABLE",
+        "engineering_loadability": "DEPRECATED_AWS_CANCELED",
+        "production_activation": "RETIRED_DISPROVEN"
+      },
+      "applicability_boundary": "Do not re-introduce KPF shelves or SLRP RV90 widening; only proximity=volatility survived.",
+      "repo_location": "01_factors_and_market_evidence/kpf_and_slrp/",
+      "release_asset": null,
+      "repro_entry": "01_factors_and_market_evidence/kpf_and_slrp/KPF_INVALIDITY_REPORT.md"
+    },
+    {
+      "asset_id": "STR-03-STAGE-A-AND-MRD-DATA",
+      "category": "cleaned_data_and_foundations",
+      "name": "Factor Engineering Stage A (A0-A3, T0-T3, G4) & MRD-v1 / MRD-Q v1.1 Cleaned Dev Dataset",
+      "source": "Documents/因子工程 + gs://xxproject + gs://xxproject-dev-6c995ebf83 + gs://xxproject-runs-6c995ebf83",
+      "version_or_commit": "dev-research-ready-v1 / MRD-Q v1.1 / A3 code_sha256=7460575c...",
+      "time_and_sample_range": "Dev: 2022-11-01T08:00Z..2025-03-09T08:00Z (859 cycles, 844 strict eval); Confirm/Holdout spent 2026-11-26; P3 (2020-11..2022-10) sealed.",
+      "upstream_dependencies": [
+        "Binance Vision 1m spot (CC BY-NC-SA 4.0)",
+        "Deribit btc_usd 1h index & official delivery (§2.10)"
+      ],
+      "verdict_summary": "CLOSED_OUT_ARCHIVED; v2 training NO_GO (only 2/17 descriptive cards P1/P2 replicated; INCREMENTAL=0). Cleaned dev-research-ready-v1 verified 8/8 byte-exact vs GCS.",
+      "four_axis_status": {
+        "math_acceptance": "DESCRIPTIVE_ONLY_NO_PREDICTIVE_INCREMENT",
+        "cognitive_acceptance": "NOT_APPLICABLE",
+        "engineering_loadability": "CLEAN_DATA_ASSET_READY",
+        "production_activation": "ARCHIVE_KNOWLEDGE_ONLY"
+      },
+      "applicability_boundary": "Dev-only (844 strict cycles after 2023-03-25 Binance outage mask). Confirm/Holdout permanently spent; P3 sealed; personal non-production research only.",
+      "repo_location": "03_cleaned_data_and_gcs_archive/cleaned_datasets/dev_research_ready_v1_core/",
+      "release_asset": "GCS_DEV_RESEARCH_READY_V1_202211_202503.tar.gz",
+      "release_asset_sha256": "da3b62df017cadb16237cb34d834aa414e5293b16512e35e4a0c4f73a1c1c011",
+      "secondary_release_asset": "GCS_MRD_AND_STAGE_A_BUNDLES.zip",
+      "secondary_release_asset_sha256": "8c6aab0e790ef28bcd37d892bd5a66ead12463452d1f0f6840e38b5082b3e0be",
+      "repro_entry": "python verification/verify_mre_and_history.py"
+    },
+    {
+      "asset_id": "STR-04-BCD-GOAL-SERIES",
+      "category": "factors_and_market_evidence",
+      "name": "Phase B/B2-X/B-CLOSE, Phase C (C1-C4) & Phase D (D-GOAL) Quantitative Decision Series",
+      "source": "scratch/xxproject-b-decision-v1.1 + gs://xxproject-runs-6c995ebf83/runs/{b-*,c-*,d-*}",
+      "version_or_commit": "B-GOAL v1.1 / B2-X / B-CLOSE / C-GOAL v1.1 / D-GOAL v1.0",
+      "time_and_sample_range": "2026-12-01 .. 2026-12-02 (560 Dev cycles + 30 C4 VAL)",
+      "upstream_dependencies": [
+        "STR-03-STAGE-A-AND-MRD-DATA"
+      ],
+      "verdict_summary": "D_RESEARCH_FINAL_CLOSEOUT_READY / NO_DEMONSTRATED_INCREMENT for ML/DFL/TabPFN/C1-C7/Stress/MCLR-v2-RMS/C4 prompt; validated causal FHS (MCLR-v1) & promoted eligible_shadow_record@1.1 to production.",
+      "four_axis_status": {
+        "math_acceptance": "FHS_BASELINE_VALIDATED_COMPLEX_DISPROVEN",
+        "cognitive_acceptance": "C4_ENRICHED_PROMPT_DISPROVEN",
+        "engineering_loadability": "ELIGIBLE_SHADOW_RECORD_PROMOTED",
+        "production_activation": "SHADOW_OBSERVABILITY_LIVE_MODELS_EXCLUDED"
+      },
+      "applicability_boundary": "Consumed Dev-560 and 30 C4 VAL; never re-label as blind OOS.",
+      "repo_location": "01_factors_and_market_evidence/b_c_d_goal_series/",
+      "release_asset": "B_GOAL_ACCEPTANCE_BUNDLE.zip (+ B2_X, B_CLOSE, C_GOAL, D_GOAL)",
+      "release_asset_sha256": "19238b91b1eb3ccfee16e1e5c88d51f11d2e8b7625cb972c7c4b36073fccfb2c",
+      "repro_entry": "01_factors_and_market_evidence/b_c_d_goal_series/D_GOAL_DECISION_BRIEF.md"
+    },
+    {
+      "asset_id": "STR-05-OFR-UCL-AHL-DAA",
+      "category": "factors_and_market_evidence",
+      "name": "OFR v1.0, Production-Aligned UCL, AHL v1.0 & DAA v1.0",
+      "source": "scratch/xxproject-ofr-v1.0 + xxproject-mebo-v2.0 + gs://xxproject-runs-6c995ebf83",
+      "version_or_commit": "OFR v1.0 / UCL aligned (AST-02) / AHL v1.0 / DAA v1.0",
+      "time_and_sample_range": "2026-12-02 .. 2026-12-03 (Dev-844)",
+      "upstream_dependencies": [
+        "STR-03-STAGE-A-AND-MRD-DATA"
+      ],
+      "verdict_summary": "OFR DC-01..04 fixed; aligned 0.35Δ UCL M1 NE=50.76% (deprecated legacy 0.17Δ 27.73%); AHL futures hedges & DAA CA-FHS/47 hybrid routers disproven.",
+      "four_axis_status": {
+        "math_acceptance": "UCL_ALIGNED_VALIDATED_AHL_DAA_DISPROVEN",
+        "cognitive_acceptance": "NOT_APPLICABLE",
+        "engineering_loadability": "OFR_DC_FIXES_APPLIED",
+        "production_activation": "DC_FIXES_LIVE_AHL_DAA_RETIRED"
+      },
+      "applicability_boundary": "Do not cite legacy 0.17-0.18Δ UCL numbers (AST-DEPRECATED-01).",
+      "repo_location": "01_factors_and_market_evidence/ofr_ucl_ahl_daa/",
+      "release_asset": "OFR_ACCEPTANCE_BUNDLE.zip (+ UCL, AHL, DAA)",
+      "release_asset_sha256": "efde9e77b06c5951a200b99bc609b1fe899d2bc491532586d1434b44781839b3",
+      "repro_entry": "01_factors_and_market_evidence/ofr_ucl_ahl_daa/UCL_PRODUCTION_ALIGNED_REPORT.md"
+    },
+    {
+      "asset_id": "STR-06-FROZEN-FHS-V1-2",
+      "category": "math_and_contract_economics",
+      "name": "Legacy Frozen FHS Prior (fhs_historical_liability_prior@1.1.0, v1.1 & v1.2-ext)",
+      "source": "scratch/xxproject-ofr-v1.0/fhs_hardening_v1 + gs://xxproject-runs-6c995ebf83/runs/fhs-hardening-v1.{1,2}*",
+      "version_or_commit": "fhs_historical_liability_prior@1.1.0 (Ext-1478)",
+      "content_fingerprints": {
+        "zip_v12_sha256": "400dcb2f92a0172248997e76dd54f8c8585a7ffa6391815b90c2ac806f95fe6b",
+        "core_py_sha256": "70adf583170e8685b0aacc30a7a9c620156443ad5ae3f5e1628d790ebc059845",
+        "pool_ext1478_file_sha256": "24ae02b97f4d13b96c02002fd70a952b7bc75d491af8a97e903047751dfab8a6",
+        "pool_ext1478_float64_sha256": "99826A2014F1D3022EE3761905BEF0FE60E0E34299C5415EAA53EE7CE4332428",
+        "pool_dev844_file_sha256": "3234c52f0d2256e81d035f9147baccd1509303d0c1036c5c2a5ed255fa47bc88",
+        "pool_dev844_float64_sha256": "0D5D86C6717646E297956D1D133F45FBDDADC11C6F08D14D24B5858804CF9EEE"
+      },
+      "time_and_sample_range": "2022-11-16 .. 2026-12-02 (Ext-1478, pure Deribit 1h; NEW_633 bear validation)",
+      "upstream_dependencies": [
+        "Pure Deribit btc_usd 1h index"
+      ],
+      "verdict_summary": "FHS_HARDENED_WITH_EXPLICIT_SCOPE_LIMITS; retained byte-exact as R0 baseline for side-by-side comparison against MRE 1.0.0.",
+      "four_axis_status": {
+        "math_acceptance": "ACCEPTED_WITH_LIMITS_SUPERSEDED_BY_MRE",
+        "cognitive_acceptance": "NOT_PROMOTED_BAYES_V2_V3_FAILED",
+        "engineering_loadability": "STANDALONE_CORE_READY",
+        "production_activation": "NOT_ACTIVATED_OFFLINE_REFERENCE_R0"
+      },
+      "applicability_boundary": "LIMITED above rv_ratio > 1.5 (Put calib jumps to 1.435); never inject as hard trading gate.",
+      "repo_location": "02_math_and_contract_economics/frozen_fhs_v1_2_legacy/",
+      "release_asset": "FHS_ACCEPTANCE_BUNDLE.zip (v1.2-ext; v1.1 in GCS_MRD_AND_STAGE_A_BUNDLES.zip)",
+      "release_asset_sha256": "400dcb2f92a0172248997e76dd54f8c8585a7ffa6391815b90c2ac806f95fe6b",
+      "repro_entry": "python verification/verify_mre_and_history.py"
+    },
+    {
+      "asset_id": "STR-07-MEBO-OPT-V1-TO-V6-1",
+      "category": "math_and_contract_economics",
+      "name": "MEBO-OPT V1.0-V6.1 Rule-Consistent Financial Math & 0.350Δ -> 0.240Δ Regime Migration",
+      "source": "scratch/xxproject-mebo-v{1.0..6.1} + gs://xxproject-runs-6c995ebf83/runs/mebo-v*",
+      "version_or_commit": "MEBO V6.0 / V6.1 -> xxproject-v2 V2.3.0 (55220e5) & V2.3.1 (fe9f285)",
+      "time_and_sample_range": "Dev-844 (2022-11-16..2025-03-09) + Dev-104 real tape (365,490 trades, 2024-11-26..2025-03-09)",
+      "upstream_dependencies": [
+        "STR-03-STAGE-A-AND-MRD-DATA",
+        "STR-05-OFR-UCL-AHL-DAA"
+      ],
+      "verdict_summary": "Unique executable optimum 0.240Δ / $2,000 wing (Dev-844 J_cyc -104.02->-35.02 uBTC, EOOS +65.69, -63.2% loss, 30d ES95 -53.1%). Falsified $1.5k/$1.75k, round1k, TP OFF. Clopper-Pearson corrected: 30/30=90.50% (29/30=85.14%).",
+      "four_axis_status": {
+        "math_acceptance": "LIMITED_PROSPECTIVE_VALIDATION_REQUIRED",
+        "cognitive_acceptance": "NOT_APPLICABLE_REGIME_PARAMETER",
+        "engineering_loadability": "DEPLOYED_V2_3_0_AND_V2_3_1",
+        "production_activation": "LIVE_IN_PRODUCTION_DAILY_R16_AT_8"
+      },
+      "applicability_boundary": "Single-day ES95 TOST non-inferiority unproven (+11.12%/+9.59% UCB); VOL_SPIKE_RV>1.5 degrades (-26.05 uBTC); subject to 30-cycle prospective gate.",
+      "repo_location": "02_math_and_contract_economics/mebo_opt_v1_to_v6_1/",
+      "release_asset": "MEBO_V6_1_ACCEPTANCE_BUNDLE.zip (+ V1.0..V6.0)",
+      "release_asset_sha256": "f1a38d3fc14dbc25fd721a5fdcbf98fd6ac24d6dd1a5396f41ebc69857399169",
+      "repro_entry": "02_math_and_contract_economics/mebo_opt_v1_to_v6_1/V6_1_FINAL_EXPECTED_OPTIMUM_REPORT.md"
+    },
+    {
+      "asset_id": "STR-08-MEBO-EXP-E1-E2",
+      "category": "academic_and_math_exploration",
+      "name": "MEBO-EXP E1 & E2 (Actuarial Refusal Falsification + 32 Verified Academic Papers)",
+      "source": "scratch/xxproject-mebo-exp-e{1,2} + gs://xxproject-runs-6c995ebf83/runs/mebo-exp-e*",
+      "version_or_commit": "MEBO-EXP E1 / E2 (2026-12-07)",
+      "time_and_sample_range": "Dev-844 + Dev-104 + 32 verified academic references",
+      "upstream_dependencies": [
+        "STR-07-MEBO-OPT-V1-TO-V6-1"
+      ],
+      "verdict_summary": "E1: NO_LIVE_CHANGE. E2: ACTUARIAL_REFUSAL_CANDIDATE DENIED (Dev-104 net edge collapsed 97%: +32.2->+0.9 uBTC, SPA p=0.0505/0.4383). Validated HAR-RV-DOW as foundation for MEBO-MRE-V1.",
+      "four_axis_status": {
+        "math_acceptance": "ACTUARIAL_REFUSAL_DISPROVEN_HAR_VALIDATED",
+        "cognitive_acceptance": "NOT_APPLICABLE",
+        "engineering_loadability": "RESEARCH_ONLY",
+        "production_activation": "NO_LIVE_CHANGE"
+      },
+      "applicability_boundary": "Never turn short_IV - HAR < 0 into a mechanical reject rule.",
+      "repo_location": "02_math_and_contract_economics/mebo_exp_e1_e2/",
+      "release_asset": "MEBO_EXP_E2_ACCEPTANCE_BUNDLE.zip (+ E1)",
+      "release_asset_sha256": "ea4eec33c5c7ac5ad6fb8cb4821869669a4dcbffeee4bb73ff21a56d719f4dd0",
+      "repro_entry": "05_academic_and_tech_surveys/ACADEMIC_ACTUARIAL_RESEARCH_LEDGER.md"
+    },
+    {
+      "asset_id": "STR-09-FROZEN-MRE-V1-0-0",
+      "category": "math_and_contract_economics",
+      "name": "Authoritative Frozen MRE Asset (MRE_FHS_HAR_1H_DOW_V1 / mre_fhs_har_1h_dow@1.0.0)",
+      "source": "scratch/xxproject-mebo-mre-v1 + gs://xxproject-runs-6c995ebf83/runs/mebo-mre-v1-20261207",
+      "version_or_commit": "mre_fhs_har_1h_dow@1.0.0 (2026-12-07)",
+      "content_fingerprints": {
+        "zip_sha256": "e7b1cf3cd99561673a799dbf1de0259c49b9e80678832fac3da0ba79767537c7",
+        "core_py_sha256": "f446e2ff0cc6f2bb7082da86dc3f3a01f5a925b8c2d50d8ca88c7846bb40fee7",
+        "config_json_sha256": "981f1099bd745505ba59dc06660f1d92e4101ddff7334189d283fd2e4083448b",
+        "pool_ext1223_file_sha256": "f637e46652faf1c8cdde2e71dba85b2d08a1ea464a0940ab376172e5f1c6fe6e",
+        "pool_ext1223_float64_sha256": "34AF34376A00E9D83EF6D98BF848C1FEE8E1FBA101B02969E087564DD0A0FE7B"
+      },
+      "time_and_sample_range": "Training 2022-11-16..2026-12-02 (1,478 cycles); strictly forward-causal 14d-purged residual pool N=1,223 (2023-07-29..2026-12-02).",
+      "upstream_dependencies": [
+        "Pure Deribit btc_usd 1h closed bars (672h lookback)"
+      ],
+      "verdict_summary": "MATHEMATICAL_ASSET_ACCEPTED_WITH_LIMITS (DATA_LIMITED). Beats old FHS R0 4/4 years: FULL-1223 dRetCRPS=-1.4142 bps (p=0.0003), dQLIKE=-0.1340, dFZ0=-0.1031 (p=0.0020), d0.240 dPayoffCRPS=-2.2969 uBTC (p=0.0105), lag cut 71%-96.5%.",
+      "four_axis_status": {
+        "math_acceptance": "MATHEMATICAL_ASSET_ACCEPTED_WITH_LIMITS",
+        "cognitive_acceptance": "HOLD_NO_DEMONSTRATED_LLM_INCREMENT",
+        "engineering_loadability": "STANDALONE_CORE_READY_395US",
+        "production_activation": "NOT_IN_PLAYER_PROMPT_OFFLINE_WORKBENCH_ONLY"
+      },
+      "applicability_boundary": "Layer-1 expiry counterfactual only (no M1/TP85 exit costs, no direction forecast); lags zero-warning calm-to-shock jumps; Put 1/S_T unbounded; LIMITED when rv_1d/har_fc>1.5 or rv_1d/rv_14d>2.0.",
+      "repo_location": "02_math_and_contract_economics/frozen_mre_v1_0_0/",
+      "release_asset": "MEBO_MRE_V1_ACCEPTANCE_BUNDLE.zip",
+      "release_asset_sha256": "e7b1cf3cd99561673a799dbf1de0259c49b9e80678832fac3da0ba79767537c7",
+      "repro_entry": "python verification/verify_mre_and_history.py"
+    },
+    {
+      "asset_id": "STR-10-BAYESIAN-PLAYER-V2-V3",
+      "category": "cognitive_experiments",
+      "name": "Bayesian Player V2 & V3 (DeepSeek-V4-Pro FHS Prompt Experiments)",
+      "source": "scratch/xxproject-ofr-v1.0/bayesian_player_v{2,3}",
+      "version_or_commit": "V2 (28 calls, ¥6.94) / V3 (9 calls, ¥2.07)",
+      "time_and_sample_range": "2026-12-06 (REAL_20261117..20261204)",
+      "upstream_dependencies": [
+        "STR-06-FROZEN-FHS-V1-2"
+      ],
+      "verdict_summary": "V2 Rejected (0/7 FHS gain; cherry-picked P in ord27); V3 INSUFFICIENT_EVIDENCE (B2* collapsed #1->#3 on Rep #2 ord07). Infra hardening (max_tokens=32768, 600s timeout, raw SSE audit) promoted to production.",
+      "four_axis_status": {
+        "math_acceptance": "NOT_APPLICABLE",
+        "cognitive_acceptance": "REJECTED_INSUFFICIENT_EVIDENCE",
+        "engineering_loadability": "INFRA_FIXES_PROMOTED",
+        "production_activation": "PROMPTS_NOT_ACTIVATED_INFRA_LIVE"
+      },
+      "applicability_boundary": "V2/V3 Layer-2 revealed settlements for REAL_20261117..1204; never reuse as blind unseen hands.",
+      "repo_location": "04_cognitive_experiments/bayesian_player_v2_v3/",
+      "release_asset": "BAYESIAN_PLAYER_V2_COMPLETE_DELIVERABLES_20261206.zip (+ V3)",
+      "release_asset_sha256": "6742cabd3f564939d682c3b1cf67f84ddb098ba14b3a5b8c30cc2a88c5e861ca",
+      "repro_entry": "04_cognitive_experiments/bayesian_player_v2_v3/BAYESIAN_PLAYER_V3_FINAL_REPORT.md"
+    },
+    {
+      "asset_id": "STR-11-CCE-R1-R2-PLAYBOOK",
+      "category": "cognitive_experiments",
+      "name": "CCE-R1 / CCE-R2 Cognitive Conversion & LLM Business Experience Playbook (EXP-A01..E01)",
+      "source": "scratch/xxproject-cce-{r1,r2,handoff} + xxproject-v2/docs/research/cce/",
+      "version_or_commit": "12 calls (¥3.8824); p0_strict@1.2 promoted in V2.2.8",
+      "time_and_sample_range": "2026-12-07 (REAL_20261121 [SEALED], 1129, 1130, 1203, 1204)",
+      "upstream_dependencies": [
+        "STR-10-BAYESIAN-PLAYER-V2-V3"
+      ],
+      "verdict_summary": "Deterministic rendering aids (EXP-B02/B03/A04) promoted to production (p0_strict@1.2); P1 r2, deepseek-flash, and post-hoc C-ID regex splitting rejected. 10 durable experience cards archived.",
+      "four_axis_status": {
+        "math_acceptance": "NOT_APPLICABLE",
+        "cognitive_acceptance": "DETERMINISTIC_AIDS_ACCEPTED_P1R2_REJECTED",
+        "engineering_loadability": "PROMOTED_V2_2_8_AND_V2_3_1",
+        "production_activation": "RENDER_AIDS_LIVE_A0_PLUS_ISOLATED"
+      },
+      "applicability_boundary": "REAL_20261121 post-hoc settlement remains permanently sealed.",
+      "repo_location": "04_cognitive_experiments/cce_r1_r2/",
+      "release_asset": "CCE_Research_Handoff_MainProject_20261207.zip (+ R1/R2 Stage-0/1)",
+      "release_asset_sha256": "54ecd713a8e53a468196c43eb5eedf7c9d43711ed0f964ef85406dc1a5e1642d",
+      "repro_entry": "04_cognitive_experiments/cce_r1_r2/LLM_BUSINESS_EXPERIENCE_PLAYBOOK.md"
+    },
+    {
+      "asset_id": "STR-12-CCE-MRE-V1-V2",
+      "category": "cognitive_experiments",
+      "name": "CCE-MRE-V1 & CCE-MRE-V2 (Abstract MRE Static Prompt Injection Experiments)",
+      "source": "scratch/xxproject-cce-mre-v{1,2}",
+      "version_or_commit": "V1 (12 calls, ¥3.58) / V2 (12 calls, ¥3.56)",
+      "time_and_sample_range": "2026-12-07 .. 2026-12-08 (LIVE024_20261208 [0.240Δ], REAL_20261117, 1121[SEALED], 1124, 1129, 1130, 1201)",
+      "upstream_dependencies": [
+        "STR-09-FROZEN-MRE-V1-0-0",
+        "STR-11-CCE-R1-R2-PLAYBOOK"
+      ],
+      "verdict_summary": "V2 M2 FALSIFIED_FOR_CURRENT_SINGLE_SHOT_PROMPT_INJECTION (0-4 vs E2, 4.5x T1 hard errors, 0/4 VRP awareness); E2 promising isolated economic candidate pending 0.240Δ confirmation.",
+      "four_axis_status": {
+        "math_acceptance": "USES_ACCEPTED_MRE_1_0_0",
+        "cognitive_acceptance": "M2_FALSIFIED_E2_PROVISIONAL",
+        "engineering_loadability": "ISOLATED_RESEARCH_ONLY",
+        "production_activation": "NOT_ACTIVATED"
+      },
+      "applicability_boundary": "LIVE024_20261208 consumed here and reused in CCE-CAP-V1.",
+      "repo_location": "04_cognitive_experiments/cce_mre_v1_v2/",
+      "release_asset": "CCE_MRE_V2_ACCEPTANCE_BUNDLE.zip (+ V1)",
+      "release_asset_sha256": "44b80aec3a76ceef98591b3f0a898295e85b2ec24961aae97725cf4058555e5b",
+      "repro_entry": "04_cognitive_experiments/cce_mre_v1_v2/CCE_MRE_V2_STAGE1_FINAL_ACCEPTANCE_REPORT.md"
+    },
+    {
+      "asset_id": "STR-13-CCE-CAP-V1",
+      "category": "cognitive_experiments",
+      "name": "CCE-CAP-V1 (Deterministic Financial Semantics, 2-Turn /responses Tool Study & Isolated Candidate)",
+      "source": "scratch/xxproject-cce-cap-v1 (commit 0750c5fbe76aac356f1cf3e559e3f7e7cd022ceb)",
+      "version_or_commit": "0750c5f / 12 authorized off-peak POSTs (¥1.98 actual / ¥7.50 cap)",
+      "content_fingerprints": {
+        "bundle_zip_sha256": "34afa080d3b2c8da75748feb89abde88c1295d571d8ede290a865e35a638fae5",
+        "patch_sha256": "a4e92a23ec713b5f55fd067830e4ca7fc1062b41fe267af8b7180a0f5af21279"
+      },
+      "time_and_sample_range": "2026-12-08 (LIVE024_20261208 [CROSS-ROUND REUSED] 2x2 A/B/C/D + REAL_20261120 [week] B->A)",
+      "upstream_dependencies": [
+        "STR-09-FROZEN-MRE-V1-0-0",
+        "STR-12-CCE-MRE-V1-V2"
+      ],
+      "verdict_summary": "RESEARCH_ASSET_ONLY (Outcome 4 provisional). Deterministic economics eliminated M2 math errors (0/6); 2-turn tools (C/D) refuted (Stage-1 anchoring, rationale -32.5..-41.8%, DeepSeek named-tool_choice bug); MRE (B/D) held (6/6 zero flips, 2/3 shunting/erasure). Two independent post-delivery defects recorded in INDEPENDENT_CORRECTION_ADDENDUM.md without altering originals.",
+      "four_axis_status": {
+        "math_acceptance": "USES_FROZEN_MRE_1_0_0_WITH_WEEK_CALL_RENDER_ERRATA",
+        "cognitive_acceptance": "RESEARCH_ASSET_ONLY_2TURN_REFUTED_MRE_HOLD",
+        "engineering_loadability": "PATCH_CLEAN_WITH_2_DEFECTS_RECORDED",
+        "production_activation": "NOT_ACTIVATED_PRODUCTION_STAYS_DEFAULT_V1"
+      },
+      "applicability_boundary": "n=2 (6/6 Accept/call); LIVE024_20261208 cross-round reused; fix weekly Call peak rendering label & cold-start plugin shim before any future loading.",
+      "repo_location": "04_cognitive_experiments/cce_cap_v1/",
+      "release_asset": "CCE_CAP_V1_ACCEPTANCE_BUNDLE.zip",
+      "release_asset_sha256": "34afa080d3b2c8da75748feb89abde88c1295d571d8ede290a865e35a638fae5",
+      "repro_entry": "python verification/verify_cce_offline_replay.py"
+    },
+    {
+      "asset_id": "STR-14-ACADEMIC-AND-NEGATIVE-REGISTRIES",
+      "category": "academic_and_negative_registries",
+      "name": "Verified Academic Literature Ledgers (52+ Papers/DOIs) & 18-Item Anti-Repetition Negative Ledger",
+      "source": "MEBO-EXP-E1/E2 + MEBO-MRE-V1 + Factor Eng T1 + CCE-CAP-V1",
+      "version_or_commit": "archive-v1.0 (2026-12-08)",
+      "time_and_sample_range": "1960 .. 2026 literature & all 15 xxproject strata",
+      "upstream_dependencies": [
+        "All prior strata"
+      ],
+      "verdict_summary": "Zero fabricated DOIs; 3 erroneous references purged in E2; 18 negative results each bound to concrete tests/hands/audits.",
+      "four_axis_status": {
+        "math_acceptance": "VERIFIED_REFERENCE",
+        "cognitive_acceptance": "VERIFIED_REFERENCE",
+        "engineering_loadability": "DIRECTLY_BROWSABLE",
+        "production_activation": "RESEARCH_GOVERNANCE_BASELINE"
+      },
+      "applicability_boundary": "Publisher PDFs excluded for copyright; verified DOIs/arXiv links & project notes preserved.",
+      "repo_location": "05_academic_and_tech_surveys/ & 06_negative_results_registry/",
+      "release_asset": null,
+      "repro_entry": "06_negative_results_registry/NEGATIVE_RESULTS_MASTER.md"
+    }
+  ],
+  "release_attachments": {
+    "AHL_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 298657,
+      "sha256": "7dc53670e2d12e1ee43a4863285d5d523826259d2eaaf386bd088137b4ae4f08",
+      "release_tag": "archive-v1.0"
+    },
+    "B2_X_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 462729,
+      "sha256": "6e549eb6d18a61d3f619e886a584e133bba370a2252e44378454eabf7bdb1100",
+      "release_tag": "archive-v1.0"
+    },
+    "B_CLOSE_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 361876,
+      "sha256": "9756c894a30bfb33e691426721ed854ea9e74fd474389a9bf20b735a61bb0040",
+      "release_tag": "archive-v1.0"
+    },
+    "B_GOAL_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 168066,
+      "sha256": "138f9620c35459f59f0b45ab1617531e520cd3ce5a10655df1a71eb5f300fc28",
+      "release_tag": "archive-v1.0"
+    },
+    "BAYESIAN_PLAYER_V2_COMPLETE_DELIVERABLES_20261206.zip": {
+      "bytes": 8543928,
+      "sha256": "6742cabd3f564939d682c3b1cf67f84ddb098ba14b3a5b8c30cc2a88c5e861ca",
+      "release_tag": "archive-v1.0"
+    },
+    "BAYESIAN_PLAYER_V3_COMPLETE_DELIVERABLES_20261206.zip": {
+      "bytes": 3084049,
+      "sha256": "4465609782ad5e27dbdadf6f71d956256167531124d23b7284540007b6951a32",
+      "release_tag": "archive-v1.0"
+    },
+    "C_GOAL_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 477289,
+      "sha256": "677cf380c444ab42732351f3b07f02a3f6d05ac0977326c64c9f96f13a1d8b59",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE-R1_Stage-0_Deliverables_20261207.zip": {
+      "bytes": 347787,
+      "sha256": "e64b81de901b6228c103b2b10a1ade261fbe7cef6b2e004a880581d06bdc8c0c",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE-R1_Stage-1_Deliverables_20261207.zip": {
+      "bytes": 2069151,
+      "sha256": "0116004ad5bb0bc57a40051dab7f809ca2e5d08ff1c06a0a7be37e316b81f450",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE-R2_Stage-0_PreAuth_Deliverables_20261207.zip": {
+      "bytes": 259552,
+      "sha256": "21d7cc6c75485c03e69ceaab2eeb0ecb2cc8d5febe86b43d3f4b33ba98c95810",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE-R2_Stage-1_Deliverables_20261207.zip": {
+      "bytes": 2004428,
+      "sha256": "d58fbf58d2514309f0b8931cc5a150fbc0e61e36b8a7fc814ca4cc3f21bd6863",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE_CAP_V1_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 2515527,
+      "sha256": "34afa080d3b2c8da75748feb89abde88c1295d571d8ede290a865e35a638fae5",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE_MRE_V1_ACCEPTANCE_BUNDLE_20261208.zip": {
+      "bytes": 4211496,
+      "sha256": "1cb0455d7f7c099b57489b6957351f4d0c2fece02585d65be3d1657278c53079",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE_MRE_V2_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 4635075,
+      "sha256": "44b80aec3a76ceef98591b3f0a898295e85b2ec24961aae97725cf4058555e5b",
+      "release_tag": "archive-v1.0"
+    },
+    "CCE_Research_Handoff_MainProject_20261207.zip": {
+      "bytes": 180505,
+      "sha256": "54ecd713a8e53a468196c43eb5eedf7c9d43711ed0f964ef85406dc1a5e1642d",
+      "release_tag": "archive-v1.0"
+    },
+    "D_GOAL_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 155217,
+      "sha256": "19238b91b1eb3ccfee16e1e5c88d51f11d2e8b7625cb972c7c4b36073fccfb2c",
+      "release_tag": "archive-v1.0"
+    },
+    "DAA_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 42617,
+      "sha256": "fc2b24b941ba7c8a240fa1953d222227b25093b89a6efc7cf5b3581fb05519c7",
+      "release_tag": "archive-v1.0"
+    },
+    "FHS_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 1967283,
+      "sha256": "400dcb2f92a0172248997e76dd54f8c8585a7ffa6391815b90c2ac806f95fe6b",
+      "release_tag": "archive-v1.0"
+    },
+    "GCS_DEV_RESEARCH_READY_V1_202211_202503.tar.gz": {
+      "bytes": 64722174,
+      "sha256": "da3b62df017cadb16237cb34d834aa414e5293b16512e35e4a0c4f73a1c1c011",
+      "release_tag": "archive-v1.0"
+    },
+    "GCS_MRD_AND_STAGE_A_BUNDLES.zip": {
+      "bytes": 1260575,
+      "sha256": "8c6aab0e790ef28bcd37d892bd5a66ead12463452d1f0f6840e38b5082b3e0be",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 808957,
+      "sha256": "1ed7f8aae55179cb0f426d9fc7d2867f1deb8f95a269ee700b81566e493448da",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_EXP_E1_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 340841,
+      "sha256": "d4a21468dc1150e6c17718caa89e01b0e3963f955a5d29f68b5015afb76f4908",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_EXP_E2_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 3437594,
+      "sha256": "ea4eec33c5c7ac5ad6fb8cb4821869669a4dcbffeee4bb73ff21a56d719f4dd0",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_MRE_V1_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 6057147,
+      "sha256": "e7b1cf3cd99561673a799dbf1de0259c49b9e80678832fac3da0ba79767537c7",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_V2_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 1004468,
+      "sha256": "4315b174269f9d2cb6767d511716abe46bc2f305510ff12cbe824e897cdcd7d0",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_V3_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 445386,
+      "sha256": "04fe0f339e64d4cf6e7ee8e83a4e479d03fd6512509fc6e2bdccc61eb5508575",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_V4_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 254202,
+      "sha256": "1b74b0861a9ada871f0691dbb9a0c55b0243f2ea3269a5e6ca3fdbded5e79871",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_V5_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 326922,
+      "sha256": "550954a9623a376668b2e5ae58a0697a89c885408803bfdf16cf28e6dd79eb25",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_V6_1_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 1277091,
+      "sha256": "f1a38d3fc14dbc25fd721a5fdcbf98fd6ac24d6dd1a5396f41ebc69857399169",
+      "release_tag": "archive-v1.0"
+    },
+    "MEBO_V6_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 1772916,
+      "sha256": "fb5d63faaa549cd9f8c41538e87b3085294353769a9a82aeeb3f9bf83cc96892",
+      "release_tag": "archive-v1.0"
+    },
+    "OFR_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 124686,
+      "sha256": "efde9e77b06c5951a200b99bc609b1fe899d2bc491532586d1434b44781839b3",
+      "release_tag": "archive-v1.0"
+    },
+    "UCL_ACCEPTANCE_BUNDLE.zip": {
+      "bytes": 227193,
+      "sha256": "af99ce0b138798eb18e156db288a026db8df0e15b687eaf5cb4fcf1c22552034",
+      "release_tag": "archive-v1.0"
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "status": "MRD_Q_READY_FOR_GPT62_REVIEW",
+  "generated_at_utc": "2026-12-01T10:48:30.198451+00:00",
+  "discovery_eligible": false,
+  "confirmation_eligible": false,
+  "snapshot_id": "dev-research-ready-v1",
+  "gcs_snapshot_prefix": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/",
+  "gcs_manifests_prefix": "gs://xxproject/manifests/mrd-q-v1/",
+  "parent_snapshot_id": "dev-mrd-v1",
+  "parent_snapshot_root_sha256": "408ECCE01C1D1D9433232D2B24EE621684C15490BDF2B138D3E441AB1D75F556",
+  "parent_snapshot_immutable_verified": true,
+  "research_ready_package_root_sha256": "8BE5C4A63708CF6811A862C89E30B6D0824039EEE300C02A0AD90781C3F5436F",
+  "raw_values_mutated": 0,
+  "dev_bounds_utc": [
+    "2022-11-01T08:00:00+00:00",
+    "2025-03-09T08:00:00+00:00"
+  ],
+  "total_all_buckets_bytes": 463622626,
+  "total_all_buckets_mib": 442.14,
+  "storage_cap_gib": 10.0,
+  "gpu_cu_consumed_mrd_q": 0.0,
+  "paid_data_usd": 0.0,
+  "dev_research_ready_objects": [
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/CYCLE_QUALITY_FLAGS.parquet#1796118593680655",
+      "name": "snapshots/dev-research-ready-v1/CYCLE_QUALITY_FLAGS.parquet",
+      "bytes": 19498,
+      "generation": "1796118593680655",
+      "md5_hex": "CCFAE8CF1F24E71B22E4FF2E81C2208C",
+      "crc32c": "mFthhQ==",
+      "updated": "2026-12-01T09:49:53.688000+00:00",
+      "sha256": "D8C25DC265879A2CA44C5B428ED88AD46B53181E7CE187ED7CD5B42094BEF81F"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/DATA_QUALITY_FLAGS.parquet#1796118637062973",
+      "name": "snapshots/dev-research-ready-v1/DATA_QUALITY_FLAGS.parquet",
+      "bytes": 7582476,
+      "generation": "1796118637062973",
+      "md5_hex": "31F1DE869F61B5C3AF4B039C38FCE587",
+      "crc32c": "gBwBrg==",
+      "updated": "2026-12-01T09:50:37.069000+00:00",
+      "sha256": "C8249BADF28B295898EF52C45293EC57CAB5E63C3E7AF75003199C440DD6A8CA"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/delivery_dev.parquet#1796118644082706",
+      "name": "snapshots/dev-research-ready-v1/delivery_dev.parquet",
+      "bytes": 9088,
+      "generation": "1796118644082706",
+      "md5_hex": "C1276821AC1C6A3683863A07070C0C0A",
+      "crc32c": "V/dN8w==",
+      "updated": "2026-12-01T09:50:44.088000+00:00",
+      "sha256": "86391A24A32C4AFC99E2BD5D17B44D8698ACC6F363AE61E9D3E825732D051CD7"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/index_1h_dev.parquet#1796118655634964",
+      "name": "snapshots/dev-research-ready-v1/index_1h_dev.parquet",
+      "bytes": 524089,
+      "generation": "1796118655634964",
+      "md5_hex": "3C56643A02A698835E98EC982B37E49D",
+      "crc32c": "g0yXDw==",
+      "updated": "2026-12-01T09:50:55.641000+00:00",
+      "sha256": "64B3DE1EE663D817E69E6FF823B1F3FF64A60CBD623636B317361CE65AA39492"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/index_1m_proxy_dev.parquet#1796118661626664",
+      "name": "snapshots/dev-research-ready-v1/index_1m_proxy_dev.parquet",
+      "bytes": 159506,
+      "generation": "1796118661626664",
+      "md5_hex": "EAB4FB43F3E8C27231326264C795B68B",
+      "crc32c": "+PiYWg==",
+      "updated": "2026-12-01T09:51:01.636000+00:00",
+      "sha256": "DC7A82491FBCA809707B3F74C8C7D832578F387E3E3BE5F500927B1013BC5FA0"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/manifest.json#1796118666800889",
+      "name": "snapshots/dev-research-ready-v1/manifest.json",
+      "bytes": 2741,
+      "generation": "1796118666800889",
+      "md5_hex": "DCE0D16F061CE059D941EB96972EF375",
+      "crc32c": "8gtt9g==",
+      "updated": "2026-12-01T09:51:06.807000+00:00",
+      "sha256": "7272450B5CB5E9B54A6630B18A873A5B0BFAF3F1C791D7AB54EB0B7C43E035DC"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/spot_1m_dev.parquet#1796122014938157",
+      "name": "snapshots/dev-research-ready-v1/spot_1m_dev.parquet",
+      "bytes": 56509862,
+      "generation": "1796122014938157",
+      "md5_hex": "30B3AE63D563273E5F0A3D9325A4A64C",
+      "crc32c": "TwDDBw==",
+      "updated": "2026-12-01T10:46:54.946000+00:00",
+      "sha256": "C8C43533A60A33382E42CA11BD55D428875C156C473BBD1AF22F8661E1C9232B"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/twap_dev.parquet#1796122020467855",
+      "name": "snapshots/dev-research-ready-v1/twap_dev.parquet",
+      "bytes": 30431,
+      "generation": "1796122020467855",
+      "md5_hex": "5E2ED1F9F13CB62A95473742E710FDA3",
+      "crc32c": "L+GGIw==",
+      "updated": "2026-12-01T10:47:00.476000+00:00",
+      "sha256": "F88E84F093CF1C933A37D855908AD8A75C945DE857FAB7A64741D2158EA5D8A9"
+    }
+  ],
+  "mrd_q_manifest_objects": [
+    {
+      "uri": "gs://xxproject/manifests/mrd-q-v1/CAUSAL_PREPROCESSING_CONTRACT.md#1796122052579234",
+      "name": "manifests/mrd-q-v1/CAUSAL_PREPROCESSING_CONTRACT.md",
+      "bytes": 3187,
+      "generation": "1796122052579234",
+      "md5_hex": "0BBDA2E0EBD93C0BEDBD0910F6426528",
+      "crc32c": "x4Uivw==",
+      "updated": "2026-12-01T10:47:32.589000+00:00",
+      "sha256": "1C02123752AA3F2C8131215CAD25B93E6C1377284252AD2F63223AD846367EB4"
+    },
+    {
+      "uri": "gs://xxproject/manifests/mrd-q-v1/DATA_CLEANING_DECISIONS.md#1796122031280826",
+      "name": "manifests/mrd-q-v1/DATA_CLEANING_DECISIONS.md",
+      "bytes": 6787,
+      "generation": "1796122031280826",
+      "md5_hex": "C24782602A46C8B5B3F8D621DED68FC0",
+      "crc32c": "RImLPg==",
+      "updated": "2026-12-01T10:47:11.289000+00:00",
+      "sha256": "112E4062EAD6822DAB9B21B30A682C71EEB900988977EBC17583018E7F55F0B0"
+    },
+    {
+      "uri": "gs://xxproject/manifests/mrd-q-v1/DATA_CLEANING_DIFF_REPORT.json#1796122041137094",
+      "name": "manifests/mrd-q-v1/DATA_CLEANING_DIFF_REPORT.json",
+      "bytes": 3584,
+      "generation": "1796122041137094",
+      "md5_hex": "26A286FF75ECE78A2F86CCB188AE967C",
+      "crc32c": "+61zAQ==",
+      "updated": "2026-12-01T10:47:21.146000+00:00",
+      "sha256": "83E51F7574D0AD83B5474EDE303B03070F9ECD80B26A431F4AAF8804C361F228"
+    },
+    {
+      "uri": "gs://xxproject/manifests/mrd-q-v1/DATA_DEEP_QUALITY_AUDIT.json#1796122025895748",
+      "name": "manifests/mrd-q-v1/DATA_DEEP_QUALITY_AUDIT.json",
+      "bytes": 11746,
+      "generation": "1796122025895748",
+      "md5_hex": "3A3D1A3075F37D9C7A4EFB3B9FE32CC3",
+      "crc32c": "K5HDuw==",
+      "updated": "2026-12-01T10:47:05.903000+00:00",
+      "sha256": "56A8E8182A793D5B50730D4E668E796FBE002632B9BFA738BA226550A44D8AA9"
+    },
+    {
+      "uri": "gs://xxproject/manifests/mrd-q-v1/DATA_QUALITY_FLAGS.parquet#1796122035949192",
+      "name": "manifests/mrd-q-v1/DATA_QUALITY_FLAGS.parquet",
+      "bytes": 7582476,
+      "generation": "1796122035949192",
+      "md5_hex": "31F1DE869F61B5C3AF4B039C38FCE587",
+      "crc32c": "gBwBrg==",
+      "updated": "2026-12-01T10:47:15.955000+00:00",
+      "sha256": "C8249BADF28B295898EF52C45293EC57CAB5E63C3E7AF75003199C440DD6A8CA"
+    },
+    {
+      "uri": "gs://xxproject/manifests/mrd-q-v1/RESEARCH_SUPPORT_MATRIX.json#1796122047170086",
+      "name": "manifests/mrd-q-v1/RESEARCH_SUPPORT_MATRIX.json",
+      "bytes": 11057,
+      "generation": "1796122047170086",
+      "md5_hex": "7482B8BE4E3F50364D864512F4D86483",
+      "crc32c": "pW1xKA==",
+      "updated": "2026-12-01T10:47:27.175000+00:00",
+      "sha256": "1D88716936A1900F110358A3235539D1BD9A6E2754D105F5DD0DC798192140A4"
+    }
+  ]
+}

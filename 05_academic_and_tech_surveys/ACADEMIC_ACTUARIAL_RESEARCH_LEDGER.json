@@ -1,0 +1,558 @@
+{
+  "generated_utc": "2026-12-07T12:40:57.176171+00:00",
+  "n_verified": 32,
+  "oa_fetched": {
+    "arxiv_2410_15195_btc_rp.html": {
+      "url": "https://arxiv.org/html/2410.15195v1",
+      "http_code": "200",
+      "bytes": 884482,
+      "text_chars": 127198
+    },
+    "arxiv_1705_08500_sel_cls.abs": {
+      "url": "https://arxiv.org/abs/1705.08500",
+      "http_code": "200",
+      "bytes": 41254,
+      "text_chars": 4343
+    },
+    "arxiv_2410_15195_abs.html": {
+      "url": "https://arxiv.org/abs/2410.15195",
+      "http_code": "200",
+      "bytes": 40564,
+      "text_chars": 4475
+    },
+    "springer_btc_iv_2021.html": {
+      "url": "https://jfin-swufe.springeropen.com/articles/10.1186/s40854-021-00280-y",
+      "http_code": "200",
+      "bytes": 605045,
+      "text_chars": 94767
+    },
+    "springer_crypto_vol_2021.html": {
+      "url": "https://link.springer.com/article/10.1007/s42521-021-00037-3",
+      "http_code": "200",
+      "bytes": 416650,
+      "text_chars": 61858
+    }
+  },
+  "papers": [
+    {
+      "key": "chow_1970",
+      "title": "On optimum recognition error and reject tradeoff",
+      "authors": [
+        "C. Chow"
+      ],
+      "year": 1970,
+      "venue": "IEEE Transactions on Information Theory",
+      "doi": "https://doi.org/10.1109/tit.1970.1054406",
+      "cited_by_count": 1735,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + theorem derivation",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "最优拒绝规则 m(v) < 1-t 及精确 Stieltjes 积分 E(t)=∫t(R)dR, dE/dR=-t。迁移至连续现金流承保即为选择性风险-覆盖前沿与边际拒绝阈值理论。"
+    },
+    {
+      "key": "corsi_2009",
+      "title": "A Simple Approximate Long-Memory Model of Realized Volatility",
+      "authors": [
+        "Fulvio Corsi"
+      ],
+      "year": 2008,
+      "venue": "Journal of Financial Econometrics",
+      "doi": "https://doi.org/10.1093/jjfinec/nbp001",
+      "cited_by_count": 3006,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + exact HAR equation",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "异质自回归 HAR-RV(1d,5d/7d,22d/28d) 近似长记忆；本轮在 BTC 24/7 市场实证 log-HAR-RV+DOW 将 16h QLIKE 从 RV14 的 0.6460 降至 0.3339 (logR2 0.092→0.531)。"
+    },
+    {
+      "key": "bns_2004",
+      "title": "Power and Bipower Variation with Stochastic Volatility and Jumps",
+      "authors": [
+        "Ole Eiler Barndorff-Nielsen"
+      ],
+      "year": 2004,
+      "venue": "Journal of Financial Econometrics",
+      "doi": "https://doi.org/10.1093/jjfinec/nbh001",
+      "cited_by_count": 2247,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + exact BV=(π/2)Σ|r_j||r_{j-1}|",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "双幂次变差 BV 在半鞅跳跃扩散下一致估计连续积分方差，μ_1^{-2}=π/2；分离 RV 与 BV 构造跳跃占比 jump_share_1d。"
+    },
+    {
+      "key": "abd_2007",
+      "title": "Roughing It Up: Including Jump Components in the Measurement, Modeling, and Forecasting of Return Volatility",
+      "authors": [
+        "Torben G. Andersen",
+        "Tim Bollerslev",
+        "Francis X. Diebold"
+      ],
+      "year": 2007,
+      "venue": "The Review of Economics and Statistics",
+      "doi": "https://doi.org/10.1162/rest.89.4.701",
+      "cited_by_count": 1747,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + HAR-RV-CJ equation",
+      "epistemic_class": "UNVERIFIED_OR_REJECTED_TRANSFER",
+      "e2_relevance": "股票/外汇中跳跃成分不如连续成分持久；但在 BTC R16 上 `HAR-CJ-DOW` (QLIKE 0.3661) 未优于 `HAR-RV-DOW` (0.3339)，且 `jump_share>15%` 在 `HAR_FAIR` 上反向 (-2.2u)。"
+    },
+    {
+      "key": "patton_2011",
+      "title": "Volatility forecast comparison using imperfect volatility proxies",
+      "authors": [
+        "Andrew J. Patton"
+      ],
+      "year": 2010,
+      "venue": "Journal of Econometrics",
+      "doi": "https://doi.org/10.1016/j.jeconom.2010.03.034",
+      "cited_by_count": 1644,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + QLIKE proof",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "证明 QLIKE(h,P)=P/h - log(P/h) - 1 在噪声无偏方差代理下保持排序一致性，且重罚低估风险（适配卖方承保损失不对称）。"
+    },
+    {
+      "key": "carr_wu_2009",
+      "title": "Variance Risk Premiums",
+      "authors": [
+        "Peter Carr",
+        "Liuren Wu"
+      ],
+      "year": 2008,
+      "venue": "Review of Financial Studies",
+      "doi": "https://doi.org/10.1093/rfs/hhn038",
+      "cited_by_count": 1538,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + replication integral",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "无模型隐含方差 ∫(P/K² + C/K²)dK 受微笑两翼凸性与离散截断影响，解释为何 30D DVOL / BVIX 系统性高于同期限 ATM IV（Almeida 2024: 0.71 vs 0.63; E1: +4.82pp）。"
+    },
+    {
+      "key": "bekaert_hoerova_2014",
+      "title": "The VIX, the variance premium and stock market volatility",
+      "authors": [
+        "Geert Bekaert",
+        "Marie Hoerova"
+      ],
+      "year": 2014,
+      "venue": "Journal of Econometrics",
+      "doi": "https://doi.org/10.1016/j.jeconom.2014.05.008",
+      "cited_by_count": 942,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + VIX²=CV+VP decomposition",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "严格区分风险中性方差 VIX² = E_t[RV²](CV) + VP_t；禁止将 IV−RV_past 直接称为真实 VRP。"
+    },
+    {
+      "key": "btz_2009",
+      "title": "Expected Stock Returns and Variance Risk Premia",
+      "authors": [
+        "Tim Bollerslev",
+        "George E. Tauchen",
+        "Hao Zhou"
+      ],
+      "year": 2009,
+      "venue": "Review of Financial Studies",
+      "doi": "https://doi.org/10.1093/rfs/hhp008",
+      "cited_by_count": 1930,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "hansen_sargent_2001",
+      "title": "Robust Control and Model Uncertainty",
+      "authors": [
+        "Lars Peter Hansen",
+        "Thomas J. Sargent"
+      ],
+      "year": 2001,
+      "venue": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.91.2.60",
+      "cited_by_count": 1602,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + KL entropy dual",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "相对熵球 KL(Q||P)≤η 下最坏期望的对偶 min_{θ>0} θ(log E_P[exp(L/θ)]+η)，用于 APE-2 量化 VolSpike 模型不确定性附加成本。"
+    },
+    {
+      "key": "chernozhukov_2018",
+      "title": "Double/debiased machine learning for treatment and structural parameters",
+      "authors": [
+        "Victor Chernozhukov",
+        "Denis Chetverikov",
+        "Mert Demirer",
+        "Esther Duflo"
+      ],
+      "year": 2018,
+      "venue": "Econometrics Journal",
+      "doi": "https://doi.org/10.1111/ectj.12097",
+      "cited_by_count": 5635,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + Neyman orthogonality",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "交叉拟合正交残差化（Robinson partialling-out），用于 APE-3 检验控制现有证据 A 后 APE 的独立边际解释力。"
+    },
+    {
+      "key": "hansen_2005",
+      "title": "A Test for Superior Predictive Ability",
+      "authors": [
+        "Peter Reinhard Hansen"
+      ],
+      "year": 2005,
+      "venue": "Journal of Business and Economic Statistics",
+      "doi": "https://doi.org/10.1198/073500105000000063",
+      "cited_by_count": 1482,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + SPA bounds",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "多重检验 Superior Predictive Ability，严格保持 p_lower ≤ p_consistent ≤ p_upper 检验 K=11 核心拒绝规则。"
+    },
+    {
+      "key": "diebold_mariano_1995",
+      "title": "Comparing Predictive Accuracy",
+      "authors": [
+        "Francis X. Diebold",
+        "Roberto S. Mariano"
+      ],
+      "year": 1995,
+      "venue": "Journal of Business and Economic Statistics",
+      "doi": "https://doi.org/10.1080/07350015.1995.10524599",
+      "cited_by_count": 7879,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "bollerslev_todorov_2011",
+      "title": "Tails, Fears, and Risk Premia",
+      "authors": [
+        "Tim Bollerslev",
+        "Viktor Todorov"
+      ],
+      "year": 2011,
+      "venue": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2011.01695.x",
+      "cited_by_count": 897,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "el_yaniv_wiener_2010",
+      "title": "On the Foundations of Noise-free Selective Classification",
+      "authors": [
+        "Ran El‐Yaniv",
+        "Yair Wiener"
+      ],
+      "year": 2010,
+      "venue": "Journal of Machine Learning Research",
+      "doi": null,
+      "cited_by_count": 1002,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex metadata + theorem summary",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "Risk-Coverage (RC) 曲线与 AURC 理论；本轮将其推广为相对同等拒绝率随机拒绝的超额面积 E-AUSEC。"
+    },
+    {
+      "key": "wang_2000",
+      "title": "A Class of Distortion Operators for Pricing Financial and Insurance Risks",
+      "authors": [
+        "Shaun Shuxun Wang"
+      ],
+      "year": 2000,
+      "venue": "Journal of Risk & Insurance",
+      "doi": "https://doi.org/10.2307/253675",
+      "cited_by_count": 811,
+      "read_scope": "FORMULA_THEOREM_VERIFIED",
+      "read_source": "OpenAlex DOI + g_λ(u)=Φ(Φ⁻¹(u)+λ)",
+      "epistemic_class": "PROVEN_MATH_THEOREM",
+      "e2_relevance": "保单/金融统一扭曲算子，满足单调性、风险附加 λ>0 且对数正态下退化为 Black-Scholes；用于 APE-1 到期静态风险附加参考 E_{g_0.2}[L_exp]。"
+    },
+    {
+      "key": "todorov_2019",
+      "title": "Nonparametric spot volatility from options",
+      "authors": [
+        "Viktor Todorov"
+      ],
+      "year": 2019,
+      "venue": "The Annals of Applied Probability",
+      "doi": "https://doi.org/10.1214/19-aap1488",
+      "cited_by_count": 54,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "andersen_fusari_todorov_2017",
+      "title": "Short‐Term Market Risks Implied by Weekly Options",
+      "authors": [
+        "Torben G. Andersen",
+        "Nicola Fusari",
+        "Viktor Todorov"
+      ],
+      "year": 2017,
+      "venue": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/jofi.12486",
+      "cited_by_count": 156,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "hou_wang_chen_hardle_2020",
+      "title": "Pricing Cryptocurrency Options: The Case of CRIX and Bitcoin",
+      "authors": [
+        "Cathy Yi‐Hsuan Chen",
+        "Wolfgang K. HHrdle",
+        "Ai Jun Hou",
+        "Weining Wang"
+      ],
+      "year": 2018,
+      "venue": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.3159130",
+      "cited_by_count": 48,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "scaillet_treccani_trevisan_2020",
+      "title": "High-Frequency Jump Analysis of the Bitcoin Market*",
+      "authors": [
+        "Olivier Scaillet",
+        "Adrien Treccani",
+        "Christopher Trevisan"
+      ],
+      "year": 2018,
+      "venue": "Journal of Financial Econometrics",
+      "doi": "https://doi.org/10.1093/jjfinec/nby013",
+      "cited_by_count": 186,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "broadie_chernov_johannes_2009",
+      "title": "Understanding Index Option Returns",
+      "authors": [
+        "Mark N. Broadie",
+        "Mikhail Chernov",
+        "Michael Slater Johannes"
+      ],
+      "year": 2009,
+      "venue": "Review of Financial Studies",
+      "doi": "https://doi.org/10.1093/rfs/hhp032",
+      "cited_by_count": 327,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "barone_adesi_1999",
+      "title": "VaR without correlations for portfolios of derivative securities",
+      "authors": [
+        "Giovanni Barone‐Adesi",
+        "Kostas Giannopoulos",
+        "Les Vosper"
+      ],
+      "year": 1999,
+      "venue": "Journal of Futures Markets",
+      "doi": "https://doi.org/10.1002/(sici)1096-9934(199908)19:5<583::aid-fut5>3.0.co;2-s",
+      "cited_by_count": 441,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex DOI",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "Filtered Historical Simulation (FHS) 起源；本轮将其从终端 16h 收益拓展为竞争风险 5m 路径模拟 `FHPS`。"
+    },
+    {
+      "key": "alexander_imeraj_2023_bvin",
+      "title": "The Bitcoin VIX and Its Variance Risk Premium",
+      "authors": [
+        "Carol Alexander",
+        "Arben Imeraj"
+      ],
+      "year": 2020,
+      "venue": "The Journal of Alternative Investments",
+      "doi": "https://doi.org/10.3905/jai.2020.1.112",
+      "cited_by_count": 37,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex DOI (2020 JAI)",
+      "epistemic_class": "REGIME_DEPENDENT_EMPIRICAL",
+      "e2_relevance": "首个基于 Deribit 数据的 Bitcoin VIX (BVIN) 与方差风险溢价研究；提示 BTC 反向期权 1/S_T 凸性与反杠杆效应。"
+    },
+    {
+      "key": "geifman_el_yaniv_2017",
+      "title": "Selective Classification for Deep Neural Networks",
+      "authors": [
+        "Yonatan Geifman",
+        "Ran El‐Yaniv"
+      ],
+      "year": 2017,
+      "venue": "neural information processing systems",
+      "doi": "https://doi.org/10.48550/arxiv.1705.08500",
+      "cited_by_count": 2307,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "bandi_fusari_reno_2024",
+      "title": "0DTE Option Pricing",
+      "authors": [
+        "Federico Maria Bandi",
+        "Nicola Fusari",
+        "Roberto Renò"
+      ],
+      "year": 2023,
+      "venue": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.4503344",
+      "cited_by_count": 24,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "beckmeyer_branger_gayda_2023",
+      "title": "Retail Traders Love 0DTE Options... But Should They?",
+      "authors": [
+        "Heiner Beckmeyer",
+        "Nicole Branger",
+        "Leander Gayda"
+      ],
+      "year": 2023,
+      "venue": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.4404704",
+      "cited_by_count": 32,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "almeida_2024_btc_vrp",
+      "title": "Risk Premia in the Bitcoin Market",
+      "authors": [
+        "Caio Ibsen Rodrigues De Almeida",
+        "Maria Grith",
+        "Ratmir Miftachov",
+        "Zijin Wang"
+      ],
+      "year": 2024,
+      "venue": "RePEc: Research Papers in Economics",
+      "doi": "https://doi.org/10.48550/arxiv.2410.15195",
+      "cited_by_count": 11,
+      "read_scope": "FULL_OA_HTML_READ",
+      "read_source": "arxiv.org/html/2410.15195v1 (127,198 chars)",
+      "epistemic_class": "REGIME_DEPENDENT_EMPIRICAL",
+      "e2_relevance": "Caio Almeida (Princeton), Maria Grith, Ratmir Miftachov, Zijin Wang (2024). Table 5 Panel B: BTC Q-density VRP=0.07 (HV=0.04 vs LV=0.10!), BVIX VRP=0.14 (HV=0.12 vs LV=0.17); Footnote 17: smoothed P drops VRP to 0.05 (-0.02). 直接纠正搜索摘要将作者误标为 Alexander & Imeraj 的错误！"
+    },
+    {
+      "key": "kim_2021_btc_iv",
+      "title": "Implied volatility estimation of bitcoin options and the stylized facts of option pricing",
+      "authors": [
+        "Noshaba Zulfiqar",
+        "Saqib Gulzar"
+      ],
+      "year": 2021,
+      "venue": "Financial Innovation",
+      "doi": "https://doi.org/10.1186/s40854-021-00280-y",
+      "cited_by_count": 47,
+      "read_scope": "FULL_OA_HTML_READ",
+      "read_source": "springeropen 10.1186/s40854-021-00280-y (94,767 chars)",
+      "epistemic_class": "REGIME_DEPENDENT_EMPIRICAL",
+      "e2_relevance": "Zulfiqar & Gulzar (2021, Financial Innovation): 14D BTC 期权微笑与短期临近到期买压，将 BTC 期权归类为类商品波动形态（非美股单边负偏）。"
+    },
+    {
+      "key": "yi_2018_crypto_vol_connectedness",
+      "title": "Volatility connectedness in the cryptocurrency market: Is Bitcoin a dominant cryptocurrency?",
+      "authors": [
+        "Shuyue Yi",
+        "Zishuang Xu",
+        "Gang‐Jin Wang"
+      ],
+      "year": 2018,
+      "venue": "International Review of Financial Analysis",
+      "doi": "https://doi.org/10.1016/j.irfa.2018.08.012",
+      "cited_by_count": 505,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "net_buying_pressure_btc_2022",
+      "title": "Net buying pressure and the information in bitcoin option trades",
+      "authors": [
+        "Carol Alexander",
+        "Jun Deng",
+        "Jianfen Feng",
+        "Huning Wan"
+      ],
+      "year": 2022,
+      "venue": "Journal of Financial Markets",
+      "doi": "https://doi.org/10.1016/j.finmar.2022.100764",
+      "cited_by_count": 60,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "delta_hedging_btc_2023",
+      "title": "Delta hedging bitcoin options with a smile",
+      "authors": [
+        "Carol Alexander",
+        "Arben Imeraj"
+      ],
+      "year": 2023,
+      "venue": "Quantitative Finance",
+      "doi": "https://doi.org/10.1080/14697688.2023.2181205",
+      "cited_by_count": 35,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "vix1d_2025",
+      "title": "A New Star Is Born: Does the VIX1D Render Common Volatility Forecasting Models for the US Equity Market Obsolete?",
+      "authors": [
+        "Stefan Albers"
+      ],
+      "year": 2025,
+      "venue": "Journal of Futures Markets",
+      "doi": "https://doi.org/10.1002/fut.70023",
+      "cited_by_count": 7,
+      "read_scope": "METADATA_ABSTRACT_VERIFIED",
+      "read_source": "OpenAlex verified DOI/title/abstract",
+      "epistemic_class": "HISTORICAL_EMPIRICAL_REGULARITY",
+      "e2_relevance": "背景对照文献（非核心公式直接依赖）。"
+    },
+    {
+      "key": "woebbeking_2021_cvx",
+      "title": "Cryptocurrency volatility markets",
+      "authors": [
+        "Fabian Woebbeking"
+      ],
+      "year": 2021,
+      "venue": "Digital Finance (Vol. 3, pp. 273–298)",
+      "doi": "https://doi.org/10.1007/s42521-021-00037-3",
+      "cited_by_count": 58,
+      "read_scope": "FULL_OA_HTML_READ",
+      "read_source": "springer_crypto_vol_2021.html.txt (61,858 chars)",
+      "epistemic_class": "REGIME_DEPENDENT_EMPIRICAL",
+      "e2_relevance": "基于 Deribit 2020-02 至 2021-07 的 5m 快照构建 CVX（无模型）与 CVX76（Black-76 ATM），对比 2–60D 期权流动性稀疏下的 IDW 插值与方差互换两翼偏差。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "as_of_utc": "2026-12-03T16:00:00Z",
+  "expiry_utc": "2026-12-04T08:00:00Z",
+  "index_price_usd": 60000.0,
+  "sigma_14d_24h": 0.022,
+  "rv_1d_24h": 0.021,
+  "qty_btc": 0.1,
+  "price_observed_utc": "2026-12-03T15:59:45Z",
+  "vol_observed_utc": "2026-12-03T16:00:00Z",
+  "data_source_tag": "DERIBIT_BTC_USD_INDEX",
+  "put_candidate": {
+    "short_strike_usd": 59000.0,
+    "long_strike_usd": 57000.0,
+    "short_instrument": "BTC-4DEC26-59000-P",
+    "long_instrument": "BTC-4DEC26-57000-P",
+    "contract_size_btc": 1.0,
+    "min_trade_amount_btc": 0.1
+  },
+  "call_candidate": {
+    "short_strike_usd": 61000.0,
+    "long_strike_usd": 63000.0,
+    "short_instrument": "BTC-4DEC26-61000-C",
+    "long_instrument": "BTC-4DEC26-63000-C",
+    "contract_size_btc": 1.0,
+    "min_trade_amount_btc": 0.1
+  }
+}

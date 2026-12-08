@@ -1,0 +1,167 @@
+{
+  "schema": "xxproject_strata_cross_round_hand_registry@1.0",
+  "policy": "Tracks exact causal identity and cross-round reuse of frozen option underwriting hands across Bayesian V2/V3, C-GOAL, CCE-R1/R2, CCE-MRE-V1/V2, and CCE-CAP-V1. Never re-label reused hands as fresh prospective OOS.",
+  "sealed_settlement_hands": [
+    "REAL_20261121"
+  ],
+  "hands": [
+    {
+      "case_id": "LIVE024_20261208",
+      "hand_id": "hand_cede74e3b425aa59bf8459ae",
+      "contract_cycle": "Deribit_BTC_20261208T080000Z",
+      "regime": "V2.3.0 / 0.240_delta / $2000_wing / day_option",
+      "observed_at_utc": "2026-12-07T16:00:00Z",
+      "decision_at_utc": "2026-12-07T16:01:05Z..16:01:12Z",
+      "delivery_at_utc": "2026-12-08T08:00:00Z",
+      "cross_round_reused": true,
+      "reuse_warning": "EXPLICITLY CROSS-ROUND REUSED across CCE-MRE-V2 (6 calls) and CCE-CAP-V1 (10 POSTs incl. probe & 2 restarts). Do NOT treat as fresh unseen hand in future rounds.",
+      "experiments": [
+        {"stratum": "CCE-MRE-V2", "arms": ["A0", "E2", "M2"], "rounds": ["Stage-1A r1", "Stage-1B r2"], "calls": 6, "settlement_read": false},
+        {"stratum": "CCE-CAP-V1", "arms": ["A", "B", "C", "D"], "rounds": ["Probe C (2 POSTs)", "Batch 1 (8 POSTs incl. 2 host-restart interrupts on A)"], "calls": 10, "settlement_read": false}
+      ],
+      "post_hoc_settlement_status": "UNREAD_BLIND_DURING_EXPERIMENTS"
+    },
+    {
+      "case_id": "REAL_20261120",
+      "hand_id": "hand_89df3d02846e56192937f6df",
+      "contract_cycle": "Deribit_BTC_20261120T080000Z",
+      "regime": "0.350_delta / $2000_wing / week_option (conditional ITM delivery fee)",
+      "delivery_at_utc": "2026-11-20T08:00:00Z",
+      "cross_round_reused": false,
+      "experiments": [
+        {"stratum": "CCE-CAP-V1", "arms": ["B", "A"], "rounds": ["Batch 2 (mirrored order B->A)"], "calls": 2, "settlement_read": false}
+      ],
+      "post_hoc_settlement_status": "UNREAD_BLIND_DURING_EXPERIMENTS"
+    },
+    {
+      "case_id": "REAL_20261121",
+      "hand_id": "SEALED_SETTLEMENT_HAND_20261121",
+      "contract_cycle": "Deribit_BTC_20261121T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option",
+      "delivery_at_utc": "2026-11-21T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "CCE-R1", "calls": "included", "settlement_read": false},
+        {"stratum": "CCE-R2", "calls": "included", "settlement_read": false},
+        {"stratum": "CCE-MRE-V1", "arms": ["A0", "E", "M"], "calls": 3, "settlement_read": false}
+      ],
+      "post_hoc_settlement_status": "STRICTLY_SEALED_ZERO_READ_ENFORCED"
+    },
+    {
+      "case_id": "REAL_20261117",
+      "hand_id": "hand_471b8255463b975156c6cf29",
+      "contract_cycle": "Deribit_BTC_20261117T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option",
+      "delivery_at_utc": "2026-11-17T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "Bayesian_Player_V3", "arms": ["A0", "A1*", "B2*"], "calls": 6, "settlement_read": true},
+        {"stratum": "CCE-MRE-V2", "arms": ["A0", "E2", "M2"], "calls": 3, "settlement_read": false}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V3_LAYER2"
+    },
+    {
+      "case_id": "REAL_20261118",
+      "hand_id": "hand_8b126baf41e5883b410c1d06",
+      "contract_cycle": "Deribit_BTC_20261118T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option",
+      "delivery_at_utc": "2026-11-18T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "C-GOAL", "arms": ["Gemini"], "calls": 16, "settlement_read": true},
+        {"stratum": "Bayesian_Player_V3", "arms": ["A0", "A1*", "B2*"], "calls": 3, "settlement_read": true}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V3_LAYER2"
+    },
+    {
+      "case_id": "REAL_20261119",
+      "contract_cycle": "Deribit_BTC_20261119T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option",
+      "delivery_at_utc": "2026-11-19T08:00:00Z",
+      "cross_round_reused": false,
+      "experiments": [
+        {"stratum": "Bayesian_Player_V2", "arms": ["A0", "A1", "B2", "B3"], "calls": 4, "settlement_read": true}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V2_LAYER2 (S_T=$63,578.05)"
+    },
+    {
+      "case_id": "REAL_20261124",
+      "contract_cycle": "Deribit_BTC_20261124T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option (HAR 71.0% vs IV 51.8%)",
+      "delivery_at_utc": "2026-11-24T08:00:00Z",
+      "cross_round_reused": false,
+      "experiments": [
+        {"stratum": "CCE-MRE-V2", "arms": ["A0", "E2", "M2"], "calls": 3, "settlement_read": false}
+      ],
+      "post_hoc_settlement_status": "UNREAD_BLIND_DURING_EXPERIMENTS"
+    },
+    {
+      "case_id": "REAL_20261129",
+      "contract_cycle": "Deribit_BTC_20261129T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option (B2_VAL_10 live twin)",
+      "delivery_at_utc": "2026-11-29T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "B-GOAL / OFR", "role": "forensics"},
+        {"stratum": "Bayesian_Player_V2", "calls": 4},
+        {"stratum": "CCE-R1/R2", "role": "paired"},
+        {"stratum": "CCE-MRE-V1", "arms": ["A0", "E", "M"], "calls": 3},
+        {"stratum": "MEBO-EXP-E2", "role": "Regime D"}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V2_LAYER2 (S_T=$59,434.78)"
+    },
+    {
+      "case_id": "REAL_20261130",
+      "contract_cycle": "Deribit_BTC_20261130T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option",
+      "delivery_at_utc": "2026-11-30T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "Bayesian_Player_V2", "calls": 4},
+        {"stratum": "CCE-R1/R2", "role": "paired"},
+        {"stratum": "CCE-MRE-V1", "arms": ["A0", "E", "M"], "calls": 3},
+        {"stratum": "MEBO-EXP-E2", "role": "Regime D"}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V2_LAYER2 (S_T=$59,602.66)"
+    },
+    {
+      "case_id": "REAL_20261201",
+      "contract_cycle": "Deribit_BTC_20261201T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option (D1_VAL_03/09 live twin)",
+      "delivery_at_utc": "2026-12-01T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "B-GOAL / C-GOAL / OFR", "role": "forensics"},
+        {"stratum": "Bayesian_Player_V2", "calls": 4},
+        {"stratum": "CCE-MRE-V1", "arms": ["A0", "E", "M"], "calls": 3},
+        {"stratum": "MEBO-EXP-E2", "role": "Regime D"}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V2_LAYER2 (S_T=$60,567.95)"
+    },
+    {
+      "case_id": "REAL_20261203",
+      "contract_cycle": "Deribit_BTC_20261203T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option",
+      "delivery_at_utc": "2026-12-03T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "Bayesian_Player_V2", "calls": 7},
+        {"stratum": "CCE-R1/R2", "role": "paired"},
+        {"stratum": "MEBO-EXP-E2", "role": "Regime D"}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V2_LAYER2 (S_T=$56,147.22)"
+    },
+    {
+      "case_id": "REAL_20261204",
+      "contract_cycle": "Deribit_BTC_20261204T080000Z",
+      "regime": "0.350_delta / $2000_wing / day_option (RV24 181% knife-edge)",
+      "delivery_at_utc": "2026-12-04T08:00:00Z",
+      "cross_round_reused": true,
+      "experiments": [
+        {"stratum": "Bayesian_Player_V2", "calls": 5},
+        {"stratum": "CCE-R1/R2", "role": "paired"}
+      ],
+      "post_hoc_settlement_status": "REVEALED_IN_V2_LAYER2 (S_T=$50,944.68)"
+    }
+  ]
+}

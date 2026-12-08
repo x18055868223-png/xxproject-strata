@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "stage": "MRD_V1_FINAL_FOR_REVIEW",
+  "updated_at_utc": "2026-12-01T09:03:58.858353+00:00",
+  "discovery_eligible": false,
+  "confirmation_eligible": false,
+  "note": "Four-axis tracking. Data readiness + Colab T4 template verification do NOT auto-grant DISCOVERY_ELIGIBLE; requires GPT-6.2 review.",
+  "families": {
+    "R1": {
+      "name": "distribution_tail",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "none_required"
+    },
+    "R2": {
+      "name": "calendar_timezone",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "none_required"
+    },
+    "R3": {
+      "name": "shock_response",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS_LP_ONLY",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "perp_funding_skipped_27_1_i"
+    },
+    "R4": {
+      "name": "reversion_continuation",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "perp_funding_skipped_27_1_i"
+    },
+    "R5a": {
+      "name": "path_risk_spot",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_S6_VERIFIED",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "M0_spot_proxy_only_intrabar_order_unknown"
+    },
+    "R5b": {
+      "name": "path_risk_official_index",
+      "data_status": "SUSPENDED",
+      "execution_status": "SUSPENDED",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "no_continuous_1m_or_4s_official_index"
+    },
+    "R6": {
+      "name": "taker_flow",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "none_required"
+    },
+    "R7": {
+      "name": "state_cross_scale",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "DVOL_perp_skipped_27_1_i"
+    },
+    "R8": {
+      "name": "unknown_discovery",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_T4_VERIFIED_TORCH_CUDA_AND_PYOPERON_OK_PYSR_NOT_RUN",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "M0_spot_only; quantile_forest_and_pysr_not_installed_in_t4_run"
+    },
+    "R9a": {
+      "name": "settlement_terminal",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "delivery_2191_days_verified"
+    },
+    "R9b": {
+      "name": "full_twap_path",
+      "data_status": "SUSPENDED",
+      "execution_status": "SUSPENDED",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "no_continuous_4s_official_twap_stream"
+    },
+    "R10": {
+      "name": "robustness",
+      "data_status": "MRD_DATA_READY_FOR_REVIEW",
+      "execution_status": "COLAB_LINUX_PYTEST_32_PASS_S5_HAC_UNCERTIFIED",
+      "discovery_eligible": false,
+      "confirmation_eligible": false,
+      "p1_optional_gaps": "M0_spot_only"
+    }
+  }
+}

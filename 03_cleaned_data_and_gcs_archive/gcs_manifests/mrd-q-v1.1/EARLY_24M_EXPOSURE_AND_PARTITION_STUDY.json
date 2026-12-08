@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-01T11:04:30.644213+00:00",
+  "status": "CUSTODY_ARCHIVED_UNRELEASED_PENDING_GPT62_RULING",
+  "early_window_utc": [
+    "2020-11-01T00:00:00+00:00",
+    "2022-11-01T00:00:00+00:00"
+  ],
+  "released_to_dev_or_confirm": false,
+  "exposure_audit": {
+    "programmatically_unexposed_in_project_pipeline": true,
+    "human_historical_hindsight_free": false,
+    "evidence": {
+      "download_state_original_month_count": 48,
+      "download_state_original_month_range": [
+        "2022-11",
+        "2026-10"
+      ],
+      "data_access_audit_log_lines": 29,
+      "early_24m_hits_in_audit_log": 0,
+      "prior_spent_unseal_events": [
+        {
+          "logged_at_utc": "2026-11-26T15:08:40.150577+00:00",
+          "caller": "a3_confirm_one_shot",
+          "mode": "A3_ONE_SHOT_UNSEAL_CONFIRM",
+          "partition": "Confirm",
+          "columns": [
+            "available_ts_utc",
+            "close"
+          ],
+          "total_rows_loaded": 432000,
+          "eval_rows": 411840,
+          "max_ts_seen": "2026-01-03T08:00:00+00:00",
+          "code_sha256": "7460575CDF658E2CC2DE8895B92DD6DBC9CBDD45E450154C59CE2FCDDBA4B690"
+        },
+        {
+          "logged_at_utc": "2026-11-26T15:10:32.816778+00:00",
+          "caller": "a3_holdout_one_shot",
+          "mode": "A3_ONE_SHOT_UNSEAL_HOLDOUT",
+          "partition": "Holdout",
+          "columns": [
+            "available_ts_utc",
+            "close"
+          ],
+          "total_rows_loaded": 433440,
+          "eval_rows": 413280,
+          "max_ts_seen": "2026-10-31T08:00:00+00:00",
+          "code_sha256": "7460575CDF658E2CC2DE8895B92DD6DBC9CBDD45E450154C59CE2FCDDBA4B690"
+        }
+      ],
+      "src_advanced_colab_code_hits_2020_to_2022_10": 0
+    },
+    "epistemic_classification": "PROGRAMMATICALLY_UNEXPOSED_IN_PIPELINE_BUT_NOT_BLIND_CONCEPTUALLY: No project script or model has read 2020-11..2022-10 prices/returns/outcomes, but because it lies in well-known public BTC history (2021 bull cycle, 2021-05 crash, 2022-05 Terra/LUNA), human/LLM hypothesis formulation cannot credibly claim true out-of-sample blindness."
+  },
+  "structural_completeness_and_lineage": {
+    "binance_spot_1m": {
+      "months": 24,
+      "total_rows": 1049857,
+      "duplicates": 0,
+      "bad_rows": 0,
+      "total_gap_events": 9,
+      "months_with_gaps": [
+        {
+          "month": "2020-11",
+          "rows": 43140,
+          "gap_events": 1
+        },
+        {
+          "month": "2020-12",
+          "rows": 44350,
+          "gap_events": 2
+        },
+        {
+          "month": "2021-02",
+          "rows": 40241,
+          "gap_events": 1
+        },
+        {
+          "month": "2021-03",
+          "rows": 44550,
+          "gap_events": 1
+        },
+        {
+          "month": "2021-04",
+          "rows": 42766,
+          "gap_events": 2
+        },
+        {
+          "month": "2021-08",
+          "rows": 44370,
+          "gap_events": 1
+        },
+        {
+          "month": "2021-09",
+          "rows": 43080,
+          "gap_events": 1
+        }
+      ]
+    },
+    "deribit_covariates": {
+      "deribit_delivery": {
+        "rows_total": 2681,
+        "min_ts": "2016-03-18T08:00:00+00:00",
+        "max_ts": "2026-11-26T08:00:00+00:00",
+        "rows_before_2022_11_01": 1194,
+        "rows_in_2020_11_to_2022_10_cycles": 730
+      },
+      "deribit_index_1h": {
+        "rows_total": 35064,
+        "min_ts": "2022-11-01T01:00:00+00:00",
+        "max_ts": "2026-11-01T00:00:00+00:00",
+        "rows_before_2022_11_01": 0,
+        "rows_in_2020_11_to_2022_10_cycles": 8
+      },
+      "deribit_index_1m_sample": {
+        "rows_total": 5657,
+        "min_ts": "2024-03-01T08:01:00+00:00",
+        "max_ts": "2024-03-05T08:00:00+00:00",
+        "rows_before_2022_11_01": 0,
+        "rows_in_2020_11_to_2022_10_cycles": 0
+      },
+      "deribit_twap_sample": {
+        "rows_total": 1436,
+        "min_ts": "2022-11-01T07:31:00+00:00",
+        "max_ts": "2026-10-01T08:00:00+00:00",
+        "rows_before_2022_11_01": 0,
+        "rows_in_2020_11_to_2022_10_cycles": 30
+      }
+    },
+    "deribit_early_delivery_cycle_count_before_2022_11_01": 730,
+    "dev_baseline_for_comparison": {
+      "total_eval_cycles": 845,
+      "strict_eval_cycles": 844,
+      "post_zero_fee_eval_cycles": 717,
+      "high_basis_stress_cycles_gt_25bps": 13,
+      "neff_24h_return": 818.4,
+      "neff_24h_abs_return": 521.7
+    },
+    "critical_covariate_gaps": [
+      "deribit_index_1h has 0 rows in 2020-11..2022-10 -> R5a (basis stress / spot-index divergence) cannot run without extra Deribit API acquisition (blocked by Deribit §27.1(i) policy).",
+      "deribit_index_1m_sample & deribit_twap_sample have 0 rows in 2020-11..2022-10 -> spot-proxy and monthly TWAP calibration unavailable for early cohort.",
+      "Binance spot contains 9 gap events across 7 months (2020-11, 2020-12, 2021-02, 2021-03, 2021-04, 2021-08, 2021-09), plus pre-zero-fee / zero-fee microstructure transition inside 2022."
+    ]
+  },
+  "partition_options": [
+    {
+      "option_id": "P0_STATUS_QUO_CUSTODY_ONLY",
+      "name": "Keep 2020-11..2022-10 Permanently Sealed in Custody (Status Quo Dev=845)",
+      "dev_eval_delta_cycles": 0,
+      "confirm_delta_cycles": 0,
+      "resulting_dev_eval_cycles": 845,
+      "scientific_gain": "Maximizes covariate uniformity (100% deribit_index_1h + delivery coverage, single spot outage) and eliminates cross-era fee/liquidity drift.",
+      "cost_and_risk": "Leaves ~86% extra Dev sample and earlier high-vol macro regimes unused; keeps R1 3-sigma+ tail sample small (15 cycles, Neff=818.4)."
+    },
+    {
+      "option_id": "P1_FULL_EXPANSION_TO_DEV_SPOT_DELIVERY",
+      "name": "Release 2020-11..2022-10 into Dev v2 (Continuous Merge, Spot+Delivery Scope Only)",
+      "dev_eval_delta_cycles": 730,
+      "confirm_delta_cycles": 0,
+      "resulting_dev_eval_cycles": 1575,
+      "notes": "Using earliest delivery cycles (730 rows before 2022-11-01): 14d warmup starts inside 2020-11 (losing first 14 cycles as warmup), while recovering the 14 boundary warmup cycles at 2022-11-02..11-15 into contiguous Dev -> net +~716 to +730 eval cycles before subtracting ~7-9 gap-masked cycles.",
+      "scientific_gain": "Nearly doubles total Dev horizon (~1,561+ eval cycles before gap masking), spans bull/crash/tightening regimes and roughly doubles statistical power for R1-R4, R6-R9a.",
+      "cost_and_risk": "R5a (hourly index basis) unavailable for first 24m (must restrict to Spot+Delivery cohort or treat as missing covariate); mixes earlier liquidity/fee era and 9 outage gaps; consumes all remaining historical buffer with zero confirmation left."
+    },
+    {
+      "option_id": "P2_HISTORICAL_OUT_OF_SAMPLE_CONFIRM_CANDIDATE",
+      "name": "Reserve ~702 Early Cycles (Post-14d Warmup, Pre-14d Embargo) as Backwards Confirm Candidate",
+      "dev_eval_delta_cycles": 0,
+      "confirm_delta_cycles": 702,
+      "resulting_dev_eval_cycles": 845,
+      "scientific_gain": "Preserves homogeneous 845-cycle Dev discovery while enabling out-of-sample testing on ~702 unseen-by-code earlier Spot+Delivery cycles.",
+      "cost_and_risk": "WEAKEST epistemic validity for formal Confirmation: (1) backwards-in-time transfer tests newer models on older 2020-2022 microstructure without deribit_index_1h; (2) human hindsight contamination violates true blind confirmation."
+    },
+    {
+      "option_id": "P3_STAGED_HYBRID_DEV_AUX_AND_PROSPECTIVE_BLIND",
+      "name": "RECOMMENDED: Freeze Primary Dev (845) Now + Post-A1 Gated Cohort-Stratified Replication in 2020-11..2022-10; Prospective-Only (>=2026-11-14) Blind Confirm",
+      "dev_eval_delta_cycles_phase1": 0,
+      "replication_aux_cycles_phase2": 730,
+      "prospective_blind_start_min": "2026-11-14T08:00:00+00:00",
+      "scientific_gain": "Separates clean primary discovery on Dev v1 (full Deribit index_1h + Spot + Delivery) from a locked-hypothesis, out-of-sample regime-replication check on Spot+Delivery hypotheses in 2020-11..2022-10, while keeping true Confirmation strictly reserved for prospective future data >= 2026-11-14.",
+      "cost_and_risk": "Primary A0/A1 discovery remains at N_eval=845 (unless GPT-6.2 explicitly chooses P1 upfront to relieve R1 extreme-tail sample scarcity); requires emitting a separate versioned dev-research-ready-v2 snapshot with full 24m bar/cycle quality flags and 14d warmup/embargo checks if released later."
+    }
+  ],
+  "warmup_embargo_and_cleaning_requirements_for_any_release": [
+    "1. Mandatory Q1/Q3 deep quality scan & DATA_QUALITY_FLAGS / CYCLE_QUALITY_FLAGS generation on 2020-11..2022-10 (masking all 9 gap events + any zero-volume halts before any return or label evaluation).",
+    "2. 14-day (14-cycle) causal volatility/horizon warmup at entry boundary (first 14 cycles marked is_warmup_cycle=true, excluded from evaluation).",
+    "3. 14-day embargo before any separate Confirm/Holdout boundary (only skipped if merged contiguously into Dev ending 2025-03-09, where Embargo_1 >= 2025-03-09 remains untouched).",
+    "4. Explicit era_cohort and fee_regime stratification columns (zero-raw-mutation policy preserved; Deribit index_1h-dependent R5a models gated to 2022-11+)."
+  ],
+  "primary_recommendation": {
+    "recommended_option": "P3_STAGED_HYBRID_DEV_AUX_AND_PROSPECTIVE_BLIND",
+    "conditional_alternative": "P1_FULL_EXPANSION_TO_DEV_SPOT_DELIVERY (if and only if GPT-6.2 rules R1 extreme-tail N=15 scarcity outweighs Deribit 1h covariate uniformity for A0/A1).",
+    "release_executed_now": false
+  }
+}

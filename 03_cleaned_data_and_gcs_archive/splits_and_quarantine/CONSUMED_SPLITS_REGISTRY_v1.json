@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "status": "QUARANTINE_ACTIVE",
+  "generated_at_utc": "2026-11-26T16:46:53.609111+00:00",
+  "split_manifest_path": "manifests\\SPLIT_MANIFEST_v1.json",
+  "split_manifest_sha256": "D53065B2008B7AF64F48EA35E6A03566AEA974635147A0542C20DDA56B0B6A19",
+  "unseal_ledger_path": "manifests\\A3_UNSEAL_LEDGER.json",
+  "unseal_ledger_sha256": "1221AF9E40BF0D1543DE58EB1B0B174C0C8AF8DC04E4DDE87E65BE3841A318D7",
+  "settlement_anchor_utc": "08:00:00Z",
+  "min_embargo_cycles": 14,
+  "max_spent_end_utc": "2026-10-31T08:00:00+00:00",
+  "min_prospective_blind_start_utc": "2026-11-14T08:00:00+00:00",
+  "spent_intervals": [
+    {
+      "partition": "Confirm",
+      "status": "USED_HISTORICAL_SPENT",
+      "start_utc": "2025-03-23T08:00:00+00:00",
+      "end_utc": "2026-01-03T08:00:00+00:00",
+      "cycle_count": 286,
+      "unsealed_at_utc": "2026-11-26T15:08:40.150577+00:00",
+      "eval_rows": 411840,
+      "eligible_for_new_blind_confirm": false,
+      "eligible_for_new_blind_holdout": false,
+      "eligible_for_reverse_tuning": false
+    },
+    {
+      "partition": "Holdout",
+      "status": "USED_HISTORICAL_SPENT",
+      "start_utc": "2026-01-17T08:00:00+00:00",
+      "end_utc": "2026-10-31T08:00:00+00:00",
+      "cycle_count": 287,
+      "unsealed_at_utc": "2026-11-26T15:10:32.816778+00:00",
+      "eval_rows": 413280,
+      "eligible_for_new_blind_confirm": false,
+      "eligible_for_new_blind_holdout": false,
+      "eligible_for_reverse_tuning": false
+    }
+  ]
+}

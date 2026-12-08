@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "status": "DEV_ONLY_PACKAGE",
+  "generator_version": "mrd-q-research-ready-v1",
+  "dev_start_utc": "2022-11-01T08:00:00+00:00",
+  "dev_end_utc": "2025-03-09T08:00:00+00:00",
+  "warmup_start_utc": "2022-11-01T08:00:00+00:00",
+  "file_count": 7,
+  "total_bytes": 64834950,
+  "package_root_sha256": "8BE5C4A63708CF6811A862C89E30B6D0824039EEE300C02A0AD90781C3F5436F",
+  "license_note": "Binance Vision CC BY-NC-SA 4.0 + Deribit §2.10; personal non-production research only; no redistribution; early 2020-11..2022-10 and Confirm/Holdout excluded.",
+  "files": [
+    {
+      "relative_path": "spot_1m_dev.parquet",
+      "bytes": 56509862,
+      "sha256": "C8C43533A60A33382E42CA11BD55D428875C156C473BBD1AF22F8661E1C9232B",
+      "min_ts_utc": "2022-11-01T08:01:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00"
+    },
+    {
+      "relative_path": "index_1h_dev.parquet",
+      "bytes": 524089,
+      "sha256": "64B3DE1EE663D817E69E6FF823B1F3FF64A60CBD623636B317361CE65AA39492",
+      "min_ts_utc": "2022-11-01T09:00:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00"
+    },
+    {
+      "relative_path": "delivery_dev.parquet",
+      "bytes": 9088,
+      "sha256": "86391A24A32C4AFC99E2BD5D17B44D8698ACC6F363AE61E9D3E825732D051CD7",
+      "min_ts_utc": "2022-11-02T08:00:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00"
+    },
+    {
+      "relative_path": "twap_dev.parquet",
+      "bytes": 30431,
+      "sha256": "F88E84F093CF1C933A37D855908AD8A75C945DE857FAB7A64741D2158EA5D8A9",
+      "min_ts_utc": "2022-12-01T07:31:00+00:00",
+      "max_ts_utc": "2025-03-01T08:00:00+00:00"
+    },
+    {
+      "relative_path": "index_1m_proxy_dev.parquet",
+      "bytes": 159506,
+      "sha256": "DC7A82491FBCA809707B3F74C8C7D832578F387E3E3BE5F500927B1013BC5FA0",
+      "min_ts_utc": "2024-03-01T08:01:00+00:00",
+      "max_ts_utc": "2024-03-05T08:00:00+00:00"
+    },
+    {
+      "relative_path": "DATA_QUALITY_FLAGS.parquet",
+      "bytes": 7582476,
+      "sha256": "C8249BADF28B295898EF52C45293EC57CAB5E63C3E7AF75003199C440DD6A8CA",
+      "min_ts_utc": "2022-11-01T08:01:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00"
+    },
+    {
+      "relative_path": "CYCLE_QUALITY_FLAGS.parquet",
+      "bytes": 19498,
+      "sha256": "D8C25DC265879A2CA44C5B428ED88AD46B53181E7CE187ED7CD5B42094BEF81F",
+      "min_ts_utc": "2022-11-02T08:00:00+00:00",
+      "max_ts_utc": "2025-03-09T08:00:00+00:00"
+    }
+  ],
+  "parent_dev_snapshot_root_sha256": "408ECCE01C1D1D9433232D2B24EE621684C15490BDF2B138D3E441AB1D75F556",
+  "raw_values_mutated": 0,
+  "cleaning_policy": "IMMUTABLE_RAW_PLUS_CAUSAL_FLAGS_NO_INTERPOLATION_NO_WINSORIZATION"
+}

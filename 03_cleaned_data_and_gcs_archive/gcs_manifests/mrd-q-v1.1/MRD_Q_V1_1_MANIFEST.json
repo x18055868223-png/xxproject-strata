@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "version": "mrd-q-v1.1",
+  "generated_at_utc": "2026-12-01T11:04:30.765568+00:00",
+  "status": "MRD_Q_READY_FOR_GPT62_REVIEW",
+  "DISCOVERY_ELIGIBLE": false,
+  "CONFIRMATION_ELIGIBLE": false,
+  "gcs_prefix": "gs://xxproject/manifests/mrd-q-v1.1/",
+  "parent_immutable_snapshots": {
+    "dev_mrd_v1": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/",
+    "dev_research_ready_v1": "gs://xxproject-dev-6c995ebf83/snapshots/dev-research-ready-v1/",
+    "mrd_q_v1": "gs://xxproject/manifests/mrd-q-v1/"
+  },
+  "acceptance_bundle": {
+    "path": "outputs/mrd_q/MRD_Q_GPT62_ACCEPTANCE_BUNDLE.zip",
+    "bytes": 86109,
+    "sha256": "86B81BF7256773906CBF6A3F65B785C56F863E88206207BAA3A7EDE61C56B0FF",
+    "member_count": 25
+  },
+  "files": [
+    {
+      "path": "outputs/mrd_q/MRD_Q_CLOSEOUT_REPORT.md",
+      "bytes": 9972,
+      "sha256": "85C90559A231B79246627AC2CF33083A8FB821471E2338EA1B3BDB6E0A859177"
+    },
+    {
+      "path": "outputs/mrd_q/MRD_Q_CLOSEOUT_AUDIT.json",
+      "bytes": 31407,
+      "sha256": "88D64DF2D0DE88912E258F3AE545BF97CBEE06E3D893C55A2266E7DCA6BBCA2C"
+    },
+    {
+      "path": "outputs/mrd_q/EARLY_24M_EXPOSURE_AND_PARTITION_STUDY.md",
+      "bytes": 6594,
+      "sha256": "24AC9F88E58BD5425B107337DE93EAAF7BE2F00ED6A467ADC1CE69ACAE48687E"
+    },
+    {
+      "path": "outputs/mrd_q/EARLY_24M_EXPOSURE_AND_PARTITION_STUDY.json",
+      "bytes": 9786,
+      "sha256": "C25263D4685CF698DA30F40C76547AAB7E24F805ACE203D5053D3C4F11EBD0E7"
+    },
+    {
+      "path": "outputs/mrd_q/DATA_CLEANING_DECISIONS.md",
+      "bytes": 8407,
+      "sha256": "A70B932ED07B88DD9A81B6FACB5F139838F8215DADF7E3FE4A6E3C5C2A74DDA9"
+    },
+    {
+      "path": "outputs/mrd_q/MRD_Q_RECEIPT.md",
+      "bytes": 6958,
+      "sha256": "AE6CD5898EF5675C3EA3F126FE607F83186FE3FFA4EAE1D81F115E1574CE78F8"
+    },
+    {
+      "path": "outputs/mrd_q/DATA_DEEP_QUALITY_AUDIT.json",
+      "bytes": 11746,
+      "sha256": "56A8E8182A793D5B50730D4E668E796FBE002632B9BFA738BA226550A44D8AA9"
+    },
+    {
+      "path": "outputs/mrd_q/DATA_CLEANING_DIFF_REPORT.json",
+      "bytes": 3584,
+      "sha256": "83E51F7574D0AD83B5474EDE303B03070F9ECD80B26A431F4AAF8804C361F228"
+    },
+    {
+      "path": "outputs/mrd_q/RESEARCH_SUPPORT_MATRIX.json",
+      "bytes": 11057,
+      "sha256": "1D88716936A1900F110358A3235539D1BD9A6E2754D105F5DD0DC798192140A4"
+    },
+    {
+      "path": "outputs/mrd_q/CAUSAL_PREPROCESSING_CONTRACT.md",
+      "bytes": 3187,
+      "sha256": "1C02123752AA3F2C8131215CAD25B93E6C1377284252AD2F63223AD846367EB4"
+    },
+    {
+      "path": "outputs/mrd_q/RESEARCH_READY_MANIFEST.json",
+      "bytes": 7766,
+      "sha256": "E3DC95763DCEFD155AC3577CF57218307D3B6942E8AC4ADA3D37AABFB856EF39"
+    },
+    {
+      "path": "outputs/mrd_v1/partition_manifest.json",
+      "bytes": 3314,
+      "sha256": "87A88AE4840CEA70136A7671C42ADAAD36608031A5FBA3463965B52341011503"
+    },
+    {
+      "path": "src/factor_lab/prep/anchor.py",
+      "bytes": 11253,
+      "sha256": "188831AE5548641474BA3EE2317242460FE0FB590D6ED99805BDFE68481BE242"
+    },
+    {
+      "path": "src/factor_lab/prep/labels.py",
+      "bytes": 10973,
+      "sha256": "CBD3F7840125E000EAE906F10FA700067FF2FCE8B526915783A4EA792304C257"
+    },
+    {
+      "path": "scripts/mrd_q/q1_deep_audit.py",
+      "bytes": 18677,
+      "sha256": "C534F6AB670EB63741F679D84E979816E778D63816516DEC518B35ABC7E94284"
+    },
+    {
+      "path": "scripts/mrd_q/q3_build_research_ready.py",
+      "bytes": 16132,
+      "sha256": "9527EFE9261587483F69CACC9EAB4F2697A3C4E4632AFBB72B32F83EC4ACDCC3"
+    },
+    {
+      "path": "scripts/mrd_q/q4_support_matrix.py",
+      "bytes": 14714,
+      "sha256": "01D6F6306F8B994640D8EB809FBBCF22A60A6C7A61BF8A8176633C49BD86B1F3"
+    },
+    {
+      "path": "scripts/mrd_q/q5_causal_pipeline.py",
+      "bytes": 6077,
+      "sha256": "CBDEC00FB83772D878A5E867E5E4099F247024B22D341583A5FA74DF053879F0"
+    },
+    {
+      "path": "scripts/mrd_q/test_q5_causal_leakage.py",
+      "bytes": 8625,
+      "sha256": "0151B59A857B635844500DA4C7B30A6D2B89C2EF0481EE38CAE029B624F85DE6"
+    },
+    {
+      "path": "scripts/mrd_q/q6_finalize_mrd_q.py",
+      "bytes": 7583,
+      "sha256": "9159D4B35523376B10C23D3B623A5EBB79A9F95B9EA752A874578AB5EE19FC4E"
+    },
+    {
+      "path": "scripts/mrd_q/q7_closeout_audit.py",
+      "bytes": 21707,
+      "sha256": "C163D1208BF30D9CDA487A7F07BB1FED5843E861332886F831ADCB42EB82833D"
+    },
+    {
+      "path": "scripts/mrd_q/q7_early_24m_study.py",
+      "bytes": 12388,
+      "sha256": "FD73FEBEF2BAF43848BAC5FC355EEA0BD5A906ECA72DAFD59DA8C7E6463928FE"
+    },
+    {
+      "path": "scripts/mrd_q/test_q7_closeout_guards.py",
+      "bytes": 5001,
+      "sha256": "CBC727AADB2EDEABBBEC7C913C4C076BDF71F1CE86F11C2278ECDFDE1C7CE841"
+    },
+    {
+      "path": "scripts/mrd_q/q8_pack_acceptance_bundle.py",
+      "bytes": 5292,
+      "sha256": "877268F7EB786312924FF6497746C2AEC435892FB78401E797CF4BE907B828BF"
+    }
+  ]
+}

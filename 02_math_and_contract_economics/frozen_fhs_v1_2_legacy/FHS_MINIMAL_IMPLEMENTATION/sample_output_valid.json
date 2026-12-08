@@ -1,0 +1,101 @@
+{
+  "contract_version": "fhs_historical_liability_prior@1.1.0",
+  "distribution_method": "FHS_14D_CENTERED_DERIBIT_INDEX_R16",
+  "player_facing_prior": {
+    "quality_status": "VALID",
+    "blocks_player_decision": false,
+    "as_of_utc": "2026-12-03T16:00:00Z",
+    "expiry_utc": "2026-12-04T08:00:00Z",
+    "horizon_hours": 16.0,
+    "standard_qty_btc": 0.1,
+    "distribution_version": "fhs_pool_deribit_r16_ext1478@1.2.0",
+    "put": {
+      "short_strike_usd": 59000.0,
+      "long_strike_usd": 57000.0,
+      "width_usd": 2000.0,
+      "short_instrument": "BTC-4DEC26-59000-P",
+      "long_instrument": "BTC-4DEC26-57000-P",
+      "payout_frequency": 0.11705006765899864,
+      "conditional_mean_liability_btc": 0.001170420049890878,
+      "expected_liability_btc": 0.00013699774602917586,
+      "display_rounded": {
+        "payout_frequency_pct": 11.7,
+        "conditional_mean_liability_ubtc": 1170,
+        "expected_liability_ubtc": 140
+      }
+    },
+    "call": {
+      "short_strike_usd": 61000.0,
+      "long_strike_usd": 63000.0,
+      "width_usd": 2000.0,
+      "short_instrument": "BTC-4DEC26-61000-C",
+      "long_instrument": "BTC-4DEC26-63000-C",
+      "payout_frequency": 0.11028416779431664,
+      "conditional_mean_liability_btc": 0.0011522721162239573,
+      "expected_liability_btc": 0.00012707737141035523,
+      "display_rounded": {
+        "payout_frequency_pct": 11.0,
+        "conditional_mean_liability_ubtc": 1150,
+        "expected_liability_ubtc": 130
+      }
+    },
+    "epistemic_statement": "基于波动率过滤的历史经验分布及当前候选的精确逆向责任映射。未经牌手选边筛选，仅描述到期赔付责任，不包含对当期局部结构的独立预测、市场补偿及主动退出效果。"
+  },
+  "audit_diagnostics": {
+    "quality_status": "VALID",
+    "unavailable_reasons": [],
+    "limited_reasons": [],
+    "input_sha256": "4BFBC2026147C1D68FE91E5E25C62748F1435C58720C861171864F690867216B",
+    "data_source_tag": "DERIBIT_BTC_USD_INDEX",
+    "horizon_vol_scaling_mode": "FIXED_16H_CONSERVATIVE",
+    "sigma_14d_24h": 0.022,
+    "sig16_rel": 0.01796292478040997,
+    "rv_1d_to_sigma_14d_ratio": 0.9545,
+    "z_pool_mean_removed": 0.034414,
+    "pool_contract": {
+      "pool_id": "deribit_btc_usd_r16_ext_1478",
+      "pool_version": "fhs_pool_deribit_r16_ext1478@1.2.0",
+      "source_tag": "dev-research-ready-v1+deribit_public_api:index_1h+official_delivery",
+      "horizon_tag": "daily_r16_16h",
+      "causality_mode": "LIVE_ONLINE_ASOF",
+      "pool_cutoff_utc": "2026-12-02T08:00:00Z",
+      "pool_max_label_available_utc": "2026-12-02T08:00:00Z",
+      "pool_age_days": 1.33,
+      "pool_sha256": "99826A2014F1D3022EE3761905BEF0FE60E0E34299C5415EAA53EE7CE4332428",
+      "n_samples": 1478,
+      "neff_residuals": 1171.5,
+      "lrv_ratio_residuals": 1.262
+    },
+    "put": {
+      "payout_count": 173,
+      "pool_n": 1478,
+      "neff_payout_indicator": 1388.4,
+      "lrv_ratio_payout": 1.065,
+      "payout_frequency_se_iid": 0.008362,
+      "payout_frequency_se_hac": 0.008628,
+      "zero_payout_cp95_upper_bound_neff": null,
+      "top1_liability_share": 0.0185,
+      "top3_liability_share": 0.0547,
+      "z_distance_16h_log": 0.9357,
+      "put_unbounded_below_long_strike_note": true,
+      "call_exact_max_liability_btc": null,
+      "side_limited_reasons": []
+    },
+    "call": {
+      "payout_count": 163,
+      "pool_n": 1478,
+      "neff_payout_indicator": 1436.0,
+      "lrv_ratio_payout": 1.029,
+      "payout_frequency_se_iid": 0.008148,
+      "payout_frequency_se_hac": 0.008266,
+      "zero_payout_cp95_upper_bound_neff": null,
+      "top1_liability_share": 0.0169,
+      "top3_liability_share": 0.0506,
+      "z_distance_16h_log": 0.9202,
+      "put_unbounded_below_long_strike_note": false,
+      "call_exact_max_liability_btc": 0.0031746,
+      "side_limited_reasons": []
+    },
+    "compute_latency_us": 987.1
+  }
+}

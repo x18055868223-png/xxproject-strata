@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "dev-mrd-v1",
+  "generated_at_utc": "2026-12-01T09:03:58.857351+00:00",
+  "bucket": "gs://xxproject-dev-6c995ebf83",
+  "dev_bounds_utc": [
+    "2022-11-01T08:00:00+00:00",
+    "2025-03-09T08:00:00+00:00"
+  ],
+  "eval_cycles": 845,
+  "warmup_cycles": 14,
+  "total_dev_cycles": 859,
+  "local_package_root_sha256": "408ECCE01C1D1D9433232D2B24EE621684C15490BDF2B138D3E441AB1D75F556",
+  "row_counts": {
+    "spot_1m_dev.parquet": 1236880,
+    "index_1h_dev.parquet": 20616,
+    "delivery_dev.parquet": 859,
+    "twap_dev.parquet": 836,
+    "index_1m_proxy_dev.parquet": 5657
+  },
+  "excluded_partitions": [
+    "Early_Archive_24m (2020-11..2022-10)",
+    "Embargo_1",
+    "Confirm",
+    "Embargo_2",
+    "Holdout"
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "file_count": 5,
+    "total_bytes": 57232976,
+    "dev_bounds": [
+      "2022-11-01T08:00:00+00:00",
+      "2025-03-09T08:00:00+00:00"
+    ],
+    "extra_parquet": []
+  },
+  "dev_snapshot_objects": [
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/delivery_dev.parquet#1796114482948197",
+      "name": "snapshots/dev-mrd-v1/delivery_dev.parquet",
+      "bytes": 9088,
+      "generation": "1796114482948197",
+      "md5_hex": "C1276821AC1C6A3683863A07070C0C0A",
+      "crc32c": "V/dN8w==",
+      "updated": "2026-12-01T08:41:22.957000+00:00",
+      "sha256": "86391A24A32C4AFC99E2BD5D17B44D8698ACC6F363AE61E9D3E825732D051CD7"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/index_1h_dev.parquet#1796114562935208",
+      "name": "snapshots/dev-mrd-v1/index_1h_dev.parquet",
+      "bytes": 524089,
+      "generation": "1796114562935208",
+      "md5_hex": "3C56643A02A698835E98EC982B37E49D",
+      "crc32c": "g0yXDw==",
+      "updated": "2026-12-01T08:42:42.944000+00:00",
+      "sha256": "64B3DE1EE663D817E69E6FF823B1F3FF64A60CBD623636B317361CE65AA39492"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/index_1m_proxy_dev.parquet#1796114494529540",
+      "name": "snapshots/dev-mrd-v1/index_1m_proxy_dev.parquet",
+      "bytes": 159506,
+      "generation": "1796114494529540",
+      "md5_hex": "EAB4FB43F3E8C27231326264C795B68B",
+      "crc32c": "+PiYWg==",
+      "updated": "2026-12-01T08:41:34.539000+00:00",
+      "sha256": "DC7A82491FBCA809707B3F74C8C7D832578F387E3E3BE5F500927B1013BC5FA0"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/manifest.json#1796114484964963",
+      "name": "snapshots/dev-mrd-v1/manifest.json",
+      "bytes": 2536,
+      "generation": "1796114484964963",
+      "md5_hex": "4F1135C02B0D0155FE7059300CDCCB19",
+      "crc32c": "4H5jig==",
+      "updated": "2026-12-01T08:41:24.972000+00:00",
+      "sha256": "3FF64C6AF4F883DE2983203D3EB0C731E07C4E88BAEA84D6BC6D79DEBA165F8D"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/spot_1m_dev.parquet#1796115030174875",
+      "name": "snapshots/dev-mrd-v1/spot_1m_dev.parquet",
+      "bytes": 56509862,
+      "generation": "1796115030174875",
+      "md5_hex": "30B3AE63D563273E5F0A3D9325A4A64C",
+      "crc32c": "TwDDBw==",
+      "updated": "2026-12-01T08:50:30.186000+00:00",
+      "sha256": "C8C43533A60A33382E42CA11BD55D428875C156C473BBD1AF22F8661E1C9232B"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/dev-mrd-v1/twap_dev.parquet#1796114502824363",
+      "name": "snapshots/dev-mrd-v1/twap_dev.parquet",
+      "bytes": 30431,
+      "generation": "1796114502824363",
+      "md5_hex": "5E2ED1F9F13CB62A95473742E710FDA3",
+      "crc32c": "L+GGIw==",
+      "updated": "2026-12-01T08:41:42.835000+00:00",
+      "sha256": "F88E84F093CF1C933A37D855908AD8A75C945DE857FAB7A64741D2158EA5D8A9"
+    }
+  ],
+  "synthetic_canary_objects": [
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/synth-canary-20261201/manifest.json#1796115046869637",
+      "name": "snapshots/synth-canary-20261201/manifest.json",
+      "bytes": 165,
+      "generation": "1796115046869637",
+      "md5_hex": "ADC9CA3EDD7126D34F0F919FFFC738F1",
+      "crc32c": "Jlnn+Q==",
+      "updated": "2026-12-01T08:50:46.875000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/synth-canary-20261201/mrd_colab_bundle.zip#1796115044748087",
+      "name": "snapshots/synth-canary-20261201/mrd_colab_bundle.zip",
+      "bytes": 44269,
+      "generation": "1796115044748087",
+      "md5_hex": "F1AC3E08411AAD6A523443A8C350C744",
+      "crc32c": "tx0haw==",
+      "updated": "2026-12-01T08:50:44.755000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-dev-6c995ebf83/snapshots/synth-canary-20261201/synth_dev_canary.parquet#1796115046819066",
+      "name": "snapshots/synth-canary-20261201/synth_dev_canary.parquet",
+      "bytes": 5769,
+      "generation": "1796115046819066",
+      "md5_hex": "AE08D9A1F89ADBB623414B9E20A083B2",
+      "crc32c": "mgVBYA==",
+      "updated": "2026-12-01T08:50:46.825000+00:00"
+    }
+  ],
+  "runs_bucket_canary_objects": [
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/canary_checkpoint.json#1796115495191120",
+      "name": "runs/synth-canary-20261201/canary_checkpoint.json",
+      "bytes": 274,
+      "generation": "1796115495191120",
+      "md5_hex": "EEB2FBDF51FC0CB8B7E36AE31B78F94B",
+      "crc32c": "PTIajQ==",
+      "updated": "2026-12-01T08:58:15.207000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/clean_smoke/advanced_checkpoint.json#1796115495190633",
+      "name": "runs/synth-canary-20261201/clean_smoke/advanced_checkpoint.json",
+      "bytes": 5523,
+      "generation": "1796115495190633",
+      "md5_hex": "7E3F5C114B32654BBA76CF7616CA736E",
+      "crc32c": "OlLc8w==",
+      "updated": "2026-12-01T08:58:15.206000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/clean_smoke/advanced_colab_results.json#1796115495228738",
+      "name": "runs/synth-canary-20261201/clean_smoke/advanced_colab_results.json",
+      "bytes": 5413,
+      "generation": "1796115495228738",
+      "md5_hex": "F87D04498D76C9E64F564C1287731473",
+      "crc32c": "NtfajA==",
+      "updated": "2026-12-01T08:58:15.236000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/colab_cli_post.txt#1796115495259122",
+      "name": "runs/synth-canary-20261201/colab_cli_post.txt",
+      "bytes": 165,
+      "generation": "1796115495259122",
+      "md5_hex": "6E8215A224FC06ED4269ABB1DFA6EB8B",
+      "crc32c": "v15RWw==",
+      "updated": "2026-12-01T08:58:15.267000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/colab_cli_pre.txt#1796115495433364",
+      "name": "runs/synth-canary-20261201/colab_cli_pre.txt",
+      "bytes": 164,
+      "generation": "1796115495433364",
+      "md5_hex": "852E8A80DB5B72F9E24541876140B8DC",
+      "crc32c": "xldt/A==",
+      "updated": "2026-12-01T08:58:15.441000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/colab_env_probe.json#1796115495576622",
+      "name": "runs/synth-canary-20261201/colab_env_probe.json",
+      "bytes": 1418,
+      "generation": "1796115495576622",
+      "md5_hex": "3256FA4313395034E444E687257BF868",
+      "crc32c": "o0pTRQ==",
+      "updated": "2026-12-01T08:58:15.584000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/colab_session_create.txt#1796115495382454",
+      "name": "runs/synth-canary-20261201/colab_session_create.txt",
+      "bytes": 69,
+      "generation": "1796115495382454",
+      "md5_hex": "09873DAEB480656E853948878CD08DDD",
+      "crc32c": "wKWjcg==",
+      "updated": "2026-12-01T08:58:15.389000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/colab_stage1.log#1796115495264219",
+      "name": "runs/synth-canary-20261201/colab_stage1.log",
+      "bytes": 64,
+      "generation": "1796115495264219",
+      "md5_hex": "684DBF4F240E3BBC3E41D87BD9B73D6C",
+      "crc32c": "DNcMdA==",
+      "updated": "2026-12-01T08:58:15.272000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/colab_stage2.log#1796115495215461",
+      "name": "runs/synth-canary-20261201/colab_stage2.log",
+      "bytes": 2,
+      "generation": "1796115495215461",
+      "md5_hex": "897316929176464EBC9AD085F31E7284",
+      "crc32c": "2s1NaQ==",
+      "updated": "2026-12-01T08:58:15.222000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/d3_canary_result.json#1796115495639709",
+      "name": "runs/synth-canary-20261201/d3_canary_result.json",
+      "bytes": 1238,
+      "generation": "1796115495639709",
+      "md5_hex": "298DABE524FC6A392043087A28FEA3CD",
+      "crc32c": "mWbMOg==",
+      "updated": "2026-12-01T08:58:15.645000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/input_sha256.txt#1796115495269853",
+      "name": "runs/synth-canary-20261201/input_sha256.txt",
+      "bytes": 303,
+      "generation": "1796115495269853",
+      "md5_hex": "BBF210440292CC667FFAA818FA37F2A0",
+      "crc32c": "23hKDQ==",
+      "updated": "2026-12-01T08:58:15.279000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/output_sha256.txt#1796115495258778",
+      "name": "runs/synth-canary-20261201/output_sha256.txt",
+      "bytes": 865,
+      "generation": "1796115495258778",
+      "md5_hex": "62F90339666FF10F57F70B265C7FA086",
+      "crc32c": "hxbIlw==",
+      "updated": "2026-12-01T08:58:15.265000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/pyoperon_s3_real.json#1796115495498931",
+      "name": "runs/synth-canary-20261201/pyoperon_s3_real.json",
+      "bytes": 333,
+      "generation": "1796115495498931",
+      "md5_hex": "ACB1395B79F96D1A53811DA53B6A3000",
+      "crc32c": "yYyOPQ==",
+      "updated": "2026-12-01T08:58:15.505000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/pytest_advanced_linux.log#1796115496454959",
+      "name": "runs/synth-canary-20261201/pytest_advanced_linux.log",
+      "bytes": 3329,
+      "generation": "1796115496454959",
+      "md5_hex": "B81B3A5314AFDE894876B094CCACF723",
+      "crc32c": "h1K3Ww==",
+      "updated": "2026-12-01T08:58:16.460000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/stage1_summary.json#1796115495260105",
+      "name": "runs/synth-canary-20261201/stage1_summary.json",
+      "bytes": 847,
+      "generation": "1796115495260105",
+      "md5_hex": "A221C3CDD5DAD15764064A669C4CC42D",
+      "crc32c": "+jgOIA==",
+      "updated": "2026-12-01T08:58:15.267000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/torch_template_gpu.json#1796115495402750",
+      "name": "runs/synth-canary-20261201/torch_template_gpu.json",
+      "bytes": 355,
+      "generation": "1796115495402750",
+      "md5_hex": "A5DA95E02AE892BCE9C1C07386B9F8B9",
+      "crc32c": "lyzCaA==",
+      "updated": "2026-12-01T08:58:15.409000+00:00"
+    },
+    {
+      "uri": "gs://xxproject-runs-6c995ebf83/runs/synth-canary-20261201/wall_seconds.txt#1796115495247549",
+      "name": "runs/synth-canary-20261201/wall_seconds.txt",
+      "bytes": 17,
+      "generation": "1796115495247549",
+      "md5_hex": "58A1332D5F410597AAE8A851A5AA52D5",
+      "crc32c": "4COhnQ==",
+      "updated": "2026-12-01T08:58:15.254000+00:00"
+    }
+  ]
+}

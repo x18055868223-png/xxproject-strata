@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "status": "FROZEN_MRD_V1_PARTITION_MANIFEST",
+  "generated_at_utc": "2026-12-01T08:40:00Z",
+  "authoritative_sources": {
+    "SPLIT_MANIFEST_v1.json": {
+      "path": "manifests/SPLIT_MANIFEST_v1.json",
+      "sha256": "D53065B2008B7AF64F48EA35E6A03566AEA974635147A0542C20DDA56B0B6A19"
+    },
+    "CONSUMED_SPLITS_REGISTRY_v1.json": {
+      "path": "manifests/CONSUMED_SPLITS_REGISTRY_v1.json",
+      "sha256": "81DF65149ED18C134B439846604BF89DC6CFDE95A08E6E4292EC8028D6C88265"
+    },
+    "A1_PROTOCOL_FREEZE_v1.json": {
+      "path": "manifests/A1_PROTOCOL_FREEZE_v1.json",
+      "sha256": "116AD517CD1F8DE8FA9F4B83B3032D858177618B4D781EE656F2F7748C2DD0F8"
+    },
+    "RAW_MANIFEST_v1.json": {
+      "path": "manifests/RAW_MANIFEST_v1.json",
+      "sha256": "491B7E50B23B69B085C76595F14EDE6451A0CBEBBBD343E0334F27075778DFF3"
+    }
+  },
+  "settlement_anchor_utc": "08:00:00Z",
+  "timestamp_interval_equivalence": {
+    "rule": "available_ts_utc = open_time_utc + 60s (bar close availability)",
+    "open_time_interval": "[T_{d-1}, T_d)",
+    "available_ts_interval": "(T_{d-1}, T_d]",
+    "note": "Exact mathematical equivalence for 1m bars; 08:01 available_ts belongs to next cycle and must never backfill 08:00."
+  },
+  "target_archive_window_utc": [
+    "2020-11-01T00:00:00+00:00",
+    "2026-11-01T00:00:00+00:00"
+  ],
+  "partitions": {
+    "Early_Archive_24m": {
+      "range_utc": ["2020-11-01T00:00:00+00:00", "2022-11-01T00:00:00+00:00"],
+      "status": "CUSTODY_ARCHIVE_ONLY_PENDING_EXPOSURE_AUDIT",
+      "dev_eligible": false,
+      "blind_eligible": false,
+      "note": "Explicitly excluded from Dev snapshot until exposure audit and GPT-6.2 partition ruling."
+    },
+    "Dev": {
+      "start_utc": "2022-11-01T08:00:00+00:00",
+      "end_utc": "2025-03-09T08:00:00+00:00",
+      "cycle_count": 859,
+      "causal_warmup_cycles": 14,
+      "eval_cycles": 845,
+      "first_cycle_id": "2022-11-02",
+      "last_cycle_id": "2025-03-09",
+      "status": "FROZEN_DEV_ELIGIBLE",
+      "dev_eligible": true
+    },
+    "Embargo_1": {
+      "start_utc": "2025-03-09T08:00:00+00:00",
+      "end_utc": "2025-03-23T08:00:00+00:00",
+      "cycle_count": 14,
+      "status": "QUARANTINED_EMBARGO",
+      "dev_eligible": false
+    },
+    "Confirm": {
+      "start_utc": "2025-03-23T08:00:00+00:00",
+      "end_utc": "2026-01-03T08:00:00+00:00",
+      "cycle_count": 286,
+      "first_cycle_id": "2025-03-24",
+      "last_cycle_id": "2026-01-03",
+      "status": "USED_HISTORICAL_SPENT",
+      "eligible_for_new_blind_confirm": false,
+      "dev_eligible": false
+    },
+    "Embargo_2": {
+      "start_utc": "2026-01-03T08:00:00+00:00",
+      "end_utc": "2026-01-17T08:00:00+00:00",
+      "cycle_count": 14,
+      "status": "QUARANTINED_EMBARGO",
+      "dev_eligible": false
+    },
+    "Holdout": {
+      "start_utc": "2026-01-17T08:00:00+00:00",
+      "end_utc": "2026-10-31T08:00:00+00:00",
+      "cycle_count": 287,
+      "first_cycle_id": "2026-01-18",
+      "last_cycle_id": "2026-10-31",
+      "status": "USED_HISTORICAL_SPENT",
+      "eligible_for_new_blind_holdout": false,
+      "dev_eligible": false
+    },
+    "Prospective_Blind_Min_Start": {
+      "min_prospective_blind_start_utc": "2026-11-14T08:00:00+00:00",
+      "status": "FUTURE_UNSEEN_NOT_IN_ARCHIVE"
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-01T09:36:00.270201+00:00",
+  "discovery_eligible": false,
+  "confirmation_eligible": false,
+  "dev_summary": {
+    "total_eval_cycles": 845,
+    "strict_eval_cycles": 844,
+    "post_zero_fee_eval_cycles": 717,
+    "high_basis_stress_cycles_gt_25bps": 13,
+    "neff_24h_return": 818.4,
+    "neff_24h_abs_return": 521.7
+  },
+  "families": {
+    "R1": {
+      "name": "distribution_tail",
+      "required_vars": [
+        "spot_1m OHLC",
+        "08:00 UTC cycle anchor",
+        "causal volatility"
+      ],
+      "observed_vars": [
+        "1,236,880 spot 1m bars (14 warmup + 845 eval)",
+        "859 delivery anchors"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "neff_cycle_ret": 818.4,
+        "neff_abs_ret": 521.7
+      },
+      "tail_support": {
+        "cycle_24h_gt_2sd": 48,
+        "cycle_24h_gt_3sd": 15,
+        "1m_moves_flagged_zmad_gt10_or_2pct": 8067,
+        "1m_moves_gt_2pct": 22
+      },
+      "identification_bounds": "Extreme tail (3sd+, N~15 cycles) has wide finite-sample uncertainty; M0 USDT quote.",
+      "support_verdict": "SUFFICIENT_BODY_LIMITED_EXTREME_TAIL"
+    },
+    "R2": {
+      "name": "calendar_timezone",
+      "required_vars": [
+        "UTC timestamps",
+        "IANA DST sessions",
+        "weekend flag"
+      ],
+      "observed_vars": [
+        "1,236,880 UTC bars (0 missing DST transitions)",
+        "242 weekend / 603 weekday eval cycles"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "weekend_cycles": 242,
+        "weekday_cycles": 603
+      },
+      "tail_support": {
+        "dst_transitions_covered": 4
+      },
+      "identification_bounds": "2.35 years covers ~2.3 annual seasonal cycles only; calendar subgroups sparser in 3sd tail.",
+      "support_verdict": "SUFFICIENT"
+    },
+    "R3": {
+      "name": "shock_response",
+      "required_vars": [
+        "1m/1h spot returns",
+        "event clock",
+        "post-shock path"
+      ],
+      "observed_vars": [
+        "20278 hourly bars",
+        "195 1h shocks >2%",
+        "52 1h shocks >3%"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "shocks_1h_gt_2pct": 195,
+        "shocks_1h_gt_3pct": 52
+      },
+      "tail_support": {
+        "note": "Overlapping 24h responses require cluster/HAC; S5 HAC uncertified"
+      },
+      "identification_bounds": "Fixed-window association only; no simultaneous bands; >3% 1h shocks relatively rare.",
+      "support_verdict": "LIMITED_SUPPORT"
+    },
+    "R4": {
+      "name": "reversion_continuation",
+      "required_vars": [
+        "causal 1m/1h returns",
+        "conditioning states",
+        "forward horizons"
+      ],
+      "observed_vars": [
+        "1,216,720 eval 1m bars (valid_for_1m_return=1,216,646 after halt mask)"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "neff_cycle_ret": 818.4
+      },
+      "tail_support": {
+        "high_vol_cycles": 48
+      },
+      "identification_bounds": "No perp/funding P1 covariates (skipped §27.1(i)); spot-only conditioning.",
+      "support_verdict": "SUFFICIENT"
+    },
+    "R5a": {
+      "name": "path_risk_spot",
+      "required_vars": [
+        "1m OHLC path",
+        "causal virtual boundary",
+        "missing/halt mask"
+      ],
+      "observed_vars": [
+        "844/845 strict eval cycles (1 halt cycle 2023-03-25 marked UNKNOWN)"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "neff_abs_ret": 521.7
+      },
+      "tail_support": {
+        "virtual_1sd_touch_cycles": 236,
+        "virtual_1sd_close_breach_cycles": 222,
+        "basis_stress_cycles_gt_25bps": 13
+      },
+      "identification_bounds": "Intrabar double-touch order UNKNOWN; M0 USDT proxy vs Deribit USD index (p95 14.07 bps, max 161.52 bps); NOT option strike.",
+      "support_verdict": "LIMITED_SUPPORT_PARTIAL_ID"
+    },
+    "R5b": {
+      "name": "path_risk_official_index",
+      "required_vars": [
+        "continuous 1m/4s official Deribit index"
+      ],
+      "observed_vars": [
+        "Only 1h (20,616 rows) and 4-day trade-triggered proxy (5,657 rows, 103 missing mins)"
+      ],
+      "window": "2024-03-01..2024-03-05 (4d proxy only)",
+      "valid_eval_cycles": 4,
+      "effective_sample_size": {
+        "eval_cycles": 4
+      },
+      "tail_support": {},
+      "identification_bounds": "Continuous official index path unobservable without paid/restricted data.",
+      "support_verdict": "UNIDENTIFIABLE_SUSPENDED"
+    },
+    "R6": {
+      "name": "taker_flow",
+      "required_vars": [
+        "volume",
+        "taker_buy_base/quote",
+        "fee_regime flag"
+      ],
+      "observed_vars": [
+        "1,236,808 valid_for_tfi bars (72 zero-volume halt bars excluded)",
+        "717/845 post-zero-fee cycles"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "pre_fee_cycles": 128,
+        "post_fee_cycles": 717
+      },
+      "tail_support": {
+        "tfi_std_pre_fee": 0.14659,
+        "tfi_std_post_2023_09": 0.43748
+      },
+      "identification_bounds": "Major 2023-03-22 zero-fee break (8.7x volume drop); pre-2023-03-22 flow non-comparable in raw units; algebraic Buy+Sell=Total only.",
+      "support_verdict": "LIMITED_SUPPORT_REGIME_SPLIT_REQUIRED"
+    },
+    "R7": {
+      "name": "state_cross_scale",
+      "required_vars": [
+        "1m/1h/24h spot volatility & volume",
+        "optional DVOL/perp"
+      ],
+      "observed_vars": [
+        "spot 1m + Deribit 1h index (20,616h); DVOL/perp skipped under §27.1(i)"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "neff_abs_ret": 521.7
+      },
+      "tail_support": {},
+      "identification_bounds": "Ex-post changepoints cannot be used causally without rolling/fold estimation; missing DVOL limits implied-vol state.",
+      "support_verdict": "LIMITED_SUPPORT"
+    },
+    "R8": {
+      "name": "unknown_discovery",
+      "required_vars": [
+        "isolated Dev folds",
+        "EMM/SR/Torch templates",
+        "full-pipeline null"
+      ],
+      "observed_vars": [
+        "All 844 strict Dev cycles + causal quality flags"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "neff_ret": 818.4,
+        "neff_abs_ret": 521.7
+      },
+      "tail_support": {
+        "note": "Subgroup support must be verified per candidate (>=20 exposed, common strata)"
+      },
+      "identification_bounds": "High multiplicity risk across 844 correlated days; S4 null diagnostic-only; S5 HAC uncertified; no historical option PnL.",
+      "support_verdict": "EXPLORATORY_ONLY_PROPOSAL_STAGE"
+    },
+    "R9a": {
+      "name": "settlement_terminal",
+      "required_vars": [
+        "official Deribit delivery_price",
+        "causal 08:00 decision covariates"
+      ],
+      "observed_vars": [
+        "859/859 exact daily Deribit delivery prices (14 warmup + 845 eval)"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 845,
+      "effective_sample_size": {
+        "neff_ret": 818.4
+      },
+      "tail_support": {
+        "eval_cycles": 845
+      },
+      "identification_bounds": "Terminal intrinsic payoff only (no historical option premium, fees, IV, or execution).",
+      "support_verdict": "SUFFICIENT"
+    },
+    "R9b": {
+      "name": "full_twap_path",
+      "required_vars": [
+        "continuous 07:30-08:00 4s official index stream"
+      ],
+      "observed_vars": [
+        "Only 28 month-start proxy samples (836 rows)"
+      ],
+      "window": "28 monthly 07:31-08:00 windows",
+      "valid_eval_cycles": 28,
+      "effective_sample_size": {
+        "month_starts": 28
+      },
+      "tail_support": {},
+      "identification_bounds": "Insufficient 4s official TWAP path coverage; structural proxy validation only.",
+      "support_verdict": "UNIDENTIFIABLE_SUSPENDED"
+    },
+    "R10": {
+      "name": "robustness",
+      "required_vars": [
+        "multi-spec grids",
+        "quality & stress flags",
+        "negative controls"
+      ],
+      "observed_vars": [
+        "DATA_QUALITY_FLAGS + CYCLE_QUALITY_FLAGS (basis stress, fee regime, halt flags)"
+      ],
+      "window": "2022-11-01T08:00Z..2025-03-09T08:00Z",
+      "valid_eval_cycles": 844,
+      "effective_sample_size": {
+        "neff_ret": 818.4
+      },
+      "tail_support": {
+        "basis_stress_cycles": 13,
+        "spot_halt_cycles": 1
+      },
+      "identification_bounds": "Internal Dev sensitivity only; cannot replace out-of-sample confirmation.",
+      "support_verdict": "SUFFICIENT"
+    }
+  },
+  "ranked_enrichment_suggestions_not_executed": [
+    {
+      "rank": 1,
+      "action": "Exposure audit & partition ruling on already-archived Custody 24m (2020-11..2022-10, 1.05M spot rows + 730 delivery rows)",
+      "cost": "$0 (already in gs://xxproject)",
+      "legal_status": "PASS (already ingested under CC BY-NC-SA 4.0 & §2.10 reuse)",
+      "scientific_value": "HIGH — nearly doubles Dev cycles (+730 days) and adds 2021–2022 bull/crash/LUNA volatility regimes without any new download."
+    },
+    {
+      "rank": 2,
+      "action": "Add Binance Vision UM Futures (BTCUSDT perpetual klines + fundingRate + premiumIndex) from data.binance.vision",
+      "cost": "$0 (official Vision archive)",
+      "legal_status": "CONDITIONAL (Binance Vision CC BY-NC-SA 4.0; avoids Deribit §27.1(i) scraping risk)",
+      "scientific_value": "MEDIUM-HIGH — repairs R3/R4/R6/R7 missing perp/funding covariates legally."
+    },
+    {
+      "rank": 3,
+      "action": "Prospective unseen blind accumulation from 2026-11-14+ onward",
+      "cost": "$0 (monthly Vision archives)",
+      "legal_status": "PASS_PERSONAL_NON_PRODUCTION",
+      "scientific_value": "CRITICAL_FOR_A3 — required to establish a genuinely unspent blind Confirm/Holdout partition."
+    },
+    {
+      "rank": 4,
+      "action": "Independent BTC/USD spot benchmark (e.g. Kraken official OHLCVT single-pair) ONLY if R5a sensitivity shows >25 bps USDT depeg materially alters rule stability",
+      "cost": "$0",
+      "legal_status": "REQUIRES_KRAKEN_TERMS_CHECK",
+      "scientific_value": "CONDITIONAL — mitigates single-venue USDT depeg risk during episodes like 2023-03 SVB."
+    }
+  ]
+}
